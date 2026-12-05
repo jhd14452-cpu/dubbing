@@ -1,0 +1,122 @@
+{
+  "extName": {
+    "message": "YouTube Oversætter & Video Dubbing",
+    "description": ""
+  },
+  "extDescription": {
+    "message": "Oversæt YouTube-videoer automatisk i realtid og afspil dem på dit sprog.",
+    "description": ""
+  },
+  "login": {
+    "message": "Log ind",
+    "description": "Login button text"
+  },
+  "logout": {
+    "message": "Log ud",
+    "description": "Logout tooltip"
+  },
+  "pro": {
+    "message": "Pro",
+    "description": "Pro subscription badge"
+  },
+  "free": {
+    "message": "Gratis",
+    "description": "Free subscription badge"
+  },
+  "freeTrial": {
+    "message": "Gratis prøveperiode:",
+    "description": "Free trial label"
+  },
+  "minute": {
+    "message": "minut",
+    "description": "Singular minute"
+  },
+  "minutes": {
+    "message": "minutter",
+    "description": "Plural minutes"
+  },
+  "left": {
+    "message": "tilbage",
+    "description": "Remaining quota"
+  },
+  "upgrade": {
+    "message": "Opgrader",
+    "description": "Upgrade button"
+  },
+  "noFreeMinutes": {
+    "message": "Ingen gratis minutter tilbage",
+    "description": "No free quota message"
+  },
+  "upgradeToPro": {
+    "message": "Opgrader til Pro",
+    "description": "Upgrade to pro button"
+  },
+  "credits": {
+    "message": "Kreditter:",
+    "description": "Credits label"
+  },
+  "buyMore": {
+    "message": "Køb mere",
+    "description": "Buy more button"
+  },
+  "monthly": {
+    "message": "Månedlig:",
+    "description": "Monthly quota label"
+  },
+  "unlimited": {
+    "message": "Ubegrænset",
+    "description": "Unlimited quota"
+  },
+  "monthlyQuotaExhaustedCredits": {
+    "message": "Månedlig kvote opbrugt. Kreditter:",
+    "description": "Monthly quota exhausted with credits available"
+  },
+  "monthlyQuotaExhaustedNoCredits": {
+    "message": "Månedlig kvote opbrugt, ingen kreditter tilgængelige",
+    "description": "Monthly quota exhausted without credits"
+  },
+  "feedbackSupport": {
+    "message": "Feedback & Support:",
+    "description": "Feedback section title"
+  },
+  "privacyNotice": {
+    "message": "Vi er 100% engagerede i at beskytte dit privatliv og datasikkerhed",
+    "description": "Privacy notice text"
+  },
+  "openYoutube": {
+    "message": "Åbn YouTube",
+    "description": "Open YouTube link"
+  },
+  "targetLanguage": {
+    "message": "Målsprog",
+    "description": "Target language label"
+  },
+  "selectTargetLanguage": {
+    "message": "Vælg venligst målsprog",
+    "description": "Target language placeholder"
+  },
+  "voice": {
+    "message": "Stemme",
+    "description": "Voice label"
+  },
+  "originalVolume": {
+    "message": "Original lydstyrke",
+    "description": "Original volume label"
+  },
+  "volumeHint": {
+    "message": "Vi har slået lyden fra på YouTube-videoens originale lyd og afspiller kun de oversatte undertekster. Du kan justere forholdet med den originale lyd.",
+    "description": "Volume hint text"
+  },
+  "saveSettings": {
+    "message": "Gem indstillinger",
+    "description": "Save settings button"
+  },
+  "selectLanguageFirst": {
+    "message": "Vælg venligst et sprog først",
+    "description": "Error message when no language selected"
+  },
+  "settingsSaved": {
+    "message": "Indstillinger gemt",
+    "description": "Success message after saving settings"
+  }
+}

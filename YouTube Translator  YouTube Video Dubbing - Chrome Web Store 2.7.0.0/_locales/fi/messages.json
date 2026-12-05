@@ -1,0 +1,122 @@
+{
+  "extName": {
+    "message": "YouTube Kääntäjä & Videodubbaus",
+    "description": ""
+  },
+  "extDescription": {
+    "message": "Käännä YouTube-videoita automaattisesti reaaliajassa ja toista ne omalla kielelläsi.",
+    "description": ""
+  },
+  "login": {
+    "message": "Kirjaudu sisään",
+    "description": "Login button text"
+  },
+  "logout": {
+    "message": "Kirjaudu ulos",
+    "description": "Logout tooltip"
+  },
+  "pro": {
+    "message": "Pro",
+    "description": "Pro subscription badge"
+  },
+  "free": {
+    "message": "Ilmainen",
+    "description": "Free subscription badge"
+  },
+  "freeTrial": {
+    "message": "Ilmainen kokeilu:",
+    "description": "Free trial label"
+  },
+  "minute": {
+    "message": "minuutti",
+    "description": "Singular minute"
+  },
+  "minutes": {
+    "message": "minuuttia",
+    "description": "Plural minutes"
+  },
+  "left": {
+    "message": "jäljellä",
+    "description": "Remaining quota"
+  },
+  "upgrade": {
+    "message": "Päivitä",
+    "description": "Upgrade button"
+  },
+  "noFreeMinutes": {
+    "message": "Ei ilmaisia minuutteja jäljellä",
+    "description": "No free quota message"
+  },
+  "upgradeToPro": {
+    "message": "Päivitä Pro-versioon",
+    "description": "Upgrade to pro button"
+  },
+  "credits": {
+    "message": "Krediitit:",
+    "description": "Credits label"
+  },
+  "buyMore": {
+    "message": "Osta lisää",
+    "description": "Buy more button"
+  },
+  "monthly": {
+    "message": "Kuukausittain:",
+    "description": "Monthly quota label"
+  },
+  "unlimited": {
+    "message": "Rajoittamaton",
+    "description": "Unlimited quota"
+  },
+  "monthlyQuotaExhaustedCredits": {
+    "message": "Kuukausikiintiö käytetty. Krediitit:",
+    "description": "Monthly quota exhausted with credits available"
+  },
+  "monthlyQuotaExhaustedNoCredits": {
+    "message": "Kuukausikiintiö käytetty, ei krediittejä",
+    "description": "Monthly quota exhausted without credits"
+  },
+  "feedbackSupport": {
+    "message": "Palaute ja tuki:",
+    "description": "Feedback section title"
+  },
+  "privacyNotice": {
+    "message": "Olemme 100% sitoutuneet suojaamaan yksityisyyttäsi ja tietoturvaasi",
+    "description": "Privacy notice text"
+  },
+  "openYoutube": {
+    "message": "Avaa YouTube",
+    "description": "Open YouTube link"
+  },
+  "targetLanguage": {
+    "message": "Kohdekieli",
+    "description": "Target language label"
+  },
+  "selectTargetLanguage": {
+    "message": "Valitse kohdekieli",
+    "description": "Target language placeholder"
+  },
+  "voice": {
+    "message": "Ääni",
+    "description": "Voice label"
+  },
+  "originalVolume": {
+    "message": "Alkuperäinen äänenvoimakkuus",
+    "description": "Original volume label"
+  },
+  "volumeHint": {
+    "message": "Olemme mykistäneet YouTube-videon alkuperäisen äänen ja toistamme vain käännetyt tekstitykset. Voit säätää suhdetta alkuperäiseen ääneen.",
+    "description": "Volume hint text"
+  },
+  "saveSettings": {
+    "message": "Tallenna asetukset",
+    "description": "Save settings button"
+  },
+  "selectLanguageFirst": {
+    "message": "Valitse ensin kieli",
+    "description": "Error message when no language selected"
+  },
+  "settingsSaved": {
+    "message": "Asetukset tallennettu",
+    "description": "Success message after saving settings"
+  }
+}

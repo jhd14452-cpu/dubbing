@@ -1,0 +1,122 @@
+{
+  "extName": {
+    "message": "Trình dịch YouTube & Lồng tiếng Video",
+    "description": ""
+  },
+  "extDescription": {
+    "message": "Tự động dịch video YouTube theo thời gian thực và phát bằng ngôn ngữ của bạn.",
+    "description": ""
+  },
+  "login": {
+    "message": "Đăng nhập",
+    "description": "Login button text"
+  },
+  "logout": {
+    "message": "Đăng xuất",
+    "description": "Logout tooltip"
+  },
+  "pro": {
+    "message": "Pro",
+    "description": "Pro subscription badge"
+  },
+  "free": {
+    "message": "Miễn phí",
+    "description": "Free subscription badge"
+  },
+  "freeTrial": {
+    "message": "Dùng thử miễn phí:",
+    "description": "Free trial label"
+  },
+  "minute": {
+    "message": "phút",
+    "description": "Singular minute"
+  },
+  "minutes": {
+    "message": "phút",
+    "description": "Plural minutes"
+  },
+  "left": {
+    "message": "còn lại",
+    "description": "Remaining quota"
+  },
+  "upgrade": {
+    "message": "Nâng cấp",
+    "description": "Upgrade button"
+  },
+  "noFreeMinutes": {
+    "message": "Không còn phút miễn phí",
+    "description": "No free quota message"
+  },
+  "upgradeToPro": {
+    "message": "Nâng cấp lên Pro",
+    "description": "Upgrade to pro button"
+  },
+  "credits": {
+    "message": "Tín dụng:",
+    "description": "Credits label"
+  },
+  "buyMore": {
+    "message": "Mua thêm",
+    "description": "Buy more button"
+  },
+  "monthly": {
+    "message": "Hàng tháng:",
+    "description": "Monthly quota label"
+  },
+  "unlimited": {
+    "message": "Không giới hạn",
+    "description": "Unlimited quota"
+  },
+  "monthlyQuotaExhaustedCredits": {
+    "message": "Hạn mức hàng tháng đã hết. Tín dụng:",
+    "description": "Monthly quota exhausted with credits available"
+  },
+  "monthlyQuotaExhaustedNoCredits": {
+    "message": "Hạn mức hàng tháng đã hết, không có tín dụng",
+    "description": "Monthly quota exhausted without credits"
+  },
+  "feedbackSupport": {
+    "message": "Phản hồi & Hỗ trợ:",
+    "description": "Feedback section title"
+  },
+  "privacyNotice": {
+    "message": "Chúng tôi cam kết 100% bảo vệ quyền riêng tư và bảo mật dữ liệu của bạn",
+    "description": "Privacy notice text"
+  },
+  "openYoutube": {
+    "message": "Mở YouTube",
+    "description": "Open YouTube link"
+  },
+  "targetLanguage": {
+    "message": "Ngôn ngữ đích",
+    "description": "Target language label"
+  },
+  "selectTargetLanguage": {
+    "message": "Vui lòng chọn ngôn ngữ đích",
+    "description": "Target language placeholder"
+  },
+  "voice": {
+    "message": "Giọng nói",
+    "description": "Voice label"
+  },
+  "originalVolume": {
+    "message": "Âm lượng gốc",
+    "description": "Original volume label"
+  },
+  "volumeHint": {
+    "message": "Chúng tôi đã tắt tiếng âm thanh gốc của video YouTube và chỉ phát phụ đề đã dịch. Bạn có thể điều chỉnh tỷ lệ với âm thanh gốc.",
+    "description": "Volume hint text"
+  },
+  "saveSettings": {
+    "message": "Lưu cài đặt",
+    "description": "Save settings button"
+  },
+  "selectLanguageFirst": {
+    "message": "Vui lòng chọn ngôn ngữ trước",
+    "description": "Error message when no language selected"
+  },
+  "settingsSaved": {
+    "message": "Đã lưu cài đặt thành công",
+    "description": "Success message after saving settings"
+  }
+}

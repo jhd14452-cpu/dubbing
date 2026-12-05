@@ -1,0 +1,122 @@
+{
+  "extName": {
+    "message": "YouTube Fordító & Videó Szinkronizálás",
+    "description": ""
+  },
+  "extDescription": {
+    "message": "Automatikusan fordítsa le a YouTube videókat valós időben, és játssza le őket a saját nyelvén.",
+    "description": ""
+  },
+  "login": {
+    "message": "Bejelentkezés",
+    "description": "Login button text"
+  },
+  "logout": {
+    "message": "Kijelentkezés",
+    "description": "Logout tooltip"
+  },
+  "pro": {
+    "message": "Pro",
+    "description": "Pro subscription badge"
+  },
+  "free": {
+    "message": "Ingyenes",
+    "description": "Free subscription badge"
+  },
+  "freeTrial": {
+    "message": "Ingyenes próba:",
+    "description": "Free trial label"
+  },
+  "minute": {
+    "message": "perc",
+    "description": "Singular minute"
+  },
+  "minutes": {
+    "message": "perc",
+    "description": "Plural minutes"
+  },
+  "left": {
+    "message": "maradt",
+    "description": "Remaining quota"
+  },
+  "upgrade": {
+    "message": "Frissítés",
+    "description": "Upgrade button"
+  },
+  "noFreeMinutes": {
+    "message": "Nincs több ingyenes perc",
+    "description": "No free quota message"
+  },
+  "upgradeToPro": {
+    "message": "Frissítés Pro-ra",
+    "description": "Upgrade to pro button"
+  },
+  "credits": {
+    "message": "Kreditek:",
+    "description": "Credits label"
+  },
+  "buyMore": {
+    "message": "Vásároljon többet",
+    "description": "Buy more button"
+  },
+  "monthly": {
+    "message": "Havi:",
+    "description": "Monthly quota label"
+  },
+  "unlimited": {
+    "message": "Korlátlan",
+    "description": "Unlimited quota"
+  },
+  "monthlyQuotaExhaustedCredits": {
+    "message": "Havi kvóta kimerült. Kreditek:",
+    "description": "Monthly quota exhausted with credits available"
+  },
+  "monthlyQuotaExhaustedNoCredits": {
+    "message": "Havi kvóta kimerült, nincs kredit",
+    "description": "Monthly quota exhausted without credits"
+  },
+  "feedbackSupport": {
+    "message": "Visszajelzés és támogatás:",
+    "description": "Feedback section title"
+  },
+  "privacyNotice": {
+    "message": "100%-ban elkötelezettek vagyunk az Ön adatainak és magánéletének védelme iránt",
+    "description": "Privacy notice text"
+  },
+  "openYoutube": {
+    "message": "YouTube megnyitása",
+    "description": "Open YouTube link"
+  },
+  "targetLanguage": {
+    "message": "Célnyelv",
+    "description": "Target language label"
+  },
+  "selectTargetLanguage": {
+    "message": "Kérjük, válassza ki a célnyelvet",
+    "description": "Target language placeholder"
+  },
+  "voice": {
+    "message": "Hang",
+    "description": "Voice label"
+  },
+  "originalVolume": {
+    "message": "Eredeti hangerő",
+    "description": "Original volume label"
+  },
+  "volumeHint": {
+    "message": "Elnémítottuk a YouTube videó eredeti hangját, és csak a lefordított feliratokat játsszuk le. Beállíthatja az arányt az eredeti hanggal.",
+    "description": "Volume hint text"
+  },
+  "saveSettings": {
+    "message": "Beállítások mentése",
+    "description": "Save settings button"
+  },
+  "selectLanguageFirst": {
+    "message": "Kérjük, először válasszon nyelvet",
+    "description": "Error message when no language selected"
+  },
+  "settingsSaved": {
+    "message": "Beállítások sikeresen mentve",
+    "description": "Success message after saving settings"
+  }
+}

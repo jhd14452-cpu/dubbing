@@ -1,0 +1,122 @@
+{
+  "extName": {
+    "message": "YouTube Çevirmen ve Video Seslendirme",
+    "description": ""
+  },
+  "extDescription": {
+    "message": "YouTube videolarını gerçek zamanlı olarak otomatik çevirin ve kendi dilinizde oynatın.",
+    "description": ""
+  },
+  "login": {
+    "message": "Giriş yap",
+    "description": "Login button text"
+  },
+  "logout": {
+    "message": "Çıkış yap",
+    "description": "Logout tooltip"
+  },
+  "pro": {
+    "message": "Pro",
+    "description": "Pro subscription badge"
+  },
+  "free": {
+    "message": "Ücretsiz",
+    "description": "Free subscription badge"
+  },
+  "freeTrial": {
+    "message": "Ücretsiz deneme:",
+    "description": "Free trial label"
+  },
+  "minute": {
+    "message": "dakika",
+    "description": "Singular minute"
+  },
+  "minutes": {
+    "message": "dakika",
+    "description": "Plural minutes"
+  },
+  "left": {
+    "message": "kaldı",
+    "description": "Remaining quota"
+  },
+  "upgrade": {
+    "message": "Yükselt",
+    "description": "Upgrade button"
+  },
+  "noFreeMinutes": {
+    "message": "Ücretsiz dakika kalmadı",
+    "description": "No free quota message"
+  },
+  "upgradeToPro": {
+    "message": "Pro'ya yükselt",
+    "description": "Upgrade to pro button"
+  },
+  "credits": {
+    "message": "Kredi:",
+    "description": "Credits label"
+  },
+  "buyMore": {
+    "message": "Daha fazla al",
+    "description": "Buy more button"
+  },
+  "monthly": {
+    "message": "Aylık:",
+    "description": "Monthly quota label"
+  },
+  "unlimited": {
+    "message": "Sınırsız",
+    "description": "Unlimited quota"
+  },
+  "monthlyQuotaExhaustedCredits": {
+    "message": "Aylık kota tükendi. Kredi:",
+    "description": "Monthly quota exhausted with credits available"
+  },
+  "monthlyQuotaExhaustedNoCredits": {
+    "message": "Aylık kota tükendi, kredi yok",
+    "description": "Monthly quota exhausted without credits"
+  },
+  "feedbackSupport": {
+    "message": "Geri bildirim ve Destek:",
+    "description": "Feedback section title"
+  },
+  "privacyNotice": {
+    "message": "Gizliliğinizi ve veri güvenliğinizi korumaya %100 kararlıyız",
+    "description": "Privacy notice text"
+  },
+  "openYoutube": {
+    "message": "YouTube'u aç",
+    "description": "Open YouTube link"
+  },
+  "targetLanguage": {
+    "message": "Hedef dil",
+    "description": "Target language label"
+  },
+  "selectTargetLanguage": {
+    "message": "Lütfen hedef dili seçin",
+    "description": "Target language placeholder"
+  },
+  "voice": {
+    "message": "Ses",
+    "description": "Voice label"
+  },
+  "originalVolume": {
+    "message": "Orijinal ses seviyesi",
+    "description": "Original volume label"
+  },
+  "volumeHint": {
+    "message": "YouTube videosunun orijinal sesini kapattık ve yalnızca çevrilmiş altyazıları oynatacağız. Orijinal sesle oranı ayarlayabilirsiniz.",
+    "description": "Volume hint text"
+  },
+  "saveSettings": {
+    "message": "Ayarları kaydet",
+    "description": "Save settings button"
+  },
+  "selectLanguageFirst": {
+    "message": "Lütfen önce bir dil seçin",
+    "description": "Error message when no language selected"
+  },
+  "settingsSaved": {
+    "message": "Ayarlar başarıyla kaydedildi",
+    "description": "Success message after saving settings"
+  }
+}

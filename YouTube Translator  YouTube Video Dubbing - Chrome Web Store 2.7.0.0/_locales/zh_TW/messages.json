@@ -1,0 +1,122 @@
+{
+  "extName": {
+    "message": "YouTube翻譯器 & 影片自動配音插件",
+    "description": ""
+  },
+  "extDescription": {
+    "message": "即時自動翻譯YouTube影片，並以您的母語進行同步配音播放。",
+    "description": ""
+  },
+  "login": {
+    "message": "登入",
+    "description": "Login button text"
+  },
+  "logout": {
+    "message": "登出",
+    "description": "Logout tooltip"
+  },
+  "pro": {
+    "message": "專業版",
+    "description": "Pro subscription badge"
+  },
+  "free": {
+    "message": "免費版",
+    "description": "Free subscription badge"
+  },
+  "freeTrial": {
+    "message": "免費試用：",
+    "description": "Free trial label"
+  },
+  "minute": {
+    "message": "分鐘",
+    "description": "Singular minute"
+  },
+  "minutes": {
+    "message": "分鐘",
+    "description": "Plural minutes"
+  },
+  "left": {
+    "message": "剩餘",
+    "description": "Remaining quota"
+  },
+  "upgrade": {
+    "message": "升級",
+    "description": "Upgrade button"
+  },
+  "noFreeMinutes": {
+    "message": "免費分鐘數已用完",
+    "description": "No free quota message"
+  },
+  "upgradeToPro": {
+    "message": "升級到專業版",
+    "description": "Upgrade to pro button"
+  },
+  "credits": {
+    "message": "點數：",
+    "description": "Credits label"
+  },
+  "buyMore": {
+    "message": "購買更多",
+    "description": "Buy more button"
+  },
+  "monthly": {
+    "message": "月度配額：",
+    "description": "Monthly quota label"
+  },
+  "unlimited": {
+    "message": "無限制",
+    "description": "Unlimited quota"
+  },
+  "monthlyQuotaExhaustedCredits": {
+    "message": "月度配額已用完。點數：",
+    "description": "Monthly quota exhausted with credits available"
+  },
+  "monthlyQuotaExhaustedNoCredits": {
+    "message": "月度配額已用完，無可用點數",
+    "description": "Monthly quota exhausted without credits"
+  },
+  "feedbackSupport": {
+    "message": "反饋與支持：",
+    "description": "Feedback section title"
+  },
+  "privacyNotice": {
+    "message": "我們100%致力於保護您的隱私和數據安全",
+    "description": "Privacy notice text"
+  },
+  "openYoutube": {
+    "message": "打開 YouTube",
+    "description": "Open YouTube link"
+  },
+  "targetLanguage": {
+    "message": "目標語言",
+    "description": "Target language label"
+  },
+  "selectTargetLanguage": {
+    "message": "請選擇目標語言",
+    "description": "Target language placeholder"
+  },
+  "voice": {
+    "message": "語音",
+    "description": "Voice label"
+  },
+  "originalVolume": {
+    "message": "原聲音量",
+    "description": "Original volume label"
+  },
+  "volumeHint": {
+    "message": "我們已將 YouTube 影片的原聲靜音，只播放翻譯後的字幕。您可以調整與原聲的比例來獲得更好的效果。",
+    "description": "Volume hint text"
+  },
+  "saveSettings": {
+    "message": "儲存設定",
+    "description": "Save settings button"
+  },
+  "selectLanguageFirst": {
+    "message": "請先選擇語言",
+    "description": "Error message when no language selected"
+  },
+  "settingsSaved": {
+    "message": "設定儲存成功",
+    "description": "Success message after saving settings"
+  }
+}

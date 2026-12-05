@@ -1,0 +1,122 @@
+{
+  "extName": {
+    "message": "YouTube ಅನುವಾದಕ & ವೀಡಿಯೊ ಡಬ್ಬಿಂಗ್",
+    "description": ""
+  },
+  "extDescription": {
+    "message": "YouTube ವೀಡಿಯೊಗಳನ್ನು ನೈಜ-ಸಮಯದಲ್ಲಿ ಸ್ವಯಂಚಾಲಿತವಾಗಿ ಅನುವಾದಿಸಿ ಮತ್ತು ನಿಮ್ಮ ಭಾಷೆಯಲ್ಲಿ ಪ್ಲೇ ಮಾಡಿ.",
+    "description": ""
+  },
+  "login": {
+    "message": "ಲಾಗಿನ್",
+    "description": "Login button text"
+  },
+  "logout": {
+    "message": "ಲಾಗ್ಔಟ್",
+    "description": "Logout tooltip"
+  },
+  "pro": {
+    "message": "ಪ್ರೊ",
+    "description": "Pro subscription badge"
+  },
+  "free": {
+    "message": "ಉಚಿತ",
+    "description": "Free subscription badge"
+  },
+  "freeTrial": {
+    "message": "ಉಚಿತ ಪ್ರಯೋಗ:",
+    "description": "Free trial label"
+  },
+  "minute": {
+    "message": "ನಿಮಿಷ",
+    "description": "Singular minute"
+  },
+  "minutes": {
+    "message": "ನಿಮಿಷಗಳು",
+    "description": "Plural minutes"
+  },
+  "left": {
+    "message": "ಉಳಿದಿದೆ",
+    "description": "Remaining quota"
+  },
+  "upgrade": {
+    "message": "ಅಪ್‌ಗ್ರೇಡ್",
+    "description": "Upgrade button"
+  },
+  "noFreeMinutes": {
+    "message": "ಉಚಿತ ನಿಮಿಷಗಳು ಇಲ್ಲ",
+    "description": "No free quota message"
+  },
+  "upgradeToPro": {
+    "message": "ಪ್ರೊಗೆ ಅಪ್‌ಗ್ರೇಡ್ ಮಾಡಿ",
+    "description": "Upgrade to pro button"
+  },
+  "credits": {
+    "message": "ಕ್ರೆಡಿಟ್‌ಗಳು:",
+    "description": "Credits label"
+  },
+  "buyMore": {
+    "message": "ಹೆಚ್ಚು ಖರೀದಿಸಿ",
+    "description": "Buy more button"
+  },
+  "monthly": {
+    "message": "ಮಾಸಿಕ:",
+    "description": "Monthly quota label"
+  },
+  "unlimited": {
+    "message": "ಅನಿಯಮಿತ",
+    "description": "Unlimited quota"
+  },
+  "monthlyQuotaExhaustedCredits": {
+    "message": "ಮಾಸಿಕ ಕೋಟಾ ಮುಗಿದಿದೆ. ಕ್ರೆಡಿಟ್‌ಗಳು:",
+    "description": "Monthly quota exhausted with credits available"
+  },
+  "monthlyQuotaExhaustedNoCredits": {
+    "message": "ಮಾಸಿಕ ಕೋಟಾ ಮುಗಿದಿದೆ, ಕ್ರೆಡಿಟ್‌ಗಳು ಇಲ್ಲ",
+    "description": "Monthly quota exhausted without credits"
+  },
+  "feedbackSupport": {
+    "message": "ಪ್ರತಿಕ್ರಿಯೆ ಮತ್ತು ಬೆಂಬಲ:",
+    "description": "Feedback section title"
+  },
+  "privacyNotice": {
+    "message": "ನಿಮ್ಮ ಗೌಪ್ಯತೆ ಮತ್ತು ಡೇಟಾ ಭದ್ರತೆಯನ್ನು ರಕ್ಷಿಸಲು ನಾವು 100% ಬದ್ಧರಾಗಿದ್ದೇವೆ",
+    "description": "Privacy notice text"
+  },
+  "openYoutube": {
+    "message": "YouTube ತೆರೆಯಿರಿ",
+    "description": "Open YouTube link"
+  },
+  "targetLanguage": {
+    "message": "ಗುರಿ ಭಾಷೆ",
+    "description": "Target language label"
+  },
+  "selectTargetLanguage": {
+    "message": "ದಯವಿಟ್ಟು ಗುರಿ ಭಾಷೆಯನ್ನು ಆಯ್ಕೆಮಾಡಿ",
+    "description": "Target language placeholder"
+  },
+  "voice": {
+    "message": "ಧ್ವನಿ",
+    "description": "Voice label"
+  },
+  "originalVolume": {
+    "message": "ಮೂಲ ಧ್ವನಿ ಪರಿಮಾಣ",
+    "description": "Original volume label"
+  },
+  "volumeHint": {
+    "message": "ನಾವು YouTube ವೀಡಿಯೊದ ಮೂಲ ಆಡಿಯೊವನ್ನು ಮ್ಯೂಟ್ ಮಾಡಿದ್ದೇವೆ ಮತ್ತು ಅನುವಾದಿತ ಉಪಶೀರ್ಷಿಕೆಗಳನ್ನು ಮಾತ್ರ ಪ್ಲೇ ಮಾಡುತ್ತೇವೆ. ಮೂಲ ಆಡಿಯೊದೊಂದಿಗೆ ಅನುಪಾತವನ್ನು ಹೊಂದಿಸಬಹುದು.",
+    "description": "Volume hint text"
+  },
+  "saveSettings": {
+    "message": "ಸೆಟ್ಟಿಂಗ್‌ಗಳನ್ನು ಉಳಿಸಿ",
+    "description": "Save settings button"
+  },
+  "selectLanguageFirst": {
+    "message": "ದಯವಿಟ್ಟು ಮೊದಲು ಭಾಷೆಯನ್ನು ಆಯ್ಕೆಮಾಡಿ",
+    "description": "Error message when no language selected"
+  },
+  "settingsSaved": {
+    "message": "ಸೆಟ್ಟಿಂಗ್‌ಗಳನ್ನು ಯಶಸ್ವಿಯಾಗಿ ಉಳಿಸಲಾಗಿದೆ",
+    "description": "Success message after saving settings"
+  }
+}

@@ -1,0 +1,122 @@
+{
+  "extName": {
+    "message": "YouTube വിവർത്തകൻ & വീഡിയോ ഡബ്ബിംഗ്",
+    "description": ""
+  },
+  "extDescription": {
+    "message": "YouTube വീഡിയോകൾ തത്സമയം സ്വയമേവ വിവർത്തനം ചെയ്ത് നിങ്ങളുടെ ഭാഷയിൽ പ്ലേ ചെയ്യുക.",
+    "description": ""
+  },
+  "login": {
+    "message": "ലോഗിൻ",
+    "description": "Login button text"
+  },
+  "logout": {
+    "message": "ലോഗൗട്ട്",
+    "description": "Logout tooltip"
+  },
+  "pro": {
+    "message": "പ്രോ",
+    "description": "Pro subscription badge"
+  },
+  "free": {
+    "message": "സൗജന്യം",
+    "description": "Free subscription badge"
+  },
+  "freeTrial": {
+    "message": "സൗജന്യ ട്രയൽ:",
+    "description": "Free trial label"
+  },
+  "minute": {
+    "message": "മിനിറ്റ്",
+    "description": "Singular minute"
+  },
+  "minutes": {
+    "message": "മിനിറ്റ്",
+    "description": "Plural minutes"
+  },
+  "left": {
+    "message": "ബാക്കി",
+    "description": "Remaining quota"
+  },
+  "upgrade": {
+    "message": "അപ്‌ഗ്രേഡ്",
+    "description": "Upgrade button"
+  },
+  "noFreeMinutes": {
+    "message": "സൗജന്യ മിനിറ്റുകൾ ഇല്ല",
+    "description": "No free quota message"
+  },
+  "upgradeToPro": {
+    "message": "പ്രോയിലേക്ക് അപ്‌ഗ്രേഡ് ചെയ്യുക",
+    "description": "Upgrade to pro button"
+  },
+  "credits": {
+    "message": "ക്രെഡിറ്റുകൾ:",
+    "description": "Credits label"
+  },
+  "buyMore": {
+    "message": "കൂടുതൽ വാങ്ങുക",
+    "description": "Buy more button"
+  },
+  "monthly": {
+    "message": "പ്രതിമാസ:",
+    "description": "Monthly quota label"
+  },
+  "unlimited": {
+    "message": "പരിധിയില്ലാത്ത",
+    "description": "Unlimited quota"
+  },
+  "monthlyQuotaExhaustedCredits": {
+    "message": "പ്രതിമാസ ക്വോട്ട തീർന്നു. ക്രെഡിറ്റുകൾ:",
+    "description": "Monthly quota exhausted with credits available"
+  },
+  "monthlyQuotaExhaustedNoCredits": {
+    "message": "പ്രതിമാസ ക്വോട്ട തീർന്നു, ക്രെഡിറ്റുകൾ ഇല്ല",
+    "description": "Monthly quota exhausted without credits"
+  },
+  "feedbackSupport": {
+    "message": "ഫീഡ്‌ബാക്ക് & പിന്തുണ:",
+    "description": "Feedback section title"
+  },
+  "privacyNotice": {
+    "message": "നിങ്ങളുടെ സ്വകാര്യതയും ഡാറ്റ സുരക്ഷയും സംരക്ഷിക്കാൻ ഞങ്ങൾ 100% പ്രതിജ്ഞാബദ്ധരാണ്",
+    "description": "Privacy notice text"
+  },
+  "openYoutube": {
+    "message": "YouTube തുറക്കുക",
+    "description": "Open YouTube link"
+  },
+  "targetLanguage": {
+    "message": "ലക്ഷ്യ ഭാഷ",
+    "description": "Target language label"
+  },
+  "selectTargetLanguage": {
+    "message": "ദയവായി ലക്ഷ്യ ഭാഷ തിരഞ്ഞെടുക്കുക",
+    "description": "Target language placeholder"
+  },
+  "voice": {
+    "message": "ശബ്ദം",
+    "description": "Voice label"
+  },
+  "originalVolume": {
+    "message": "യഥാർത്ഥ ശബ്ദ വോളിയം",
+    "description": "Original volume label"
+  },
+  "volumeHint": {
+    "message": "ഞങ്ങൾ YouTube വീഡിയോയുടെ യഥാർത്ഥ ഓഡിയോ നിശ്ശബ്ദമാക്കി, വിവർത്തനം ചെയ്ത സബ്‌ടൈറ്റിലുകൾ മാത്രം പ്ലേ ചെയ്യും. യഥാർത്ഥ ഓഡിയോയുമായുള്ള അനുപാതം നിങ്ങൾക്ക് ക്രമീകരിക്കാം.",
+    "description": "Volume hint text"
+  },
+  "saveSettings": {
+    "message": "ക്രമീകരണങ്ങൾ സംരക്ഷിക്കുക",
+    "description": "Save settings button"
+  },
+  "selectLanguageFirst": {
+    "message": "ദയവായി ആദ്യം ഭാഷ തിരഞ്ഞെടുക്കുക",
+    "description": "Error message when no language selected"
+  },
+  "settingsSaved": {
+    "message": "ക്രമീകരണങ്ങൾ വിജയകരമായി സംരക്ഷിച്ചു",
+    "description": "Success message after saving settings"
+  }
+}

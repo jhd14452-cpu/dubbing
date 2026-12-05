@@ -1,0 +1,122 @@
+{
+  "extName": {
+    "message": "YouTube અનુવાદક અને વિડિઓ ડબિંગ",
+    "description": ""
+  },
+  "extDescription": {
+    "message": "YouTube વિડિઓઝને રીઅલ-ટાઇમમાં આપમેળે અનુવાદ કરો અને તમારી ભાષામાં ચલાવો.",
+    "description": ""
+  },
+  "login": {
+    "message": "લૉગિન",
+    "description": "Login button text"
+  },
+  "logout": {
+    "message": "લૉગઆઉટ",
+    "description": "Logout tooltip"
+  },
+  "pro": {
+    "message": "પ્રો",
+    "description": "Pro subscription badge"
+  },
+  "free": {
+    "message": "મફત",
+    "description": "Free subscription badge"
+  },
+  "freeTrial": {
+    "message": "મફત ટ્રાયલ:",
+    "description": "Free trial label"
+  },
+  "minute": {
+    "message": "મિનિટ",
+    "description": "Singular minute"
+  },
+  "minutes": {
+    "message": "મિનિટ",
+    "description": "Plural minutes"
+  },
+  "left": {
+    "message": "બાકી",
+    "description": "Remaining quota"
+  },
+  "upgrade": {
+    "message": "અપગ્રેડ",
+    "description": "Upgrade button"
+  },
+  "noFreeMinutes": {
+    "message": "કોઈ મફત મિનિટ નથી",
+    "description": "No free quota message"
+  },
+  "upgradeToPro": {
+    "message": "પ્રોમાં અપગ્રેડ કરો",
+    "description": "Upgrade to pro button"
+  },
+  "credits": {
+    "message": "ક્રેડિટ્સ:",
+    "description": "Credits label"
+  },
+  "buyMore": {
+    "message": "વધુ ખરીદો",
+    "description": "Buy more button"
+  },
+  "monthly": {
+    "message": "માસિક:",
+    "description": "Monthly quota label"
+  },
+  "unlimited": {
+    "message": "અમર્યાદિત",
+    "description": "Unlimited quota"
+  },
+  "monthlyQuotaExhaustedCredits": {
+    "message": "માસિક ક્વોટા સમાપ્ત. ક્રેડિટ્સ:",
+    "description": "Monthly quota exhausted with credits available"
+  },
+  "monthlyQuotaExhaustedNoCredits": {
+    "message": "માસિક ક્વોટા સમાપ્ત, કોઈ ક્રેડિટ નથી",
+    "description": "Monthly quota exhausted without credits"
+  },
+  "feedbackSupport": {
+    "message": "પ્રતિસાદ અને સમર્થન:",
+    "description": "Feedback section title"
+  },
+  "privacyNotice": {
+    "message": "અમે તમારી ગોપનીયતા અને ડેટા સુરક્ષાને સુરક્ષિત કરવા માટે 100% પ્રતિબદ્ધ છીએ",
+    "description": "Privacy notice text"
+  },
+  "openYoutube": {
+    "message": "YouTube ખોલો",
+    "description": "Open YouTube link"
+  },
+  "targetLanguage": {
+    "message": "લક્ષ્ય ભાષા",
+    "description": "Target language label"
+  },
+  "selectTargetLanguage": {
+    "message": "કૃપા કરીને લક્ષ્ય ભાષા પસંદ કરો",
+    "description": "Target language placeholder"
+  },
+  "voice": {
+    "message": "અવાજ",
+    "description": "Voice label"
+  },
+  "originalVolume": {
+    "message": "મૂળ અવાજ વોલ્યુમ",
+    "description": "Original volume label"
+  },
+  "volumeHint": {
+    "message": "અમે YouTube વિડિઓના મૂળ ઓડિયોને મ્યૂટ કર્યું છે અને માત્ર અનુવાદિત સબટાઇટલ્સ ચલાવીશું. તમે મૂળ ઓડિયો સાથે ગુણોત્તર સમાયોજિત કરી શકો છો.",
+    "description": "Volume hint text"
+  },
+  "saveSettings": {
+    "message": "સેટિંગ્સ સાચવો",
+    "description": "Save settings button"
+  },
+  "selectLanguageFirst": {
+    "message": "કૃપા કરીને પહેલા ભાષા પસંદ કરો",
+    "description": "Error message when no language selected"
+  },
+  "settingsSaved": {
+    "message": "સેટિંગ્સ સફળતાપૂર્વક સાચવ્યા",
+    "description": "Success message after saving settings"
+  }
+}

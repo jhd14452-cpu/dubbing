@@ -1,0 +1,122 @@
+{
+  "extName": {
+    "message": "YouTube Prevajalnik & Sinhronizacija Videa",
+    "description": ""
+  },
+  "extDescription": {
+    "message": "Samodejno prevajajte videoposnetke YouTube v realnem času in jih predvajajte v svojem jeziku.",
+    "description": ""
+  },
+  "login": {
+    "message": "Prijava",
+    "description": "Login button text"
+  },
+  "logout": {
+    "message": "Odjava",
+    "description": "Logout tooltip"
+  },
+  "pro": {
+    "message": "Pro",
+    "description": "Pro subscription badge"
+  },
+  "free": {
+    "message": "Brezplačno",
+    "description": "Free subscription badge"
+  },
+  "freeTrial": {
+    "message": "Brezplačno preskusno obdobje:",
+    "description": "Free trial label"
+  },
+  "minute": {
+    "message": "minuta",
+    "description": "Singular minute"
+  },
+  "minutes": {
+    "message": "minut",
+    "description": "Plural minutes"
+  },
+  "left": {
+    "message": "preostalo",
+    "description": "Remaining quota"
+  },
+  "upgrade": {
+    "message": "Nadgradi",
+    "description": "Upgrade button"
+  },
+  "noFreeMinutes": {
+    "message": "Ni brezplačnih minut",
+    "description": "No free quota message"
+  },
+  "upgradeToPro": {
+    "message": "Nadgradi na Pro",
+    "description": "Upgrade to pro button"
+  },
+  "credits": {
+    "message": "Krediti:",
+    "description": "Credits label"
+  },
+  "buyMore": {
+    "message": "Kupi več",
+    "description": "Buy more button"
+  },
+  "monthly": {
+    "message": "Mesečno:",
+    "description": "Monthly quota label"
+  },
+  "unlimited": {
+    "message": "Neomejeno",
+    "description": "Unlimited quota"
+  },
+  "monthlyQuotaExhaustedCredits": {
+    "message": "Mesečna kvota izčrpana. Krediti:",
+    "description": "Monthly quota exhausted with credits available"
+  },
+  "monthlyQuotaExhaustedNoCredits": {
+    "message": "Mesečna kvota izčrpana, ni kreditov",
+    "description": "Monthly quota exhausted without credits"
+  },
+  "feedbackSupport": {
+    "message": "Povratne informacije in podpora:",
+    "description": "Feedback section title"
+  },
+  "privacyNotice": {
+    "message": "100% smo zavezani k zaščiti vaše zasebnosti in varnosti podatkov",
+    "description": "Privacy notice text"
+  },
+  "openYoutube": {
+    "message": "Odpri YouTube",
+    "description": "Open YouTube link"
+  },
+  "targetLanguage": {
+    "message": "Ciljni jezik",
+    "description": "Target language label"
+  },
+  "selectTargetLanguage": {
+    "message": "Prosimo, izberite ciljni jezik",
+    "description": "Target language placeholder"
+  },
+  "voice": {
+    "message": "Glas",
+    "description": "Voice label"
+  },
+  "originalVolume": {
+    "message": "Originalna glasnost",
+    "description": "Original volume label"
+  },
+  "volumeHint": {
+    "message": "Utišali smo originalni zvok YouTube videa in predvajali bomo samo prevedene podnapise. Lahko prilagodite razmerje z originalnim zvokom.",
+    "description": "Volume hint text"
+  },
+  "saveSettings": {
+    "message": "Shrani nastavitve",
+    "description": "Save settings button"
+  },
+  "selectLanguageFirst": {
+    "message": "Prosimo, najprej izberite jezik",
+    "description": "Error message when no language selected"
+  },
+  "settingsSaved": {
+    "message": "Nastavitve so bile uspešno shranjene",
+    "description": "Success message after saving settings"
+  }
+}

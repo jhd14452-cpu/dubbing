@@ -1,0 +1,122 @@
+{
+  "extName": {
+    "message": "YouTube অনুবাদক এবং ভিডিও ডাবিং",
+    "description": ""
+  },
+  "extDescription": {
+    "message": "স্বয়ংক্রিয়ভাবে YouTube ভিডিওগুলি রিয়েল-টাইমে অনুবাদ করুন এবং আপনার ভাষায় চালান।",
+    "description": ""
+  },
+  "login": {
+    "message": "লগইন",
+    "description": "Login button text"
+  },
+  "logout": {
+    "message": "লগআউট",
+    "description": "Logout tooltip"
+  },
+  "pro": {
+    "message": "প্রো",
+    "description": "Pro subscription badge"
+  },
+  "free": {
+    "message": "বিনামূল্যে",
+    "description": "Free subscription badge"
+  },
+  "freeTrial": {
+    "message": "বিনামূল্যে ট্রায়াল:",
+    "description": "Free trial label"
+  },
+  "minute": {
+    "message": "মিনিট",
+    "description": "Singular minute"
+  },
+  "minutes": {
+    "message": "মিনিট",
+    "description": "Plural minutes"
+  },
+  "left": {
+    "message": "বাকি",
+    "description": "Remaining quota"
+  },
+  "upgrade": {
+    "message": "আপগ্রেড",
+    "description": "Upgrade button"
+  },
+  "noFreeMinutes": {
+    "message": "কোনো বিনামূল্যে মিনিট নেই",
+    "description": "No free quota message"
+  },
+  "upgradeToPro": {
+    "message": "প্রো-তে আপগ্রেড করুন",
+    "description": "Upgrade to pro button"
+  },
+  "credits": {
+    "message": "ক্রেডিট:",
+    "description": "Credits label"
+  },
+  "buyMore": {
+    "message": "আরও কিনুন",
+    "description": "Buy more button"
+  },
+  "monthly": {
+    "message": "মাসিক:",
+    "description": "Monthly quota label"
+  },
+  "unlimited": {
+    "message": "সীমাহীন",
+    "description": "Unlimited quota"
+  },
+  "monthlyQuotaExhaustedCredits": {
+    "message": "মাসিক কোটা শেষ। ক্রেডিট:",
+    "description": "Monthly quota exhausted with credits available"
+  },
+  "monthlyQuotaExhaustedNoCredits": {
+    "message": "মাসিক কোটা শেষ, কোনো ক্রেডিট নেই",
+    "description": "Monthly quota exhausted without credits"
+  },
+  "feedbackSupport": {
+    "message": "প্রতিক্রিয়া এবং সহায়তা:",
+    "description": "Feedback section title"
+  },
+  "privacyNotice": {
+    "message": "আমরা আপনার গোপনীয়তা এবং ডেটা নিরাপত্তা রক্ষায় 100% প্রতিশ্রুতিবদ্ধ",
+    "description": "Privacy notice text"
+  },
+  "openYoutube": {
+    "message": "YouTube খুলুন",
+    "description": "Open YouTube link"
+  },
+  "targetLanguage": {
+    "message": "লক্ষ্য ভাষা",
+    "description": "Target language label"
+  },
+  "selectTargetLanguage": {
+    "message": "অনুগ্রহ করে লক্ষ্য ভাষা নির্বাচন করুন",
+    "description": "Target language placeholder"
+  },
+  "voice": {
+    "message": "কণ্ঠস্বর",
+    "description": "Voice label"
+  },
+  "originalVolume": {
+    "message": "মূল শব্দের ভলিউম",
+    "description": "Original volume label"
+  },
+  "volumeHint": {
+    "message": "আমরা YouTube ভিডিওর মূল অডিও নিঃশব্দ করেছি এবং শুধুমাত্র অনুবাদিত সাবটাইটেল চালাব। আপনি মূল অডিওর সাথে অনুপাত সামঞ্জস্য করতে পারেন।",
+    "description": "Volume hint text"
+  },
+  "saveSettings": {
+    "message": "সেটিংস সংরক্ষণ করুন",
+    "description": "Save settings button"
+  },
+  "selectLanguageFirst": {
+    "message": "অনুগ্রহ করে প্রথমে ভাষা নির্বাচন করুন",
+    "description": "Error message when no language selected"
+  },
+  "settingsSaved": {
+    "message": "সেটিংস সফলভাবে সংরক্ষিত হয়েছে",
+    "description": "Success message after saving settings"
+  }
+}

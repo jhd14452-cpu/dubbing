@@ -1,0 +1,122 @@
+{
+  "extName": {
+    "message": "YouTube Tulkotājs & Video Dublēšana",
+    "description": ""
+  },
+  "extDescription": {
+    "message": "Automātiski tulkojiet YouTube videoklipus reāllaikā un atskaņojiet tos savā valodā.",
+    "description": ""
+  },
+  "login": {
+    "message": "Pieteikties",
+    "description": "Login button text"
+  },
+  "logout": {
+    "message": "Izrakstīties",
+    "description": "Logout tooltip"
+  },
+  "pro": {
+    "message": "Pro",
+    "description": "Pro subscription badge"
+  },
+  "free": {
+    "message": "Bezmaksas",
+    "description": "Free subscription badge"
+  },
+  "freeTrial": {
+    "message": "Bezmaksas izmēģinājums:",
+    "description": "Free trial label"
+  },
+  "minute": {
+    "message": "minūte",
+    "description": "Singular minute"
+  },
+  "minutes": {
+    "message": "minūtes",
+    "description": "Plural minutes"
+  },
+  "left": {
+    "message": "atlicis",
+    "description": "Remaining quota"
+  },
+  "upgrade": {
+    "message": "Jaunināt",
+    "description": "Upgrade button"
+  },
+  "noFreeMinutes": {
+    "message": "Nav bezmaksas minūšu",
+    "description": "No free quota message"
+  },
+  "upgradeToPro": {
+    "message": "Jaunināt uz Pro",
+    "description": "Upgrade to pro button"
+  },
+  "credits": {
+    "message": "Kredīti:",
+    "description": "Credits label"
+  },
+  "buyMore": {
+    "message": "Pirkt vairāk",
+    "description": "Buy more button"
+  },
+  "monthly": {
+    "message": "Mēnesī:",
+    "description": "Monthly quota label"
+  },
+  "unlimited": {
+    "message": "Neierobežoti",
+    "description": "Unlimited quota"
+  },
+  "monthlyQuotaExhaustedCredits": {
+    "message": "Mēneša kvota izsmelts. Kredīti:",
+    "description": "Monthly quota exhausted with credits available"
+  },
+  "monthlyQuotaExhaustedNoCredits": {
+    "message": "Mēneša kvota izsmelts, nav kredītu",
+    "description": "Monthly quota exhausted without credits"
+  },
+  "feedbackSupport": {
+    "message": "Atsauksmes un atbalsts:",
+    "description": "Feedback section title"
+  },
+  "privacyNotice": {
+    "message": "Mēs esam 100% apņēmušies aizsargāt jūsu privātumu un datu drošību",
+    "description": "Privacy notice text"
+  },
+  "openYoutube": {
+    "message": "Atvērt YouTube",
+    "description": "Open YouTube link"
+  },
+  "targetLanguage": {
+    "message": "Mērķa valoda",
+    "description": "Target language label"
+  },
+  "selectTargetLanguage": {
+    "message": "Lūdzu, izvēlieties mērķa valodu",
+    "description": "Target language placeholder"
+  },
+  "voice": {
+    "message": "Balss",
+    "description": "Voice label"
+  },
+  "originalVolume": {
+    "message": "Oriģinālais skaļums",
+    "description": "Original volume label"
+  },
+  "volumeHint": {
+    "message": "Mēs esam izslēguši YouTube video oriģinālo skaņu un atskaņosim tikai tulkotos subtitrus. Varat pielāgot attiecību ar oriģinālo skaņu.",
+    "description": "Volume hint text"
+  },
+  "saveSettings": {
+    "message": "Saglabāt iestatījumus",
+    "description": "Save settings button"
+  },
+  "selectLanguageFirst": {
+    "message": "Lūdzu, vispirms izvēlieties valodu",
+    "description": "Error message when no language selected"
+  },
+  "settingsSaved": {
+    "message": "Iestatījumi veiksmīgi saglabāti",
+    "description": "Success message after saving settings"
+  }
+}

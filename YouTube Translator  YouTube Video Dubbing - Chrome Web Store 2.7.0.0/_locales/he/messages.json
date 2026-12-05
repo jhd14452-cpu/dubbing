@@ -1,0 +1,122 @@
+{
+  "extName": {
+    "message": "מתרגם YouTube ודיבוב וידאו",
+    "description": ""
+  },
+  "extDescription": {
+    "message": "תרגם אוטומטית סרטוני YouTube בזמן אמת והפעל אותם בשפה שלך.",
+    "description": ""
+  },
+  "login": {
+    "message": "התחברות",
+    "description": "Login button text"
+  },
+  "logout": {
+    "message": "התנתקות",
+    "description": "Logout tooltip"
+  },
+  "pro": {
+    "message": "פרו",
+    "description": "Pro subscription badge"
+  },
+  "free": {
+    "message": "חינם",
+    "description": "Free subscription badge"
+  },
+  "freeTrial": {
+    "message": "תקופת ניסיון חינם:",
+    "description": "Free trial label"
+  },
+  "minute": {
+    "message": "דקה",
+    "description": "Singular minute"
+  },
+  "minutes": {
+    "message": "דקות",
+    "description": "Plural minutes"
+  },
+  "left": {
+    "message": "נותרו",
+    "description": "Remaining quota"
+  },
+  "upgrade": {
+    "message": "שדרג",
+    "description": "Upgrade button"
+  },
+  "noFreeMinutes": {
+    "message": "אין דקות חינם נותרות",
+    "description": "No free quota message"
+  },
+  "upgradeToPro": {
+    "message": "שדרג לפרו",
+    "description": "Upgrade to pro button"
+  },
+  "credits": {
+    "message": "קרדיטים:",
+    "description": "Credits label"
+  },
+  "buyMore": {
+    "message": "קנה עוד",
+    "description": "Buy more button"
+  },
+  "monthly": {
+    "message": "חודשי:",
+    "description": "Monthly quota label"
+  },
+  "unlimited": {
+    "message": "ללא הגבלה",
+    "description": "Unlimited quota"
+  },
+  "monthlyQuotaExhaustedCredits": {
+    "message": "מכסה חודשית נגמרה. קרדיטים:",
+    "description": "Monthly quota exhausted with credits available"
+  },
+  "monthlyQuotaExhaustedNoCredits": {
+    "message": "מכסה חודשית נגמרה, אין קרדיטים",
+    "description": "Monthly quota exhausted without credits"
+  },
+  "feedbackSupport": {
+    "message": "משוב ותמיכה:",
+    "description": "Feedback section title"
+  },
+  "privacyNotice": {
+    "message": "אנו מחויבים ב-100% להגנה על פרטיותך ואבטחת הנתונים שלך",
+    "description": "Privacy notice text"
+  },
+  "openYoutube": {
+    "message": "פתח YouTube",
+    "description": "Open YouTube link"
+  },
+  "targetLanguage": {
+    "message": "שפת יעד",
+    "description": "Target language label"
+  },
+  "selectTargetLanguage": {
+    "message": "אנא בחר שפת יעד",
+    "description": "Target language placeholder"
+  },
+  "voice": {
+    "message": "קול",
+    "description": "Voice label"
+  },
+  "originalVolume": {
+    "message": "עוצמת קול מקורית",
+    "description": "Original volume label"
+  },
+  "volumeHint": {
+    "message": "השתקנו את השמע המקורי של סרטון YouTube ונשמיע רק את הכתוביות המתורגמות. תוכל להתאים את היחס עם השמע המקורי.",
+    "description": "Volume hint text"
+  },
+  "saveSettings": {
+    "message": "שמור הגדרות",
+    "description": "Save settings button"
+  },
+  "selectLanguageFirst": {
+    "message": "אנא בחר שפה תחילה",
+    "description": "Error message when no language selected"
+  },
+  "settingsSaved": {
+    "message": "ההגדרות נשמרו בהצלחה",
+    "description": "Success message after saving settings"
+  }
+}

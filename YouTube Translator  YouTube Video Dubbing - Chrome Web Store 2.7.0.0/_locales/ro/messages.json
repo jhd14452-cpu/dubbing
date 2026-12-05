@@ -1,0 +1,122 @@
+{
+  "extName": {
+    "message": "Traducător YouTube & Dublare Video",
+    "description": ""
+  },
+  "extDescription": {
+    "message": "Traduceți automat videoclipurile YouTube în timp real și redați-le în limba dvs.",
+    "description": ""
+  },
+  "login": {
+    "message": "Autentificare",
+    "description": "Login button text"
+  },
+  "logout": {
+    "message": "Deconectare",
+    "description": "Logout tooltip"
+  },
+  "pro": {
+    "message": "Pro",
+    "description": "Pro subscription badge"
+  },
+  "free": {
+    "message": "Gratuit",
+    "description": "Free subscription badge"
+  },
+  "freeTrial": {
+    "message": "Perioadă de probă gratuită:",
+    "description": "Free trial label"
+  },
+  "minute": {
+    "message": "minut",
+    "description": "Singular minute"
+  },
+  "minutes": {
+    "message": "minute",
+    "description": "Plural minutes"
+  },
+  "left": {
+    "message": "rămase",
+    "description": "Remaining quota"
+  },
+  "upgrade": {
+    "message": "Actualizare",
+    "description": "Upgrade button"
+  },
+  "noFreeMinutes": {
+    "message": "Nu mai sunt minute gratuite",
+    "description": "No free quota message"
+  },
+  "upgradeToPro": {
+    "message": "Actualizare la Pro",
+    "description": "Upgrade to pro button"
+  },
+  "credits": {
+    "message": "Credite:",
+    "description": "Credits label"
+  },
+  "buyMore": {
+    "message": "Cumpărați mai mult",
+    "description": "Buy more button"
+  },
+  "monthly": {
+    "message": "Lunar:",
+    "description": "Monthly quota label"
+  },
+  "unlimited": {
+    "message": "Nelimitat",
+    "description": "Unlimited quota"
+  },
+  "monthlyQuotaExhaustedCredits": {
+    "message": "Cota lunară epuizată. Credite:",
+    "description": "Monthly quota exhausted with credits available"
+  },
+  "monthlyQuotaExhaustedNoCredits": {
+    "message": "Cota lunară epuizată, fără credite disponibile",
+    "description": "Monthly quota exhausted without credits"
+  },
+  "feedbackSupport": {
+    "message": "Feedback și suport:",
+    "description": "Feedback section title"
+  },
+  "privacyNotice": {
+    "message": "Suntem 100% dedicați protejării confidențialității și securității datelor dvs.",
+    "description": "Privacy notice text"
+  },
+  "openYoutube": {
+    "message": "Deschide YouTube",
+    "description": "Open YouTube link"
+  },
+  "targetLanguage": {
+    "message": "Limba țintă",
+    "description": "Target language label"
+  },
+  "selectTargetLanguage": {
+    "message": "Vă rugăm să selectați limba țintă",
+    "description": "Target language placeholder"
+  },
+  "voice": {
+    "message": "Voce",
+    "description": "Voice label"
+  },
+  "originalVolume": {
+    "message": "Volum original",
+    "description": "Original volume label"
+  },
+  "volumeHint": {
+    "message": "Am dezactivat sunetul original al videoclipului YouTube și vom reda doar subtitrările traduse. Puteți ajusta raportul cu sunetul original.",
+    "description": "Volume hint text"
+  },
+  "saveSettings": {
+    "message": "Salvează setările",
+    "description": "Save settings button"
+  },
+  "selectLanguageFirst": {
+    "message": "Vă rugăm să selectați mai întâi o limbă",
+    "description": "Error message when no language selected"
+  },
+  "settingsSaved": {
+    "message": "Setările au fost salvate cu succes",
+    "description": "Success message after saving settings"
+  }
+}

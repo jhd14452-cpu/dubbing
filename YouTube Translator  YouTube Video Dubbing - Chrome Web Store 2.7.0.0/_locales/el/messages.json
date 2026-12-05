@@ -1,0 +1,122 @@
+{
+  "extName": {
+    "message": "YouTube Μεταφραστής & Μεταγλώττιση Βίντεο",
+    "description": ""
+  },
+  "extDescription": {
+    "message": "Μεταφράστε αυτόματα βίντεο YouTube σε πραγματικό χρόνο και αναπαράγετέ τα στη γλώσσα σας.",
+    "description": ""
+  },
+  "login": {
+    "message": "Σύνδεση",
+    "description": "Login button text"
+  },
+  "logout": {
+    "message": "Αποσύνδεση",
+    "description": "Logout tooltip"
+  },
+  "pro": {
+    "message": "Pro",
+    "description": "Pro subscription badge"
+  },
+  "free": {
+    "message": "Δωρεάν",
+    "description": "Free subscription badge"
+  },
+  "freeTrial": {
+    "message": "Δωρεάν δοκιμή:",
+    "description": "Free trial label"
+  },
+  "minute": {
+    "message": "λεπτό",
+    "description": "Singular minute"
+  },
+  "minutes": {
+    "message": "λεπτά",
+    "description": "Plural minutes"
+  },
+  "left": {
+    "message": "απομένουν",
+    "description": "Remaining quota"
+  },
+  "upgrade": {
+    "message": "Αναβάθμιση",
+    "description": "Upgrade button"
+  },
+  "noFreeMinutes": {
+    "message": "Δεν απομένουν δωρεάν λεπτά",
+    "description": "No free quota message"
+  },
+  "upgradeToPro": {
+    "message": "Αναβάθμιση σε Pro",
+    "description": "Upgrade to pro button"
+  },
+  "credits": {
+    "message": "Πιστώσεις:",
+    "description": "Credits label"
+  },
+  "buyMore": {
+    "message": "Αγοράστε περισσότερα",
+    "description": "Buy more button"
+  },
+  "monthly": {
+    "message": "Μηνιαία:",
+    "description": "Monthly quota label"
+  },
+  "unlimited": {
+    "message": "Απεριόριστο",
+    "description": "Unlimited quota"
+  },
+  "monthlyQuotaExhaustedCredits": {
+    "message": "Μηνιαίο όριο εξαντλήθηκε. Πιστώσεις:",
+    "description": "Monthly quota exhausted with credits available"
+  },
+  "monthlyQuotaExhaustedNoCredits": {
+    "message": "Μηνιαίο όριο εξαντλήθηκε, χωρίς πιστώσεις",
+    "description": "Monthly quota exhausted without credits"
+  },
+  "feedbackSupport": {
+    "message": "Σχόλια & Υποστήριξη:",
+    "description": "Feedback section title"
+  },
+  "privacyNotice": {
+    "message": "Είμαστε 100% αφοσιωμένοι στην προστασία της ιδιωτικότητας και της ασφάλειας των δεδομένων σας",
+    "description": "Privacy notice text"
+  },
+  "openYoutube": {
+    "message": "Άνοιγμα YouTube",
+    "description": "Open YouTube link"
+  },
+  "targetLanguage": {
+    "message": "Γλώσσα στόχος",
+    "description": "Target language label"
+  },
+  "selectTargetLanguage": {
+    "message": "Επιλέξτε γλώσσα στόχο",
+    "description": "Target language placeholder"
+  },
+  "voice": {
+    "message": "Φωνή",
+    "description": "Voice label"
+  },
+  "originalVolume": {
+    "message": "Αρχική ένταση",
+    "description": "Original volume label"
+  },
+  "volumeHint": {
+    "message": "Έχουμε σιγήσει τον αρχικό ήχο του βίντεο YouTube και θα αναπαράγουμε μόνο τους μεταφρασμένους υπότιτλους. Μπορείτε να προσαρμόσετε την αναλογία με τον αρχικό ήχο.",
+    "description": "Volume hint text"
+  },
+  "saveSettings": {
+    "message": "Αποθήκευση ρυθμίσεων",
+    "description": "Save settings button"
+  },
+  "selectLanguageFirst": {
+    "message": "Επιλέξτε πρώτα μια γλώσσα",
+    "description": "Error message when no language selected"
+  },
+  "settingsSaved": {
+    "message": "Οι ρυθμίσεις αποθηκεύτηκαν",
+    "description": "Success message after saving settings"
+  }
+}

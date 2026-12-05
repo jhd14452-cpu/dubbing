@@ -1,0 +1,122 @@
+{
+  "extName": {
+    "message": "YouTube Преводач & Дублиране на Видео",
+    "description": ""
+  },
+  "extDescription": {
+    "message": "Автоматично превеждайте видеоклипове в YouTube в реално време и ги възпроизвеждайте на вашия език.",
+    "description": ""
+  },
+  "login": {
+    "message": "Вход",
+    "description": "Login button text"
+  },
+  "logout": {
+    "message": "Изход",
+    "description": "Logout tooltip"
+  },
+  "pro": {
+    "message": "Про",
+    "description": "Pro subscription badge"
+  },
+  "free": {
+    "message": "Безплатно",
+    "description": "Free subscription badge"
+  },
+  "freeTrial": {
+    "message": "Безплатен пробен период:",
+    "description": "Free trial label"
+  },
+  "minute": {
+    "message": "минута",
+    "description": "Singular minute"
+  },
+  "minutes": {
+    "message": "минути",
+    "description": "Plural minutes"
+  },
+  "left": {
+    "message": "остават",
+    "description": "Remaining quota"
+  },
+  "upgrade": {
+    "message": "Надграждане",
+    "description": "Upgrade button"
+  },
+  "noFreeMinutes": {
+    "message": "Няма безплатни минути",
+    "description": "No free quota message"
+  },
+  "upgradeToPro": {
+    "message": "Надградете до Pro",
+    "description": "Upgrade to pro button"
+  },
+  "credits": {
+    "message": "Кредити:",
+    "description": "Credits label"
+  },
+  "buyMore": {
+    "message": "Купете още",
+    "description": "Buy more button"
+  },
+  "monthly": {
+    "message": "Месечно:",
+    "description": "Monthly quota label"
+  },
+  "unlimited": {
+    "message": "Неограничено",
+    "description": "Unlimited quota"
+  },
+  "monthlyQuotaExhaustedCredits": {
+    "message": "Месечната квота е изчерпана. Кредити:",
+    "description": "Monthly quota exhausted with credits available"
+  },
+  "monthlyQuotaExhaustedNoCredits": {
+    "message": "Месечната квота е изчерпана, няма кредити",
+    "description": "Monthly quota exhausted without credits"
+  },
+  "feedbackSupport": {
+    "message": "Обратна връзка и поддръжка:",
+    "description": "Feedback section title"
+  },
+  "privacyNotice": {
+    "message": "Ние сме 100% ангажирани да защитим вашата поверителност и сигурност на данните",
+    "description": "Privacy notice text"
+  },
+  "openYoutube": {
+    "message": "Отвори YouTube",
+    "description": "Open YouTube link"
+  },
+  "targetLanguage": {
+    "message": "Целеви език",
+    "description": "Target language label"
+  },
+  "selectTargetLanguage": {
+    "message": "Моля, изберете целеви език",
+    "description": "Target language placeholder"
+  },
+  "voice": {
+    "message": "Глас",
+    "description": "Voice label"
+  },
+  "originalVolume": {
+    "message": "Оригинална сила на звука",
+    "description": "Original volume label"
+  },
+  "volumeHint": {
+    "message": "Заглушихме оригиналния звук на видеото в YouTube и ще възпроизвеждаме само преведените субтитри. Можете да регулирате съотношението с оригиналния звук.",
+    "description": "Volume hint text"
+  },
+  "saveSettings": {
+    "message": "Запази настройките",
+    "description": "Save settings button"
+  },
+  "selectLanguageFirst": {
+    "message": "Моля, първо изберете език",
+    "description": "Error message when no language selected"
+  },
+  "settingsSaved": {
+    "message": "Настройките са запазени успешно",
+    "description": "Success message after saving settings"
+  }
+}

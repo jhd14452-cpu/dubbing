@@ -1,0 +1,122 @@
+{
+  "extName": {
+    "message": "YouTube Translator at Video Dubbing",
+    "description": ""
+  },
+  "extDescription": {
+    "message": "Awtomatikong isalin ang mga video sa YouTube sa real-time at i-play ang mga ito sa iyong wika.",
+    "description": ""
+  },
+  "login": {
+    "message": "Mag-login",
+    "description": "Login button text"
+  },
+  "logout": {
+    "message": "Mag-logout",
+    "description": "Logout tooltip"
+  },
+  "pro": {
+    "message": "Pro",
+    "description": "Pro subscription badge"
+  },
+  "free": {
+    "message": "Libre",
+    "description": "Free subscription badge"
+  },
+  "freeTrial": {
+    "message": "Libreng pagsubok:",
+    "description": "Free trial label"
+  },
+  "minute": {
+    "message": "minuto",
+    "description": "Singular minute"
+  },
+  "minutes": {
+    "message": "minuto",
+    "description": "Plural minutes"
+  },
+  "left": {
+    "message": "natitira",
+    "description": "Remaining quota"
+  },
+  "upgrade": {
+    "message": "I-upgrade",
+    "description": "Upgrade button"
+  },
+  "noFreeMinutes": {
+    "message": "Walang libreng minuto",
+    "description": "No free quota message"
+  },
+  "upgradeToPro": {
+    "message": "I-upgrade sa Pro",
+    "description": "Upgrade to pro button"
+  },
+  "credits": {
+    "message": "Mga kredito:",
+    "description": "Credits label"
+  },
+  "buyMore": {
+    "message": "Bumili pa",
+    "description": "Buy more button"
+  },
+  "monthly": {
+    "message": "Buwanan:",
+    "description": "Monthly quota label"
+  },
+  "unlimited": {
+    "message": "Walang limitasyon",
+    "description": "Unlimited quota"
+  },
+  "monthlyQuotaExhaustedCredits": {
+    "message": "Naubos ang buwanang quota. Mga kredito:",
+    "description": "Monthly quota exhausted with credits available"
+  },
+  "monthlyQuotaExhaustedNoCredits": {
+    "message": "Naubos ang buwanang quota, walang kredito",
+    "description": "Monthly quota exhausted without credits"
+  },
+  "feedbackSupport": {
+    "message": "Feedback at Suporta:",
+    "description": "Feedback section title"
+  },
+  "privacyNotice": {
+    "message": "100% kami ay nakatuon sa pagprotekta ng iyong privacy at seguridad ng data",
+    "description": "Privacy notice text"
+  },
+  "openYoutube": {
+    "message": "Buksan ang YouTube",
+    "description": "Open YouTube link"
+  },
+  "targetLanguage": {
+    "message": "Target na wika",
+    "description": "Target language label"
+  },
+  "selectTargetLanguage": {
+    "message": "Pumili ng target na wika",
+    "description": "Target language placeholder"
+  },
+  "voice": {
+    "message": "Boses",
+    "description": "Voice label"
+  },
+  "originalVolume": {
+    "message": "Orihinal na volume ng tunog",
+    "description": "Original volume label"
+  },
+  "volumeHint": {
+    "message": "Na-mute namin ang orihinal na audio ng YouTube video at i-play lang ang mga isinalin na subtitle. Maaari mong i-adjust ang ratio sa orihinal na audio.",
+    "description": "Volume hint text"
+  },
+  "saveSettings": {
+    "message": "I-save ang mga setting",
+    "description": "Save settings button"
+  },
+  "selectLanguageFirst": {
+    "message": "Pumili muna ng wika",
+    "description": "Error message when no language selected"
+  },
+  "settingsSaved": {
+    "message": "Matagumpay na na-save ang mga setting",
+    "description": "Success message after saving settings"
+  }
+}

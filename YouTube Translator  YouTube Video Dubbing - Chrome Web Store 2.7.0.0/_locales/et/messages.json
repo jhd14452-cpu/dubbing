@@ -1,0 +1,122 @@
+{
+  "extName": {
+    "message": "YouTube Tõlkija & Video Dubleerimine",
+    "description": ""
+  },
+  "extDescription": {
+    "message": "Tõlkige YouTube'i videoid automaatselt reaalajas ja esitage neid oma keeles.",
+    "description": ""
+  },
+  "login": {
+    "message": "Logi sisse",
+    "description": "Login button text"
+  },
+  "logout": {
+    "message": "Logi välja",
+    "description": "Logout tooltip"
+  },
+  "pro": {
+    "message": "Pro",
+    "description": "Pro subscription badge"
+  },
+  "free": {
+    "message": "Tasuta",
+    "description": "Free subscription badge"
+  },
+  "freeTrial": {
+    "message": "Tasuta prooviperiood:",
+    "description": "Free trial label"
+  },
+  "minute": {
+    "message": "minut",
+    "description": "Singular minute"
+  },
+  "minutes": {
+    "message": "minutit",
+    "description": "Plural minutes"
+  },
+  "left": {
+    "message": "jäänud",
+    "description": "Remaining quota"
+  },
+  "upgrade": {
+    "message": "Uuenda",
+    "description": "Upgrade button"
+  },
+  "noFreeMinutes": {
+    "message": "Tasuta minuteid pole",
+    "description": "No free quota message"
+  },
+  "upgradeToPro": {
+    "message": "Uuenda Pro-ks",
+    "description": "Upgrade to pro button"
+  },
+  "credits": {
+    "message": "Krediidid:",
+    "description": "Credits label"
+  },
+  "buyMore": {
+    "message": "Osta rohkem",
+    "description": "Buy more button"
+  },
+  "monthly": {
+    "message": "Igakuine:",
+    "description": "Monthly quota label"
+  },
+  "unlimited": {
+    "message": "Piiramatu",
+    "description": "Unlimited quota"
+  },
+  "monthlyQuotaExhaustedCredits": {
+    "message": "Igakuine kvoot ammendunud. Krediidid:",
+    "description": "Monthly quota exhausted with credits available"
+  },
+  "monthlyQuotaExhaustedNoCredits": {
+    "message": "Igakuine kvoot ammendunud, krediite pole",
+    "description": "Monthly quota exhausted without credits"
+  },
+  "feedbackSupport": {
+    "message": "Tagasiside ja tugi:",
+    "description": "Feedback section title"
+  },
+  "privacyNotice": {
+    "message": "Oleme 100% pühendunud teie privaatsuse ja andmeturbe kaitsmisele",
+    "description": "Privacy notice text"
+  },
+  "openYoutube": {
+    "message": "Ava YouTube",
+    "description": "Open YouTube link"
+  },
+  "targetLanguage": {
+    "message": "Sihtkeel",
+    "description": "Target language label"
+  },
+  "selectTargetLanguage": {
+    "message": "Palun valige sihtkeel",
+    "description": "Target language placeholder"
+  },
+  "voice": {
+    "message": "Hääl",
+    "description": "Voice label"
+  },
+  "originalVolume": {
+    "message": "Algne helitugevus",
+    "description": "Original volume label"
+  },
+  "volumeHint": {
+    "message": "Oleme YouTube'i video algse heli vaigistanud ja esitame ainult tõlgitud subtiitreid. Saate kohandada suhet algse heliga.",
+    "description": "Volume hint text"
+  },
+  "saveSettings": {
+    "message": "Salvesta seaded",
+    "description": "Save settings button"
+  },
+  "selectLanguageFirst": {
+    "message": "Palun valige esmalt keel",
+    "description": "Error message when no language selected"
+  },
+  "settingsSaved": {
+    "message": "Seaded on edukalt salvestatud",
+    "description": "Success message after saving settings"
+  }
+}

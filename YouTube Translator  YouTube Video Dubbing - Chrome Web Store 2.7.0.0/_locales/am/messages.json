@@ -1,0 +1,122 @@
+{
+  "extName": {
+    "message": "YouTube ተርጓሚ እና ቪዲዮ ድምጽ ማስገባት",
+    "description": ""
+  },
+  "extDescription": {
+    "message": "የYouTube ቪዲዮዎችን በቅጽበት በራስ-ሰር ይተርጉሙ እና በቋንቋዎ ያጫውቱ።",
+    "description": ""
+  },
+  "login": {
+    "message": "ግባ",
+    "description": "Login button text"
+  },
+  "logout": {
+    "message": "ውጣ",
+    "description": "Logout tooltip"
+  },
+  "pro": {
+    "message": "ፕሮ",
+    "description": "Pro subscription badge"
+  },
+  "free": {
+    "message": "ነፃ",
+    "description": "Free subscription badge"
+  },
+  "freeTrial": {
+    "message": "ነፃ ሙከራ:",
+    "description": "Free trial label"
+  },
+  "minute": {
+    "message": "ደቂቃ",
+    "description": "Singular minute"
+  },
+  "minutes": {
+    "message": "ደቂቃዎች",
+    "description": "Plural minutes"
+  },
+  "left": {
+    "message": "ቀሪ",
+    "description": "Remaining quota"
+  },
+  "upgrade": {
+    "message": "አሻሽል",
+    "description": "Upgrade button"
+  },
+  "noFreeMinutes": {
+    "message": "ነፃ ደቂቃዎች የሉም",
+    "description": "No free quota message"
+  },
+  "upgradeToPro": {
+    "message": "ወደ ፕሮ አሻሽል",
+    "description": "Upgrade to pro button"
+  },
+  "credits": {
+    "message": "ክሬዲቶች:",
+    "description": "Credits label"
+  },
+  "buyMore": {
+    "message": "ተጨማሪ ግዛ",
+    "description": "Buy more button"
+  },
+  "monthly": {
+    "message": "ወርሃዊ:",
+    "description": "Monthly quota label"
+  },
+  "unlimited": {
+    "message": "ያልተገደበ",
+    "description": "Unlimited quota"
+  },
+  "monthlyQuotaExhaustedCredits": {
+    "message": "ወርሃዊ ኮታ አልቋል። ክሬዲቶች:",
+    "description": "Monthly quota exhausted with credits available"
+  },
+  "monthlyQuotaExhaustedNoCredits": {
+    "message": "ወርሃዊ ኮታ አልቋል፣ ክሬዲቶች የሉም",
+    "description": "Monthly quota exhausted without credits"
+  },
+  "feedbackSupport": {
+    "message": "አስተያየት እና ድጋፍ:",
+    "description": "Feedback section title"
+  },
+  "privacyNotice": {
+    "message": "የእርስዎን ግላዊነት እና የውሂብ ደህንነት ለመጠበቅ 100% ቁርጠኞች ነን",
+    "description": "Privacy notice text"
+  },
+  "openYoutube": {
+    "message": "YouTube ክፈት",
+    "description": "Open YouTube link"
+  },
+  "targetLanguage": {
+    "message": "ዒላማ ቋንቋ",
+    "description": "Target language label"
+  },
+  "selectTargetLanguage": {
+    "message": "እባክዎ ዒላማ ቋንቋ ይምረጡ",
+    "description": "Target language placeholder"
+  },
+  "voice": {
+    "message": "ድምጽ",
+    "description": "Voice label"
+  },
+  "originalVolume": {
+    "message": "የመጀመሪያ ድምጽ መጠን",
+    "description": "Original volume label"
+  },
+  "volumeHint": {
+    "message": "የYouTube ቪዲዮውን የመጀመሪያ ድምጽ ዝም አድርገናል እና የተተረጎሙ ንዑስ ጽሁፎችን ብቻ እናጫውታለን። ከመጀመሪያው ድምጽ ጋር ያለውን ምጣኔ ማስተካከል ይችላሉ።",
+    "description": "Volume hint text"
+  },
+  "saveSettings": {
+    "message": "ቅንብሮችን አስቀምጥ",
+    "description": "Save settings button"
+  },
+  "selectLanguageFirst": {
+    "message": "እባክዎ መጀመሪያ ቋንቋ ይምረጡ",
+    "description": "Error message when no language selected"
+  },
+  "settingsSaved": {
+    "message": "ቅንብሮች በተሳካ ሁኔታ ተቀምጠዋል",
+    "description": "Success message after saving settings"
+  }
+}

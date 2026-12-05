@@ -1,0 +1,122 @@
+{
+  "extName": {
+    "message": "YouTube Vertėjas & Vaizdo Įrašų Dubliavimas",
+    "description": ""
+  },
+  "extDescription": {
+    "message": "Automatiškai verčia YouTube vaizdo įrašus realiuoju laiku ir leidžia juos jūsų kalba.",
+    "description": ""
+  },
+  "login": {
+    "message": "Prisijungti",
+    "description": "Login button text"
+  },
+  "logout": {
+    "message": "Atsijungti",
+    "description": "Logout tooltip"
+  },
+  "pro": {
+    "message": "Pro",
+    "description": "Pro subscription badge"
+  },
+  "free": {
+    "message": "Nemokama",
+    "description": "Free subscription badge"
+  },
+  "freeTrial": {
+    "message": "Nemokamas bandomasis laikotarpis:",
+    "description": "Free trial label"
+  },
+  "minute": {
+    "message": "minutė",
+    "description": "Singular minute"
+  },
+  "minutes": {
+    "message": "minučių",
+    "description": "Plural minutes"
+  },
+  "left": {
+    "message": "liko",
+    "description": "Remaining quota"
+  },
+  "upgrade": {
+    "message": "Atnaujinti",
+    "description": "Upgrade button"
+  },
+  "noFreeMinutes": {
+    "message": "Nėra nemokamų minučių",
+    "description": "No free quota message"
+  },
+  "upgradeToPro": {
+    "message": "Atnaujinti į Pro",
+    "description": "Upgrade to pro button"
+  },
+  "credits": {
+    "message": "Kreditai:",
+    "description": "Credits label"
+  },
+  "buyMore": {
+    "message": "Pirkti daugiau",
+    "description": "Buy more button"
+  },
+  "monthly": {
+    "message": "Mėnesinis:",
+    "description": "Monthly quota label"
+  },
+  "unlimited": {
+    "message": "Neribota",
+    "description": "Unlimited quota"
+  },
+  "monthlyQuotaExhaustedCredits": {
+    "message": "Mėnesio kvota išnaudota. Kreditai:",
+    "description": "Monthly quota exhausted with credits available"
+  },
+  "monthlyQuotaExhaustedNoCredits": {
+    "message": "Mėnesio kvota išnaudota, nėra kreditų",
+    "description": "Monthly quota exhausted without credits"
+  },
+  "feedbackSupport": {
+    "message": "Atsiliepimai ir palaikymas:",
+    "description": "Feedback section title"
+  },
+  "privacyNotice": {
+    "message": "Esame 100% įsipareigoję saugoti jūsų privatumą ir duomenų saugumą",
+    "description": "Privacy notice text"
+  },
+  "openYoutube": {
+    "message": "Atidaryti YouTube",
+    "description": "Open YouTube link"
+  },
+  "targetLanguage": {
+    "message": "Tikslinė kalba",
+    "description": "Target language label"
+  },
+  "selectTargetLanguage": {
+    "message": "Pasirinkite tikslinę kalbą",
+    "description": "Target language placeholder"
+  },
+  "voice": {
+    "message": "Balsas",
+    "description": "Voice label"
+  },
+  "originalVolume": {
+    "message": "Originalus garsumas",
+    "description": "Original volume label"
+  },
+  "volumeHint": {
+    "message": "Nutildėme originalų YouTube vaizdo įrašo garsą ir leisime tik išverstus subtitrus. Galite koreguoti santykį su originaliu garsu.",
+    "description": "Volume hint text"
+  },
+  "saveSettings": {
+    "message": "Išsaugoti nustatymus",
+    "description": "Save settings button"
+  },
+  "selectLanguageFirst": {
+    "message": "Pirmiausia pasirinkite kalbą",
+    "description": "Error message when no language selected"
+  },
+  "settingsSaved": {
+    "message": "Nustatymai sėkmingai išsaugoti",
+    "description": "Success message after saving settings"
+  }
+}

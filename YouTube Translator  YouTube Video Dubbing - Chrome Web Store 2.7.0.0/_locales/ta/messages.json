@@ -1,0 +1,122 @@
+{
+  "extName": {
+    "message": "YouTube மொழிபெயர்ப்பாளர் & வீடியோ டப்பிங்",
+    "description": ""
+  },
+  "extDescription": {
+    "message": "YouTube வீடியோக்களை நிகழ்நேரத்தில் தானாக மொழிபெயர்த்து உங்கள் மொழியில் இயக்கவும்.",
+    "description": ""
+  },
+  "login": {
+    "message": "உள்நுழை",
+    "description": "Login button text"
+  },
+  "logout": {
+    "message": "வெளியேறு",
+    "description": "Logout tooltip"
+  },
+  "pro": {
+    "message": "புரோ",
+    "description": "Pro subscription badge"
+  },
+  "free": {
+    "message": "இலவசம்",
+    "description": "Free subscription badge"
+  },
+  "freeTrial": {
+    "message": "இலவச சோதனை:",
+    "description": "Free trial label"
+  },
+  "minute": {
+    "message": "நிமிடம்",
+    "description": "Singular minute"
+  },
+  "minutes": {
+    "message": "நிமிடங்கள்",
+    "description": "Plural minutes"
+  },
+  "left": {
+    "message": "மீதம்",
+    "description": "Remaining quota"
+  },
+  "upgrade": {
+    "message": "மேம்படுத்து",
+    "description": "Upgrade button"
+  },
+  "noFreeMinutes": {
+    "message": "இலவச நிமிடங்கள் இல்லை",
+    "description": "No free quota message"
+  },
+  "upgradeToPro": {
+    "message": "புரோவிற்கு மேம்படுத்து",
+    "description": "Upgrade to pro button"
+  },
+  "credits": {
+    "message": "கிரெடிட்கள்:",
+    "description": "Credits label"
+  },
+  "buyMore": {
+    "message": "மேலும் வாங்கு",
+    "description": "Buy more button"
+  },
+  "monthly": {
+    "message": "மாதாந்திர:",
+    "description": "Monthly quota label"
+  },
+  "unlimited": {
+    "message": "வரம்பற்ற",
+    "description": "Unlimited quota"
+  },
+  "monthlyQuotaExhaustedCredits": {
+    "message": "மாத ஒதுக்கீடு தீர்ந்தது. கிரெடிட்கள்:",
+    "description": "Monthly quota exhausted with credits available"
+  },
+  "monthlyQuotaExhaustedNoCredits": {
+    "message": "மாத ஒதுக்கீடு தீர்ந்தது, கிரெடிட்கள் இல்லை",
+    "description": "Monthly quota exhausted without credits"
+  },
+  "feedbackSupport": {
+    "message": "கருத்து மற்றும் ஆதரவு:",
+    "description": "Feedback section title"
+  },
+  "privacyNotice": {
+    "message": "உங்கள் தனியுரிமை மற்றும் தரவு பாதுகாப்பை பாதுகாக்க நாங்கள் 100% உறுதிபூண்டுள்ளோம்",
+    "description": "Privacy notice text"
+  },
+  "openYoutube": {
+    "message": "YouTube திறக்க",
+    "description": "Open YouTube link"
+  },
+  "targetLanguage": {
+    "message": "இலக்கு மொழி",
+    "description": "Target language label"
+  },
+  "selectTargetLanguage": {
+    "message": "இலக்கு மொழியைத் தேர்ந்தெடுக்கவும்",
+    "description": "Target language placeholder"
+  },
+  "voice": {
+    "message": "குரல்",
+    "description": "Voice label"
+  },
+  "originalVolume": {
+    "message": "அசல் ஒலி அளவு",
+    "description": "Original volume label"
+  },
+  "volumeHint": {
+    "message": "YouTube வீடியோவின் அசல் ஆடியோவை முடக்கி, மொழிபெயர்க்கப்பட்ட வசனங்களை மட்டும் இயக்குவோம். அசல் ஆடியோவுடன் விகிதத்தை சரிசெய்யலாம்.",
+    "description": "Volume hint text"
+  },
+  "saveSettings": {
+    "message": "அமைப்புகளைச் சேமி",
+    "description": "Save settings button"
+  },
+  "selectLanguageFirst": {
+    "message": "முதலில் மொழியைத் தேர்ந்தெடுக்கவும்",
+    "description": "Error message when no language selected"
+  },
+  "settingsSaved": {
+    "message": "அமைப்புகள் வெற்றிகரமாக சேமிக்கப்பட்டன",
+    "description": "Success message after saving settings"
+  }
+}

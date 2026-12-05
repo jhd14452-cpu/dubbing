@@ -1,0 +1,122 @@
+{
+  "extName": {
+    "message": "YouTube Преводилац & Синхронизација Видеа",
+    "description": ""
+  },
+  "extDescription": {
+    "message": "Аутоматски преведите YouTube видео записе у реалном времену и репродукујте их на свом језику.",
+    "description": ""
+  },
+  "login": {
+    "message": "Пријава",
+    "description": "Login button text"
+  },
+  "logout": {
+    "message": "Одјава",
+    "description": "Logout tooltip"
+  },
+  "pro": {
+    "message": "Про",
+    "description": "Pro subscription badge"
+  },
+  "free": {
+    "message": "Бесплатно",
+    "description": "Free subscription badge"
+  },
+  "freeTrial": {
+    "message": "Бесплатни пробни период:",
+    "description": "Free trial label"
+  },
+  "minute": {
+    "message": "минут",
+    "description": "Singular minute"
+  },
+  "minutes": {
+    "message": "минута",
+    "description": "Plural minutes"
+  },
+  "left": {
+    "message": "преостало",
+    "description": "Remaining quota"
+  },
+  "upgrade": {
+    "message": "Надогради",
+    "description": "Upgrade button"
+  },
+  "noFreeMinutes": {
+    "message": "Нема бесплатних минута",
+    "description": "No free quota message"
+  },
+  "upgradeToPro": {
+    "message": "Надогради на Pro",
+    "description": "Upgrade to pro button"
+  },
+  "credits": {
+    "message": "Кредити:",
+    "description": "Credits label"
+  },
+  "buyMore": {
+    "message": "Купи више",
+    "description": "Buy more button"
+  },
+  "monthly": {
+    "message": "Месечно:",
+    "description": "Monthly quota label"
+  },
+  "unlimited": {
+    "message": "Неограничено",
+    "description": "Unlimited quota"
+  },
+  "monthlyQuotaExhaustedCredits": {
+    "message": "Месечна квота исцрпљена. Кредити:",
+    "description": "Monthly quota exhausted with credits available"
+  },
+  "monthlyQuotaExhaustedNoCredits": {
+    "message": "Месечна квота исцрпљена, нема кредита",
+    "description": "Monthly quota exhausted without credits"
+  },
+  "feedbackSupport": {
+    "message": "Повратне информације и подршка:",
+    "description": "Feedback section title"
+  },
+  "privacyNotice": {
+    "message": "100% смо посвећени заштити ваше приватности и безбедности података",
+    "description": "Privacy notice text"
+  },
+  "openYoutube": {
+    "message": "Отвори YouTube",
+    "description": "Open YouTube link"
+  },
+  "targetLanguage": {
+    "message": "Циљни језик",
+    "description": "Target language label"
+  },
+  "selectTargetLanguage": {
+    "message": "Молимо изаберите циљни језик",
+    "description": "Target language placeholder"
+  },
+  "voice": {
+    "message": "Глас",
+    "description": "Voice label"
+  },
+  "originalVolume": {
+    "message": "Оригинална јачина звука",
+    "description": "Original volume label"
+  },
+  "volumeHint": {
+    "message": "Утишали смо оригинални звук YouTube видеа и репродуковаћемо само преведене титлове. Можете подесити однос са оригиналним звуком.",
+    "description": "Volume hint text"
+  },
+  "saveSettings": {
+    "message": "Сачувај подешавања",
+    "description": "Save settings button"
+  },
+  "selectLanguageFirst": {
+    "message": "Молимо прво изаберите језик",
+    "description": "Error message when no language selected"
+  },
+  "settingsSaved": {
+    "message": "Подешавања су успешно сачувана",
+    "description": "Success message after saving settings"
+  }
+}

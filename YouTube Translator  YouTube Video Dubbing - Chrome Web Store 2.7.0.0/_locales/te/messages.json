@@ -1,0 +1,122 @@
+{
+  "extName": {
+    "message": "YouTube అనువాదకుడు & వీడియో డబ్బింగ్",
+    "description": ""
+  },
+  "extDescription": {
+    "message": "YouTube వీడియోలను నిజ సమయంలో స్వయంచాలకంగా అనువదించి మీ భాషలో ప్లే చేయండి.",
+    "description": ""
+  },
+  "login": {
+    "message": "లాగిన్",
+    "description": "Login button text"
+  },
+  "logout": {
+    "message": "లాగౌట్",
+    "description": "Logout tooltip"
+  },
+  "pro": {
+    "message": "ప్రో",
+    "description": "Pro subscription badge"
+  },
+  "free": {
+    "message": "ఉచితం",
+    "description": "Free subscription badge"
+  },
+  "freeTrial": {
+    "message": "ఉచిత ట్రయల్:",
+    "description": "Free trial label"
+  },
+  "minute": {
+    "message": "నిమిషం",
+    "description": "Singular minute"
+  },
+  "minutes": {
+    "message": "నిమిషాలు",
+    "description": "Plural minutes"
+  },
+  "left": {
+    "message": "మిగిలి ఉంది",
+    "description": "Remaining quota"
+  },
+  "upgrade": {
+    "message": "అప్‌గ్రేడ్",
+    "description": "Upgrade button"
+  },
+  "noFreeMinutes": {
+    "message": "ఉచిత నిమిషాలు లేవు",
+    "description": "No free quota message"
+  },
+  "upgradeToPro": {
+    "message": "ప్రోకి అప్‌గ్రేడ్ చేయండి",
+    "description": "Upgrade to pro button"
+  },
+  "credits": {
+    "message": "క్రెడిట్లు:",
+    "description": "Credits label"
+  },
+  "buyMore": {
+    "message": "మరింత కొనుగోలు చేయండి",
+    "description": "Buy more button"
+  },
+  "monthly": {
+    "message": "నెలవారీ:",
+    "description": "Monthly quota label"
+  },
+  "unlimited": {
+    "message": "అపరిమితం",
+    "description": "Unlimited quota"
+  },
+  "monthlyQuotaExhaustedCredits": {
+    "message": "నెలవారీ కోటా అయిపోయింది. క్రెడిట్లు:",
+    "description": "Monthly quota exhausted with credits available"
+  },
+  "monthlyQuotaExhaustedNoCredits": {
+    "message": "నెలవారీ కోటా అయిపోయింది, క్రెడిట్లు లేవు",
+    "description": "Monthly quota exhausted without credits"
+  },
+  "feedbackSupport": {
+    "message": "అభిప్రాయం మరియు మద్దతు:",
+    "description": "Feedback section title"
+  },
+  "privacyNotice": {
+    "message": "మీ గోప్యత మరియు డేటా భద్రతను రక్షించడానికి మేము 100% కట్టుబడి ఉన్నాము",
+    "description": "Privacy notice text"
+  },
+  "openYoutube": {
+    "message": "YouTube తెరవండి",
+    "description": "Open YouTube link"
+  },
+  "targetLanguage": {
+    "message": "లక్ష్య భాష",
+    "description": "Target language label"
+  },
+  "selectTargetLanguage": {
+    "message": "దయచేసి లక్ష్య భాషను ఎంచుకోండి",
+    "description": "Target language placeholder"
+  },
+  "voice": {
+    "message": "స్వరం",
+    "description": "Voice label"
+  },
+  "originalVolume": {
+    "message": "అసలు ధ్వని వాల్యూమ్",
+    "description": "Original volume label"
+  },
+  "volumeHint": {
+    "message": "మేము YouTube వీడియో యొక్క అసలు ఆడియోను మ్యూట్ చేసాము మరియు అనువదించిన సబ్‌టైటిల్స్ మాత్రమే ప్లే చేస్తాము. మీరు అసలు ఆడియోతో నిష్పత్తిని సర్దుబాటు చేయవచ్చు.",
+    "description": "Volume hint text"
+  },
+  "saveSettings": {
+    "message": "సెట్టింగ్‌లను సేవ్ చేయండి",
+    "description": "Save settings button"
+  },
+  "selectLanguageFirst": {
+    "message": "దయచేసి ముందుగా భాషను ఎంచుకోండి",
+    "description": "Error message when no language selected"
+  },
+  "settingsSaved": {
+    "message": "సెట్టింగ్‌లు విజయవంతంగా సేవ్ చేయబడ్డాయి",
+    "description": "Success message after saving settings"
+  }
+}

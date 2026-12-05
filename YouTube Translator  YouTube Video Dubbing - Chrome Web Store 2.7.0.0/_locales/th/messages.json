@@ -1,0 +1,122 @@
+{
+  "extName": {
+    "message": "นักแปล YouTube และพากย์เสียงวิดีโอ",
+    "description": ""
+  },
+  "extDescription": {
+    "message": "แปลวิดีโอ YouTube โดยอัตโนมัติแบบเรียลไทม์และเล่นในภาษาของคุณ",
+    "description": ""
+  },
+  "login": {
+    "message": "เข้าสู่ระบบ",
+    "description": "Login button text"
+  },
+  "logout": {
+    "message": "ออกจากระบบ",
+    "description": "Logout tooltip"
+  },
+  "pro": {
+    "message": "โปร",
+    "description": "Pro subscription badge"
+  },
+  "free": {
+    "message": "ฟรี",
+    "description": "Free subscription badge"
+  },
+  "freeTrial": {
+    "message": "ทดลองใช้ฟรี:",
+    "description": "Free trial label"
+  },
+  "minute": {
+    "message": "นาที",
+    "description": "Singular minute"
+  },
+  "minutes": {
+    "message": "นาที",
+    "description": "Plural minutes"
+  },
+  "left": {
+    "message": "เหลืออยู่",
+    "description": "Remaining quota"
+  },
+  "upgrade": {
+    "message": "อัปเกรด",
+    "description": "Upgrade button"
+  },
+  "noFreeMinutes": {
+    "message": "ไม่มีนาทีฟรีเหลือ",
+    "description": "No free quota message"
+  },
+  "upgradeToPro": {
+    "message": "อัปเกรดเป็นโปร",
+    "description": "Upgrade to pro button"
+  },
+  "credits": {
+    "message": "เครดิต:",
+    "description": "Credits label"
+  },
+  "buyMore": {
+    "message": "ซื้อเพิ่ม",
+    "description": "Buy more button"
+  },
+  "monthly": {
+    "message": "รายเดือน:",
+    "description": "Monthly quota label"
+  },
+  "unlimited": {
+    "message": "ไม่จำกัด",
+    "description": "Unlimited quota"
+  },
+  "monthlyQuotaExhaustedCredits": {
+    "message": "โควต้ารายเดือนหมด เครดิต:",
+    "description": "Monthly quota exhausted with credits available"
+  },
+  "monthlyQuotaExhaustedNoCredits": {
+    "message": "โควต้ารายเดือนหมด ไม่มีเครดิตที่ใช้ได้",
+    "description": "Monthly quota exhausted without credits"
+  },
+  "feedbackSupport": {
+    "message": "ข้อเสนอแนะและการสนับสนุน:",
+    "description": "Feedback section title"
+  },
+  "privacyNotice": {
+    "message": "เรามุ่งมั่น 100% ในการปกป้องความเป็นส่วนตัวและความปลอดภัยของข้อมูลของคุณ",
+    "description": "Privacy notice text"
+  },
+  "openYoutube": {
+    "message": "เปิด YouTube",
+    "description": "Open YouTube link"
+  },
+  "targetLanguage": {
+    "message": "ภาษาเป้าหมาย",
+    "description": "Target language label"
+  },
+  "selectTargetLanguage": {
+    "message": "กรุณาเลือกภาษาเป้าหมาย",
+    "description": "Target language placeholder"
+  },
+  "voice": {
+    "message": "เสียง",
+    "description": "Voice label"
+  },
+  "originalVolume": {
+    "message": "ระดับเสียงต้นฉบับ",
+    "description": "Original volume label"
+  },
+  "volumeHint": {
+    "message": "เราได้ปิดเสียงต้นฉบับของวิดีโอ YouTube และจะเล่นเฉพาะคำบรรยายที่แปลแล้ว คุณสามารถปรับอัตราส่วนกับเสียงต้นฉบับได้",
+    "description": "Volume hint text"
+  },
+  "saveSettings": {
+    "message": "บันทึกการตั้งค่า",
+    "description": "Save settings button"
+  },
+  "selectLanguageFirst": {
+    "message": "กรุณาเลือกภาษาก่อน",
+    "description": "Error message when no language selected"
+  },
+  "settingsSaved": {
+    "message": "บันทึกการตั้งค่าสำเร็จ",
+    "description": "Success message after saving settings"
+  }
+}

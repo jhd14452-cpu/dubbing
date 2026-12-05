@@ -1,0 +1,122 @@
+{
+  "extName": {
+    "message": "YouTube Překladač & Dabing Videa",
+    "description": ""
+  },
+  "extDescription": {
+    "message": "Automaticky překládejte videa YouTube v reálném čase a přehrávejte je ve svém jazyce.",
+    "description": ""
+  },
+  "login": {
+    "message": "Přihlásit se",
+    "description": "Login button text"
+  },
+  "logout": {
+    "message": "Odhlásit se",
+    "description": "Logout tooltip"
+  },
+  "pro": {
+    "message": "Pro",
+    "description": "Pro subscription badge"
+  },
+  "free": {
+    "message": "Zdarma",
+    "description": "Free subscription badge"
+  },
+  "freeTrial": {
+    "message": "Zkušební verze zdarma:",
+    "description": "Free trial label"
+  },
+  "minute": {
+    "message": "minuta",
+    "description": "Singular minute"
+  },
+  "minutes": {
+    "message": "minut",
+    "description": "Plural minutes"
+  },
+  "left": {
+    "message": "zbývá",
+    "description": "Remaining quota"
+  },
+  "upgrade": {
+    "message": "Upgradovat",
+    "description": "Upgrade button"
+  },
+  "noFreeMinutes": {
+    "message": "Žádné volné minuty",
+    "description": "No free quota message"
+  },
+  "upgradeToPro": {
+    "message": "Upgradovat na Pro",
+    "description": "Upgrade to pro button"
+  },
+  "credits": {
+    "message": "Kredity:",
+    "description": "Credits label"
+  },
+  "buyMore": {
+    "message": "Koupit více",
+    "description": "Buy more button"
+  },
+  "monthly": {
+    "message": "Měsíčně:",
+    "description": "Monthly quota label"
+  },
+  "unlimited": {
+    "message": "Neomezeně",
+    "description": "Unlimited quota"
+  },
+  "monthlyQuotaExhaustedCredits": {
+    "message": "Měsíční kvóta vyčerpána. Kredity:",
+    "description": "Monthly quota exhausted with credits available"
+  },
+  "monthlyQuotaExhaustedNoCredits": {
+    "message": "Měsíční kvóta vyčerpána, žádné kredity",
+    "description": "Monthly quota exhausted without credits"
+  },
+  "feedbackSupport": {
+    "message": "Zpětná vazba a podpora:",
+    "description": "Feedback section title"
+  },
+  "privacyNotice": {
+    "message": "Jsme 100% odhodláni chránit vaše soukromí a bezpečnost dat",
+    "description": "Privacy notice text"
+  },
+  "openYoutube": {
+    "message": "Otevřít YouTube",
+    "description": "Open YouTube link"
+  },
+  "targetLanguage": {
+    "message": "Cílový jazyk",
+    "description": "Target language label"
+  },
+  "selectTargetLanguage": {
+    "message": "Vyberte prosím cílový jazyk",
+    "description": "Target language placeholder"
+  },
+  "voice": {
+    "message": "Hlas",
+    "description": "Voice label"
+  },
+  "originalVolume": {
+    "message": "Původní hlasitost",
+    "description": "Original volume label"
+  },
+  "volumeHint": {
+    "message": "Ztlumili jsme původní zvuk videa YouTube a přehrajeme pouze přeložené titulky. Můžete upravit poměr s původním zvukem.",
+    "description": "Volume hint text"
+  },
+  "saveSettings": {
+    "message": "Uložit nastavení",
+    "description": "Save settings button"
+  },
+  "selectLanguageFirst": {
+    "message": "Nejprve prosím vyberte jazyk",
+    "description": "Error message when no language selected"
+  },
+  "settingsSaved": {
+    "message": "Nastavení bylo úspěšně uloženo",
+    "description": "Success message after saving settings"
+  }
+}

@@ -1,0 +1,91 @@
+{
+"update_url": "https://clients2.google.com/service/update2/crx",
+
+  "manifest_version": 3,
+  "default_locale": "en",
+  "name": "__MSG_extName__",
+  "version": "2.7.0",
+  "description": "__MSG_extDescription__",
+  "icons": {
+    "16": "src/assets/icons/16.png",
+    "48": "src/assets/icons/48.png",
+    "128": "src/assets/icons/128.png"
+  },
+  "permissions": [
+    "storage",
+    "scripting",
+    "identity",
+    "identity.email"
+  ],
+  "host_permissions": [
+    "https://www.youtube.com/*",
+    "https://www.livepolls.app/*",
+    "https://translate.googleapis.com/*",
+    "https://ai.imgkits.com/*",
+    "https://api.imgkits.com/*",
+    "https://log.aibabygenerator.io/*",
+    "https://videoio.aibabygenerator.io/*",
+    "https://video.deletetweets.ai/*"
+  ],
+  "background": {
+    "service_worker": "service-worker-loader.js",
+    "type": "module"
+  },
+  "action": {
+    "default_title": "default_title",
+    "default_popup": "src/popup/index.html",
+    "default_icon": {
+      "16": "src/assets/icons/16.png",
+      "48": "src/assets/icons/48.png",
+      "128": "src/assets/icons/128.png"
+    }
+  },
+  "content_scripts": [
+    {
+      "js": [
+        "assets/youtube-bridge.ts-BFgu0xbX.js"
+      ],
+      "matches": [
+        "https://www.youtube.com/*"
+      ],
+      "run_at": "document_start",
+      "world": "MAIN"
+    },
+    {
+      "js": [
+        "assets/index.ts-loader-Cv-eCb5f.js"
+      ],
+      "matches": [
+        "https://www.youtube.com/*"
+      ],
+      "run_at": "document_end",
+      "css": [
+        "assets/index-Bk6FEFro.css"
+      ]
+    }
+  ],
+  "web_accessible_resources": [
+    {
+      "matches": [
+        "https://www.youtube.com/*"
+      ],
+      "resources": [
+        "src/assets/icons/16.png",
+        "src/assets/icons/48.png",
+        "src/assets/icons/128.png",
+        "src/assets/icons/logo.png",
+        "src/assets/icons/player-bar-idle.png",
+        "src/assets/icons/player-bar-active.png",
+        "src/assets/icons/player-bar-idle-48.png",
+        "src/assets/icons/player-bar-active-48.png",
+        "assets/youtube-bridge.ts-BFgu0xbX.js",
+        "assets/quota-BJEoNnPe.js",
+        "assets/speech-DjyoFL2g.js",
+        "assets/voice-id-1IFFuvFF.js",
+        "assets/storage-DP3l8K4A.js",
+        "assets/index.ts-B_gakFbv.js"
+      ],
+      "use_dynamic_url": false
+    }
+  ]
+}

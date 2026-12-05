@@ -1,0 +1,122 @@
+{
+  "extName": {
+    "message": "YouTube Переводчик и Дубляж Видео",
+    "description": ""
+  },
+  "extDescription": {
+    "message": "Автоматически переводите видео YouTube в реальном времени и воспроизводите их на вашем языке.",
+    "description": ""
+  },
+  "login": {
+    "message": "Войти",
+    "description": "Login button text"
+  },
+  "logout": {
+    "message": "Выйти",
+    "description": "Logout tooltip"
+  },
+  "pro": {
+    "message": "Про",
+    "description": "Pro subscription badge"
+  },
+  "free": {
+    "message": "Бесплатно",
+    "description": "Free subscription badge"
+  },
+  "freeTrial": {
+    "message": "Пробный период:",
+    "description": "Free trial label"
+  },
+  "minute": {
+    "message": "минута",
+    "description": "Singular minute"
+  },
+  "minutes": {
+    "message": "минут",
+    "description": "Plural minutes"
+  },
+  "left": {
+    "message": "осталось",
+    "description": "Remaining quota"
+  },
+  "upgrade": {
+    "message": "Обновить",
+    "description": "Upgrade button"
+  },
+  "noFreeMinutes": {
+    "message": "Бесплатные минуты закончились",
+    "description": "No free quota message"
+  },
+  "upgradeToPro": {
+    "message": "Обновить до Pro",
+    "description": "Upgrade to pro button"
+  },
+  "credits": {
+    "message": "Кредиты:",
+    "description": "Credits label"
+  },
+  "buyMore": {
+    "message": "Купить ещё",
+    "description": "Buy more button"
+  },
+  "monthly": {
+    "message": "Ежемесячно:",
+    "description": "Monthly quota label"
+  },
+  "unlimited": {
+    "message": "Безлимитно",
+    "description": "Unlimited quota"
+  },
+  "monthlyQuotaExhaustedCredits": {
+    "message": "Месячная квота исчерпана. Кредиты:",
+    "description": "Monthly quota exhausted with credits available"
+  },
+  "monthlyQuotaExhaustedNoCredits": {
+    "message": "Месячная квота исчерпана, кредитов нет",
+    "description": "Monthly quota exhausted without credits"
+  },
+  "feedbackSupport": {
+    "message": "Обратная связь и поддержка:",
+    "description": "Feedback section title"
+  },
+  "privacyNotice": {
+    "message": "Мы на 100% привержены защите вашей конфиденциальности и безопасности данных",
+    "description": "Privacy notice text"
+  },
+  "openYoutube": {
+    "message": "Открыть YouTube",
+    "description": "Open YouTube link"
+  },
+  "targetLanguage": {
+    "message": "Целевой язык",
+    "description": "Target language label"
+  },
+  "selectTargetLanguage": {
+    "message": "Пожалуйста, выберите целевой язык",
+    "description": "Target language placeholder"
+  },
+  "voice": {
+    "message": "Голос",
+    "description": "Voice label"
+  },
+  "originalVolume": {
+    "message": "Оригинальная громкость",
+    "description": "Original volume label"
+  },
+  "volumeHint": {
+    "message": "Мы отключили оригинальный звук видео YouTube и будем воспроизводить только переведенные субтитры. Вы можете настроить соотношение с оригинальным звуком.",
+    "description": "Volume hint text"
+  },
+  "saveSettings": {
+    "message": "Сохранить настройки",
+    "description": "Save settings button"
+  },
+  "selectLanguageFirst": {
+    "message": "Пожалуйста, сначала выберите язык",
+    "description": "Error message when no language selected"
+  },
+  "settingsSaved": {
+    "message": "Настройки успешно сохранены",
+    "description": "Success message after saving settings"
+  }
+}

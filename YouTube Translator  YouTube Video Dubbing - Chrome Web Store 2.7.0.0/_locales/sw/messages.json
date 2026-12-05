@@ -1,0 +1,122 @@
+{
+  "extName": {
+    "message": "YouTube Mtafsiri na Kudubu Video",
+    "description": ""
+  },
+  "extDescription": {
+    "message": "Tafsiri video za YouTube kiotomatiki kwa wakati halisi na uzicheze kwa lugha yako.",
+    "description": ""
+  },
+  "login": {
+    "message": "Ingia",
+    "description": "Login button text"
+  },
+  "logout": {
+    "message": "Ondoka",
+    "description": "Logout tooltip"
+  },
+  "pro": {
+    "message": "Pro",
+    "description": "Pro subscription badge"
+  },
+  "free": {
+    "message": "Bure",
+    "description": "Free subscription badge"
+  },
+  "freeTrial": {
+    "message": "Jaribio la bure:",
+    "description": "Free trial label"
+  },
+  "minute": {
+    "message": "dakika",
+    "description": "Singular minute"
+  },
+  "minutes": {
+    "message": "dakika",
+    "description": "Plural minutes"
+  },
+  "left": {
+    "message": "zimebaki",
+    "description": "Remaining quota"
+  },
+  "upgrade": {
+    "message": "Boresha",
+    "description": "Upgrade button"
+  },
+  "noFreeMinutes": {
+    "message": "Hakuna dakika za bure",
+    "description": "No free quota message"
+  },
+  "upgradeToPro": {
+    "message": "Boresha hadi Pro",
+    "description": "Upgrade to pro button"
+  },
+  "credits": {
+    "message": "Mikopo:",
+    "description": "Credits label"
+  },
+  "buyMore": {
+    "message": "Nunua zaidi",
+    "description": "Buy more button"
+  },
+  "monthly": {
+    "message": "Kila mwezi:",
+    "description": "Monthly quota label"
+  },
+  "unlimited": {
+    "message": "Bila kikomo",
+    "description": "Unlimited quota"
+  },
+  "monthlyQuotaExhaustedCredits": {
+    "message": "Kiwango cha kila mwezi kimeisha. Mikopo:",
+    "description": "Monthly quota exhausted with credits available"
+  },
+  "monthlyQuotaExhaustedNoCredits": {
+    "message": "Kiwango cha kila mwezi kimeisha, hakuna mikopo",
+    "description": "Monthly quota exhausted without credits"
+  },
+  "feedbackSupport": {
+    "message": "Maoni na Msaada:",
+    "description": "Feedback section title"
+  },
+  "privacyNotice": {
+    "message": "Tumejitolea 100% kulinda faragha yako na usalama wa data",
+    "description": "Privacy notice text"
+  },
+  "openYoutube": {
+    "message": "Fungua YouTube",
+    "description": "Open YouTube link"
+  },
+  "targetLanguage": {
+    "message": "Lugha lengwa",
+    "description": "Target language label"
+  },
+  "selectTargetLanguage": {
+    "message": "Tafadhali chagua lugha lengwa",
+    "description": "Target language placeholder"
+  },
+  "voice": {
+    "message": "Sauti",
+    "description": "Voice label"
+  },
+  "originalVolume": {
+    "message": "Kiwango cha sauti asili",
+    "description": "Original volume label"
+  },
+  "volumeHint": {
+    "message": "Tumezima sauti asili ya video ya YouTube na tutacheza tu manukuu yaliyotafsiriwa. Unaweza kurekebisha uwiano na sauti asili.",
+    "description": "Volume hint text"
+  },
+  "saveSettings": {
+    "message": "Hifadhi mipangilio",
+    "description": "Save settings button"
+  },
+  "selectLanguageFirst": {
+    "message": "Tafadhali chagua lugha kwanza",
+    "description": "Error message when no language selected"
+  },
+  "settingsSaved": {
+    "message": "Mipangilio imehifadhiwa kwa mafanikio",
+    "description": "Success message after saving settings"
+  }
+}

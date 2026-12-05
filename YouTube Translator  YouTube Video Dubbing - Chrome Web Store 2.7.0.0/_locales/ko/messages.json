@@ -1,0 +1,122 @@
+{
+  "extName": {
+    "message": "YouTube 번역기 & 동영상 자동 더빙",
+    "description": ""
+  },
+  "extDescription": {
+    "message": "YouTube 동영상을 실시간으로 자동 번역하고 모국어로 재생합니다.",
+    "description": ""
+  },
+  "login": {
+    "message": "로그인",
+    "description": "Login button text"
+  },
+  "logout": {
+    "message": "로그아웃",
+    "description": "Logout tooltip"
+  },
+  "pro": {
+    "message": "프로",
+    "description": "Pro subscription badge"
+  },
+  "free": {
+    "message": "무료",
+    "description": "Free subscription badge"
+  },
+  "freeTrial": {
+    "message": "무료 체험:",
+    "description": "Free trial label"
+  },
+  "minute": {
+    "message": "분",
+    "description": "Singular minute"
+  },
+  "minutes": {
+    "message": "분",
+    "description": "Plural minutes"
+  },
+  "left": {
+    "message": "남음",
+    "description": "Remaining quota"
+  },
+  "upgrade": {
+    "message": "업그레이드",
+    "description": "Upgrade button"
+  },
+  "noFreeMinutes": {
+    "message": "무료 분이 남아있지 않습니다",
+    "description": "No free quota message"
+  },
+  "upgradeToPro": {
+    "message": "프로로 업그레이드",
+    "description": "Upgrade to pro button"
+  },
+  "credits": {
+    "message": "크레딧:",
+    "description": "Credits label"
+  },
+  "buyMore": {
+    "message": "더 구매",
+    "description": "Buy more button"
+  },
+  "monthly": {
+    "message": "월간:",
+    "description": "Monthly quota label"
+  },
+  "unlimited": {
+    "message": "무제한",
+    "description": "Unlimited quota"
+  },
+  "monthlyQuotaExhaustedCredits": {
+    "message": "월간 할당량이 소진되었습니다. 크레딧:",
+    "description": "Monthly quota exhausted with credits available"
+  },
+  "monthlyQuotaExhaustedNoCredits": {
+    "message": "월간 할당량이 소진되었고 크레딧이 없습니다",
+    "description": "Monthly quota exhausted without credits"
+  },
+  "feedbackSupport": {
+    "message": "피드백 및 지원:",
+    "description": "Feedback section title"
+  },
+  "privacyNotice": {
+    "message": "귀하의 개인정보와 데이터 보안을 100% 보호하기 위해 최선을 다하고 있습니다",
+    "description": "Privacy notice text"
+  },
+  "openYoutube": {
+    "message": "YouTube 열기",
+    "description": "Open YouTube link"
+  },
+  "targetLanguage": {
+    "message": "대상 언어",
+    "description": "Target language label"
+  },
+  "selectTargetLanguage": {
+    "message": "대상 언어를 선택하세요",
+    "description": "Target language placeholder"
+  },
+  "voice": {
+    "message": "음성",
+    "description": "Voice label"
+  },
+  "originalVolume": {
+    "message": "원본 음량",
+    "description": "Original volume label"
+  },
+  "volumeHint": {
+    "message": "YouTube 동영상의 원본 오디오를 음소거하고 번역된 자막만 재생합니다. 원본 오디오와의 비율을 조정하여 효과를 얻을 수 있습니다.",
+    "description": "Volume hint text"
+  },
+  "saveSettings": {
+    "message": "설정 저장",
+    "description": "Save settings button"
+  },
+  "selectLanguageFirst": {
+    "message": "먼저 언어를 선택하세요",
+    "description": "Error message when no language selected"
+  },
+  "settingsSaved": {
+    "message": "설정이 저장되었습니다",
+    "description": "Success message after saving settings"
+  }
+}

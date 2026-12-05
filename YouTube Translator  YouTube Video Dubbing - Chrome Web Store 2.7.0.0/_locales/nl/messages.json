@@ -1,0 +1,122 @@
+{
+  "extName": {
+    "message": "YouTube Vertaler & Video Nasynchronisatie",
+    "description": ""
+  },
+  "extDescription": {
+    "message": "Vertaal YouTube-video's automatisch in realtime en speel ze af in uw taal.",
+    "description": ""
+  },
+  "login": {
+    "message": "Inloggen",
+    "description": "Login button text"
+  },
+  "logout": {
+    "message": "Uitloggen",
+    "description": "Logout tooltip"
+  },
+  "pro": {
+    "message": "Pro",
+    "description": "Pro subscription badge"
+  },
+  "free": {
+    "message": "Gratis",
+    "description": "Free subscription badge"
+  },
+  "freeTrial": {
+    "message": "Gratis proefperiode:",
+    "description": "Free trial label"
+  },
+  "minute": {
+    "message": "minuut",
+    "description": "Singular minute"
+  },
+  "minutes": {
+    "message": "minuten",
+    "description": "Plural minutes"
+  },
+  "left": {
+    "message": "over",
+    "description": "Remaining quota"
+  },
+  "upgrade": {
+    "message": "Upgraden",
+    "description": "Upgrade button"
+  },
+  "noFreeMinutes": {
+    "message": "Geen gratis minuten meer",
+    "description": "No free quota message"
+  },
+  "upgradeToPro": {
+    "message": "Upgraden naar Pro",
+    "description": "Upgrade to pro button"
+  },
+  "credits": {
+    "message": "Tegoed:",
+    "description": "Credits label"
+  },
+  "buyMore": {
+    "message": "Meer kopen",
+    "description": "Buy more button"
+  },
+  "monthly": {
+    "message": "Maandelijks:",
+    "description": "Monthly quota label"
+  },
+  "unlimited": {
+    "message": "Onbeperkt",
+    "description": "Unlimited quota"
+  },
+  "monthlyQuotaExhaustedCredits": {
+    "message": "Maandelijks quotum uitgeput. Tegoed:",
+    "description": "Monthly quota exhausted with credits available"
+  },
+  "monthlyQuotaExhaustedNoCredits": {
+    "message": "Maandelijks quotum uitgeput, geen tegoed beschikbaar",
+    "description": "Monthly quota exhausted without credits"
+  },
+  "feedbackSupport": {
+    "message": "Feedback & Ondersteuning:",
+    "description": "Feedback section title"
+  },
+  "privacyNotice": {
+    "message": "Wij zijn 100% toegewijd aan het beschermen van uw privacy en gegevensbeveiliging",
+    "description": "Privacy notice text"
+  },
+  "openYoutube": {
+    "message": "YouTube openen",
+    "description": "Open YouTube link"
+  },
+  "targetLanguage": {
+    "message": "Doeltaal",
+    "description": "Target language label"
+  },
+  "selectTargetLanguage": {
+    "message": "Selecteer de doeltaal",
+    "description": "Target language placeholder"
+  },
+  "voice": {
+    "message": "Stem",
+    "description": "Voice label"
+  },
+  "originalVolume": {
+    "message": "Origineel volume",
+    "description": "Original volume label"
+  },
+  "volumeHint": {
+    "message": "We hebben de originele audio van de YouTube-video gedempt en spelen alleen de vertaalde ondertitels af. U kunt de verhouding met de originele audio aanpassen.",
+    "description": "Volume hint text"
+  },
+  "saveSettings": {
+    "message": "Instellingen opslaan",
+    "description": "Save settings button"
+  },
+  "selectLanguageFirst": {
+    "message": "Selecteer eerst een taal",
+    "description": "Error message when no language selected"
+  },
+  "settingsSaved": {
+    "message": "Instellingen succesvol opgeslagen",
+    "description": "Success message after saving settings"
+  }
+}

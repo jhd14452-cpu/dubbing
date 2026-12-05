@@ -1,0 +1,122 @@
+{
+  "extName": {
+    "message": "YouTube Перекладач та Дубляж Відео",
+    "description": ""
+  },
+  "extDescription": {
+    "message": "Автоматично перекладайте відео YouTube в реальному часі та відтворюйте їх вашою мовою.",
+    "description": ""
+  },
+  "login": {
+    "message": "Увійти",
+    "description": "Login button text"
+  },
+  "logout": {
+    "message": "Вийти",
+    "description": "Logout tooltip"
+  },
+  "pro": {
+    "message": "Про",
+    "description": "Pro subscription badge"
+  },
+  "free": {
+    "message": "Безкоштовно",
+    "description": "Free subscription badge"
+  },
+  "freeTrial": {
+    "message": "Пробний період:",
+    "description": "Free trial label"
+  },
+  "minute": {
+    "message": "хвилина",
+    "description": "Singular minute"
+  },
+  "minutes": {
+    "message": "хвилин",
+    "description": "Plural minutes"
+  },
+  "left": {
+    "message": "залишилось",
+    "description": "Remaining quota"
+  },
+  "upgrade": {
+    "message": "Оновити",
+    "description": "Upgrade button"
+  },
+  "noFreeMinutes": {
+    "message": "Безкоштовні хвилини закінчились",
+    "description": "No free quota message"
+  },
+  "upgradeToPro": {
+    "message": "Оновити до Pro",
+    "description": "Upgrade to pro button"
+  },
+  "credits": {
+    "message": "Кредити:",
+    "description": "Credits label"
+  },
+  "buyMore": {
+    "message": "Купити ще",
+    "description": "Buy more button"
+  },
+  "monthly": {
+    "message": "Щомісяця:",
+    "description": "Monthly quota label"
+  },
+  "unlimited": {
+    "message": "Безлімітно",
+    "description": "Unlimited quota"
+  },
+  "monthlyQuotaExhaustedCredits": {
+    "message": "Місячна квота вичерпана. Кредити:",
+    "description": "Monthly quota exhausted with credits available"
+  },
+  "monthlyQuotaExhaustedNoCredits": {
+    "message": "Місячна квота вичерпана, кредитів немає",
+    "description": "Monthly quota exhausted without credits"
+  },
+  "feedbackSupport": {
+    "message": "Зворотній зв'язок та підтримка:",
+    "description": "Feedback section title"
+  },
+  "privacyNotice": {
+    "message": "Ми на 100% віддані захисту вашої конфіденційності та безпеки даних",
+    "description": "Privacy notice text"
+  },
+  "openYoutube": {
+    "message": "Відкрити YouTube",
+    "description": "Open YouTube link"
+  },
+  "targetLanguage": {
+    "message": "Цільова мова",
+    "description": "Target language label"
+  },
+  "selectTargetLanguage": {
+    "message": "Будь ласка, виберіть цільову мову",
+    "description": "Target language placeholder"
+  },
+  "voice": {
+    "message": "Голос",
+    "description": "Voice label"
+  },
+  "originalVolume": {
+    "message": "Оригінальна гучність",
+    "description": "Original volume label"
+  },
+  "volumeHint": {
+    "message": "Ми вимкнули оригінальний звук відео YouTube і будемо відтворювати лише перекладені субтитри. Ви можете налаштувати співвідношення з оригінальним звуком.",
+    "description": "Volume hint text"
+  },
+  "saveSettings": {
+    "message": "Зберегти налаштування",
+    "description": "Save settings button"
+  },
+  "selectLanguageFirst": {
+    "message": "Будь ласка, спочатку виберіть мову",
+    "description": "Error message when no language selected"
+  },
+  "settingsSaved": {
+    "message": "Налаштування успішно збережено",
+    "description": "Success message after saving settings"
+  }
+}

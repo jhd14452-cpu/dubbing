@@ -1,0 +1,122 @@
+{
+  "extName": {
+    "message": "مترجم یوتیوب و دوبله ویدیو",
+    "description": ""
+  },
+  "extDescription": {
+    "message": "ویدیوهای یوتیوب را به صورت خودکار و در زمان واقعی ترجمه کنید و به زبان خود پخش کنید.",
+    "description": ""
+  },
+  "login": {
+    "message": "ورود",
+    "description": "Login button text"
+  },
+  "logout": {
+    "message": "خروج",
+    "description": "Logout tooltip"
+  },
+  "pro": {
+    "message": "حرفه‌ای",
+    "description": "Pro subscription badge"
+  },
+  "free": {
+    "message": "رایگان",
+    "description": "Free subscription badge"
+  },
+  "freeTrial": {
+    "message": "دوره آزمایشی رایگان:",
+    "description": "Free trial label"
+  },
+  "minute": {
+    "message": "دقیقه",
+    "description": "Singular minute"
+  },
+  "minutes": {
+    "message": "دقیقه",
+    "description": "Plural minutes"
+  },
+  "left": {
+    "message": "باقی مانده",
+    "description": "Remaining quota"
+  },
+  "upgrade": {
+    "message": "ارتقا",
+    "description": "Upgrade button"
+  },
+  "noFreeMinutes": {
+    "message": "دقیقه رایگان باقی نمانده",
+    "description": "No free quota message"
+  },
+  "upgradeToPro": {
+    "message": "ارتقا به حرفه‌ای",
+    "description": "Upgrade to pro button"
+  },
+  "credits": {
+    "message": "اعتبار:",
+    "description": "Credits label"
+  },
+  "buyMore": {
+    "message": "خرید بیشتر",
+    "description": "Buy more button"
+  },
+  "monthly": {
+    "message": "ماهانه:",
+    "description": "Monthly quota label"
+  },
+  "unlimited": {
+    "message": "نامحدود",
+    "description": "Unlimited quota"
+  },
+  "monthlyQuotaExhaustedCredits": {
+    "message": "سهمیه ماهانه تمام شد. اعتبار:",
+    "description": "Monthly quota exhausted with credits available"
+  },
+  "monthlyQuotaExhaustedNoCredits": {
+    "message": "سهمیه ماهانه تمام شد، اعتباری موجود نیست",
+    "description": "Monthly quota exhausted without credits"
+  },
+  "feedbackSupport": {
+    "message": "بازخورد و پشتیبانی:",
+    "description": "Feedback section title"
+  },
+  "privacyNotice": {
+    "message": "ما 100% متعهد به حفاظت از حریم خصوصی و امنیت داده‌های شما هستیم",
+    "description": "Privacy notice text"
+  },
+  "openYoutube": {
+    "message": "باز کردن یوتیوب",
+    "description": "Open YouTube link"
+  },
+  "targetLanguage": {
+    "message": "زبان مقصد",
+    "description": "Target language label"
+  },
+  "selectTargetLanguage": {
+    "message": "لطفاً زبان مقصد را انتخاب کنید",
+    "description": "Target language placeholder"
+  },
+  "voice": {
+    "message": "صدا",
+    "description": "Voice label"
+  },
+  "originalVolume": {
+    "message": "حجم صدای اصلی",
+    "description": "Original volume label"
+  },
+  "volumeHint": {
+    "message": "ما صدای اصلی ویدیوی یوتیوب را قطع کرده‌ایم و فقط زیرنویس‌های ترجمه شده را پخش می‌کنیم. می‌توانید نسبت را با صدای اصلی تنظیم کنید.",
+    "description": "Volume hint text"
+  },
+  "saveSettings": {
+    "message": "ذخیره تنظیمات",
+    "description": "Save settings button"
+  },
+  "selectLanguageFirst": {
+    "message": "لطفاً ابتدا زبان را انتخاب کنید",
+    "description": "Error message when no language selected"
+  },
+  "settingsSaved": {
+    "message": "تنظیمات با موفقیت ذخیره شد",
+    "description": "Success message after saving settings"
+  }
+}

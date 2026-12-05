@@ -1,0 +1,122 @@
+{
+  "extName": {
+    "message": "Traducteur YouTube & Doublage Vidéo",
+    "description": ""
+  },
+  "extDescription": {
+    "message": "Traduisez automatiquement les vidéos YouTube en temps réel et lisez-les dans votre langue.",
+    "description": ""
+  },
+  "login": {
+    "message": "Connexion",
+    "description": "Login button text"
+  },
+  "logout": {
+    "message": "Déconnexion",
+    "description": "Logout tooltip"
+  },
+  "pro": {
+    "message": "Pro",
+    "description": "Pro subscription badge"
+  },
+  "free": {
+    "message": "Gratuit",
+    "description": "Free subscription badge"
+  },
+  "freeTrial": {
+    "message": "Essai gratuit :",
+    "description": "Free trial label"
+  },
+  "minute": {
+    "message": "minute",
+    "description": "Singular minute"
+  },
+  "minutes": {
+    "message": "minutes",
+    "description": "Plural minutes"
+  },
+  "left": {
+    "message": "restantes",
+    "description": "Remaining quota"
+  },
+  "upgrade": {
+    "message": "Mettre à niveau",
+    "description": "Upgrade button"
+  },
+  "noFreeMinutes": {
+    "message": "Plus de minutes gratuites",
+    "description": "No free quota message"
+  },
+  "upgradeToPro": {
+    "message": "Passer à Pro",
+    "description": "Upgrade to pro button"
+  },
+  "credits": {
+    "message": "Crédits :",
+    "description": "Credits label"
+  },
+  "buyMore": {
+    "message": "Acheter plus",
+    "description": "Buy more button"
+  },
+  "monthly": {
+    "message": "Mensuel :",
+    "description": "Monthly quota label"
+  },
+  "unlimited": {
+    "message": "Illimité",
+    "description": "Unlimited quota"
+  },
+  "monthlyQuotaExhaustedCredits": {
+    "message": "Quota mensuel épuisé. Crédits :",
+    "description": "Monthly quota exhausted with credits available"
+  },
+  "monthlyQuotaExhaustedNoCredits": {
+    "message": "Quota mensuel épuisé, pas de crédits disponibles",
+    "description": "Monthly quota exhausted without credits"
+  },
+  "feedbackSupport": {
+    "message": "Commentaires et support :",
+    "description": "Feedback section title"
+  },
+  "privacyNotice": {
+    "message": "Nous nous engageons à 100% à protéger votre vie privée et la sécurité de vos données",
+    "description": "Privacy notice text"
+  },
+  "openYoutube": {
+    "message": "Ouvrir YouTube",
+    "description": "Open YouTube link"
+  },
+  "targetLanguage": {
+    "message": "Langue cible",
+    "description": "Target language label"
+  },
+  "selectTargetLanguage": {
+    "message": "Veuillez sélectionner la langue cible",
+    "description": "Target language placeholder"
+  },
+  "voice": {
+    "message": "Voix",
+    "description": "Voice label"
+  },
+  "originalVolume": {
+    "message": "Volume original",
+    "description": "Original volume label"
+  },
+  "volumeHint": {
+    "message": "Nous avons coupé le son original de la vidéo YouTube et ne jouons que les sous-titres traduits. Vous pouvez ajuster le ratio avec l'audio original.",
+    "description": "Volume hint text"
+  },
+  "saveSettings": {
+    "message": "Enregistrer les paramètres",
+    "description": "Save settings button"
+  },
+  "selectLanguageFirst": {
+    "message": "Veuillez d'abord sélectionner une langue",
+    "description": "Error message when no language selected"
+  },
+  "settingsSaved": {
+    "message": "Paramètres enregistrés avec succès",
+    "description": "Success message after saving settings"
+  }
+}

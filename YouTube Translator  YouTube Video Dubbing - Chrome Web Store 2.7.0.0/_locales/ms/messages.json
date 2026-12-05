@@ -1,0 +1,122 @@
+{
+  "extName": {
+    "message": "Penterjemah YouTube & Alih Suara Video",
+    "description": ""
+  },
+  "extDescription": {
+    "message": "Terjemah video YouTube secara automatik dalam masa nyata dan mainkan dalam bahasa anda.",
+    "description": ""
+  },
+  "login": {
+    "message": "Log Masuk",
+    "description": "Login button text"
+  },
+  "logout": {
+    "message": "Log Keluar",
+    "description": "Logout tooltip"
+  },
+  "pro": {
+    "message": "Pro",
+    "description": "Pro subscription badge"
+  },
+  "free": {
+    "message": "Percuma",
+    "description": "Free subscription badge"
+  },
+  "freeTrial": {
+    "message": "Percubaan percuma:",
+    "description": "Free trial label"
+  },
+  "minute": {
+    "message": "minit",
+    "description": "Singular minute"
+  },
+  "minutes": {
+    "message": "minit",
+    "description": "Plural minutes"
+  },
+  "left": {
+    "message": "berbaki",
+    "description": "Remaining quota"
+  },
+  "upgrade": {
+    "message": "Naik taraf",
+    "description": "Upgrade button"
+  },
+  "noFreeMinutes": {
+    "message": "Tiada minit percuma",
+    "description": "No free quota message"
+  },
+  "upgradeToPro": {
+    "message": "Naik taraf ke Pro",
+    "description": "Upgrade to pro button"
+  },
+  "credits": {
+    "message": "Kredit:",
+    "description": "Credits label"
+  },
+  "buyMore": {
+    "message": "Beli lagi",
+    "description": "Buy more button"
+  },
+  "monthly": {
+    "message": "Bulanan:",
+    "description": "Monthly quota label"
+  },
+  "unlimited": {
+    "message": "Tanpa had",
+    "description": "Unlimited quota"
+  },
+  "monthlyQuotaExhaustedCredits": {
+    "message": "Kuota bulanan habis. Kredit:",
+    "description": "Monthly quota exhausted with credits available"
+  },
+  "monthlyQuotaExhaustedNoCredits": {
+    "message": "Kuota bulanan habis, tiada kredit",
+    "description": "Monthly quota exhausted without credits"
+  },
+  "feedbackSupport": {
+    "message": "Maklum balas & Sokongan:",
+    "description": "Feedback section title"
+  },
+  "privacyNotice": {
+    "message": "Kami 100% komited untuk melindungi privasi dan keselamatan data anda",
+    "description": "Privacy notice text"
+  },
+  "openYoutube": {
+    "message": "Buka YouTube",
+    "description": "Open YouTube link"
+  },
+  "targetLanguage": {
+    "message": "Bahasa sasaran",
+    "description": "Target language label"
+  },
+  "selectTargetLanguage": {
+    "message": "Sila pilih bahasa sasaran",
+    "description": "Target language placeholder"
+  },
+  "voice": {
+    "message": "Suara",
+    "description": "Voice label"
+  },
+  "originalVolume": {
+    "message": "Kelantangan asal",
+    "description": "Original volume label"
+  },
+  "volumeHint": {
+    "message": "Kami telah membisukan audio asal video YouTube dan hanya akan memainkan sari kata yang diterjemahkan. Anda boleh melaraskan nisbah dengan audio asal.",
+    "description": "Volume hint text"
+  },
+  "saveSettings": {
+    "message": "Simpan tetapan",
+    "description": "Save settings button"
+  },
+  "selectLanguageFirst": {
+    "message": "Sila pilih bahasa terlebih dahulu",
+    "description": "Error message when no language selected"
+  },
+  "settingsSaved": {
+    "message": "Tetapan berjaya disimpan",
+    "description": "Success message after saving settings"
+  }
+}

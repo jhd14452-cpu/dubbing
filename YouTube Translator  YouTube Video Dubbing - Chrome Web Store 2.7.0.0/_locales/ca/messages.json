@@ -1,0 +1,122 @@
+{
+  "extName": {
+    "message": "Traductor de YouTube i Doblatge de Vídeo",
+    "description": ""
+  },
+  "extDescription": {
+    "message": "Tradueix automàticament vídeos de YouTube en temps real i reprodueix-los en el teu idioma.",
+    "description": ""
+  },
+  "login": {
+    "message": "Iniciar sessió",
+    "description": "Login button text"
+  },
+  "logout": {
+    "message": "Tancar sessió",
+    "description": "Logout tooltip"
+  },
+  "pro": {
+    "message": "Pro",
+    "description": "Pro subscription badge"
+  },
+  "free": {
+    "message": "Gratuït",
+    "description": "Free subscription badge"
+  },
+  "freeTrial": {
+    "message": "Prova gratuïta:",
+    "description": "Free trial label"
+  },
+  "minute": {
+    "message": "minut",
+    "description": "Singular minute"
+  },
+  "minutes": {
+    "message": "minuts",
+    "description": "Plural minutes"
+  },
+  "left": {
+    "message": "restants",
+    "description": "Remaining quota"
+  },
+  "upgrade": {
+    "message": "Actualitzar",
+    "description": "Upgrade button"
+  },
+  "noFreeMinutes": {
+    "message": "No queden minuts gratuïts",
+    "description": "No free quota message"
+  },
+  "upgradeToPro": {
+    "message": "Actualitzar a Pro",
+    "description": "Upgrade to pro button"
+  },
+  "credits": {
+    "message": "Crèdits:",
+    "description": "Credits label"
+  },
+  "buyMore": {
+    "message": "Comprar més",
+    "description": "Buy more button"
+  },
+  "monthly": {
+    "message": "Mensual:",
+    "description": "Monthly quota label"
+  },
+  "unlimited": {
+    "message": "Il·limitat",
+    "description": "Unlimited quota"
+  },
+  "monthlyQuotaExhaustedCredits": {
+    "message": "Quota mensual esgotada. Crèdits:",
+    "description": "Monthly quota exhausted with credits available"
+  },
+  "monthlyQuotaExhaustedNoCredits": {
+    "message": "Quota mensual esgotada, sense crèdits disponibles",
+    "description": "Monthly quota exhausted without credits"
+  },
+  "feedbackSupport": {
+    "message": "Comentaris i suport:",
+    "description": "Feedback section title"
+  },
+  "privacyNotice": {
+    "message": "Estem 100% compromesos amb la protecció de la teva privacitat i seguretat de dades",
+    "description": "Privacy notice text"
+  },
+  "openYoutube": {
+    "message": "Obrir YouTube",
+    "description": "Open YouTube link"
+  },
+  "targetLanguage": {
+    "message": "Idioma de destí",
+    "description": "Target language label"
+  },
+  "selectTargetLanguage": {
+    "message": "Si us plau, selecciona l'idioma de destí",
+    "description": "Target language placeholder"
+  },
+  "voice": {
+    "message": "Veu",
+    "description": "Voice label"
+  },
+  "originalVolume": {
+    "message": "Volum original",
+    "description": "Original volume label"
+  },
+  "volumeHint": {
+    "message": "Hem silenciat l'àudio original del vídeo de YouTube i només reproduirem els subtítols traduïts. Pots ajustar la proporció amb l'àudio original.",
+    "description": "Volume hint text"
+  },
+  "saveSettings": {
+    "message": "Desar configuració",
+    "description": "Save settings button"
+  },
+  "selectLanguageFirst": {
+    "message": "Si us plau, selecciona un idioma primer",
+    "description": "Error message when no language selected"
+  },
+  "settingsSaved": {
+    "message": "Configuració desada correctament",
+    "description": "Success message after saving settings"
+  }
+}

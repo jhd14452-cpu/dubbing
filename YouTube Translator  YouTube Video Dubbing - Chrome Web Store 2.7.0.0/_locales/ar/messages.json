@@ -1,0 +1,122 @@
+{
+  "extName": {
+    "message": "مترجم يوتيوب ودبلجة الفيديو",
+    "description": ""
+  },
+  "extDescription": {
+    "message": "ترجمة مقاطع فيديو يوتيوب تلقائيًا في الوقت الفعلي وتشغيلها بلغتك.",
+    "description": ""
+  },
+  "login": {
+    "message": "تسجيل الدخول",
+    "description": "Login button text"
+  },
+  "logout": {
+    "message": "تسجيل الخروج",
+    "description": "Logout tooltip"
+  },
+  "pro": {
+    "message": "برو",
+    "description": "Pro subscription badge"
+  },
+  "free": {
+    "message": "مجاني",
+    "description": "Free subscription badge"
+  },
+  "freeTrial": {
+    "message": "تجربة مجانية:",
+    "description": "Free trial label"
+  },
+  "minute": {
+    "message": "دقيقة",
+    "description": "Singular minute"
+  },
+  "minutes": {
+    "message": "دقائق",
+    "description": "Plural minutes"
+  },
+  "left": {
+    "message": "متبقية",
+    "description": "Remaining quota"
+  },
+  "upgrade": {
+    "message": "ترقية",
+    "description": "Upgrade button"
+  },
+  "noFreeMinutes": {
+    "message": "لا توجد دقائق مجانية متبقية",
+    "description": "No free quota message"
+  },
+  "upgradeToPro": {
+    "message": "الترقية إلى برو",
+    "description": "Upgrade to pro button"
+  },
+  "credits": {
+    "message": "الرصيد:",
+    "description": "Credits label"
+  },
+  "buyMore": {
+    "message": "شراء المزيد",
+    "description": "Buy more button"
+  },
+  "monthly": {
+    "message": "شهري:",
+    "description": "Monthly quota label"
+  },
+  "unlimited": {
+    "message": "غير محدود",
+    "description": "Unlimited quota"
+  },
+  "monthlyQuotaExhaustedCredits": {
+    "message": "نفدت الحصة الشهرية. الرصيد:",
+    "description": "Monthly quota exhausted with credits available"
+  },
+  "monthlyQuotaExhaustedNoCredits": {
+    "message": "نفدت الحصة الشهرية، لا يوجد رصيد متاح",
+    "description": "Monthly quota exhausted without credits"
+  },
+  "feedbackSupport": {
+    "message": "الملاحظات والدعم:",
+    "description": "Feedback section title"
+  },
+  "privacyNotice": {
+    "message": "نحن ملتزمون بنسبة 100٪ بحماية خصوصيتك وأمان بياناتك",
+    "description": "Privacy notice text"
+  },
+  "openYoutube": {
+    "message": "فتح يوتيوب",
+    "description": "Open YouTube link"
+  },
+  "targetLanguage": {
+    "message": "اللغة المستهدفة",
+    "description": "Target language label"
+  },
+  "selectTargetLanguage": {
+    "message": "يرجى اختيار اللغة المستهدفة",
+    "description": "Target language placeholder"
+  },
+  "voice": {
+    "message": "الصوت",
+    "description": "Voice label"
+  },
+  "originalVolume": {
+    "message": "مستوى الصوت الأصلي",
+    "description": "Original volume label"
+  },
+  "volumeHint": {
+    "message": "لقد كتمنا الصوت الأصلي لفيديو يوتيوب وسنشغل فقط الترجمات المترجمة. يمكنك ضبط النسبة مع الصوت الأصلي.",
+    "description": "Volume hint text"
+  },
+  "saveSettings": {
+    "message": "حفظ الإعدادات",
+    "description": "Save settings button"
+  },
+  "selectLanguageFirst": {
+    "message": "يرجى اختيار اللغة أولاً",
+    "description": "Error message when no language selected"
+  },
+  "settingsSaved": {
+    "message": "تم حفظ الإعدادات بنجاح",
+    "description": "Success message after saving settings"
+  }
+}

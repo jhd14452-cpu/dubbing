@@ -1,0 +1,122 @@
+{
+  "extName": {
+    "message": "YouTube翻訳 & 動画自動吹き替え",
+    "description": ""
+  },
+  "extDescription": {
+    "message": "YouTube動画をリアルタイムで自動翻訳し、あなたの言語で再生します。",
+    "description": ""
+  },
+  "login": {
+    "message": "ログイン",
+    "description": "Login button text"
+  },
+  "logout": {
+    "message": "ログアウト",
+    "description": "Logout tooltip"
+  },
+  "pro": {
+    "message": "プロ",
+    "description": "Pro subscription badge"
+  },
+  "free": {
+    "message": "無料",
+    "description": "Free subscription badge"
+  },
+  "freeTrial": {
+    "message": "無料トライアル：",
+    "description": "Free trial label"
+  },
+  "minute": {
+    "message": "分",
+    "description": "Singular minute"
+  },
+  "minutes": {
+    "message": "分",
+    "description": "Plural minutes"
+  },
+  "left": {
+    "message": "残り",
+    "description": "Remaining quota"
+  },
+  "upgrade": {
+    "message": "アップグレード",
+    "description": "Upgrade button"
+  },
+  "noFreeMinutes": {
+    "message": "無料分数がありません",
+    "description": "No free quota message"
+  },
+  "upgradeToPro": {
+    "message": "プロにアップグレード",
+    "description": "Upgrade to pro button"
+  },
+  "credits": {
+    "message": "クレジット：",
+    "description": "Credits label"
+  },
+  "buyMore": {
+    "message": "追加購入",
+    "description": "Buy more button"
+  },
+  "monthly": {
+    "message": "月間：",
+    "description": "Monthly quota label"
+  },
+  "unlimited": {
+    "message": "無制限",
+    "description": "Unlimited quota"
+  },
+  "monthlyQuotaExhaustedCredits": {
+    "message": "月間クォータを使い切りました。クレジット：",
+    "description": "Monthly quota exhausted with credits available"
+  },
+  "monthlyQuotaExhaustedNoCredits": {
+    "message": "月間クォータを使い切り、クレジットもありません",
+    "description": "Monthly quota exhausted without credits"
+  },
+  "feedbackSupport": {
+    "message": "フィードバック＆サポート：",
+    "description": "Feedback section title"
+  },
+  "privacyNotice": {
+    "message": "お客様のプライバシーとデータセキュリティの保護に100%取り組んでいます",
+    "description": "Privacy notice text"
+  },
+  "openYoutube": {
+    "message": "YouTubeを開く",
+    "description": "Open YouTube link"
+  },
+  "targetLanguage": {
+    "message": "ターゲット言語",
+    "description": "Target language label"
+  },
+  "selectTargetLanguage": {
+    "message": "ターゲット言語を選択してください",
+    "description": "Target language placeholder"
+  },
+  "voice": {
+    "message": "音声",
+    "description": "Voice label"
+  },
+  "originalVolume": {
+    "message": "元の音量",
+    "description": "Original volume label"
+  },
+  "volumeHint": {
+    "message": "YouTube動画の元の音声をミュートし、翻訳された字幕のみを再生します。元の音声との比率を調整して効果を得ることができます。",
+    "description": "Volume hint text"
+  },
+  "saveSettings": {
+    "message": "設定を保存",
+    "description": "Save settings button"
+  },
+  "selectLanguageFirst": {
+    "message": "まず言語を選択してください",
+    "description": "Error message when no language selected"
+  },
+  "settingsSaved": {
+    "message": "設定が保存されました",
+    "description": "Success message after saving settings"
+  }
+}
