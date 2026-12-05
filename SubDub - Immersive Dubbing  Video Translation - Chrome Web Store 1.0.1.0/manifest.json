@@ -1,0 +1,73 @@
+{
+"update_url": "https://clients2.google.com/service/update2/crx",
+
+  "name": "__MSG_extName__",
+  "description": "__MSG_extDescription__",
+  "version": "1.0.1",
+  "manifest_version": 3,
+  "default_locale": "en",
+  "icons": {
+    "48": "public/logo.png"
+  },
+  "action": {
+    "default_icon": {
+      "48": "public/logo.png"
+    },
+    "default_popup": "src/popup/index.html"
+  },
+  "content_scripts": [
+    {
+      "js": [
+        "assets/main.ts-loader-D6GBN3v9.js"
+      ],
+      "all_frames": true,
+      "matches": [
+        "https://*/*"
+      ],
+      "run_at": "document_start"
+    }
+  ],
+  "web_accessible_resources": [
+    {
+      "matches": [
+        "<all_urls>"
+      ],
+      "resources": [
+        "inject-script.js"
+      ],
+      "use_dynamic_url": false
+    },
+    {
+      "matches": [
+        "https://*/*"
+      ],
+      "resources": [
+        "assets/runtime-dom.esm-bundler-C0JE7eNf.js",
+        "assets/index-Bg5jnray.js",
+        "assets/message-bridge-Dr-edyTw.js",
+        "assets/main.ts-BxmNo8J9.js"
+      ],
+      "use_dynamic_url": false
+    }
+  ],
+  "permissions": [
+    "storage",
+    "tabs",
+    "cookies"
+  ],
+  "host_permissions": [
+    "<all_urls>"
+  ],
+  "side_panel": {
+    "default_path": "src/sidepanel/index.html"
+  },
+  "background": {
+    "service_worker": "service-worker-loader.js",
+    "type": "module"
+  },
+  "externally_connectable": {
+    "matches": [
+      "https://subdub.net/*"
+    ]
+  }
+}
