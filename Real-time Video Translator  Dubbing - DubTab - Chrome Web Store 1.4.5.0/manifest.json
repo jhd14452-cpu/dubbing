@@ -1,0 +1,63 @@
+{
+"update_url": "https://clients2.google.com/service/update2/crx",
+
+  "name": "__MSG_appName__",
+  "version": "1.4.5",
+  "description": "__MSG_appDesc__",
+  "manifest_version": 3,
+  "author": "DubTab",
+  "background": {
+    "service_worker": "background.js"
+  },
+  "permissions": [
+    "identity",
+    "identity.email",
+    "tabs",
+    "activeTab",
+    "storage",
+    "downloads",
+    "tabCapture",
+    "offscreen",
+    "scripting",
+    "alarms"
+  ],
+  "host_permissions": [
+    "https://*.cloudfunctions.net/*",
+    "https://*.soniccaption.com/*",
+    "https://*.posthog.com/*",
+    "https://*.firebaseapp.com/*",
+    "https://*.dubtab.com/*",
+    "https://*.r2.dev/*"
+  ],
+  "action": {
+    "default_title": "__MSG_appName__",
+    "default_icon": "/imgs/icon128.png",
+    "default_popup": "popup.html"
+  },
+  "icons": {
+    "16": "/imgs/icon128.png",
+    "32": "/imgs/icon128.png",
+    "48": "/imgs/icon128.png",
+    "128": "/imgs/icon128.png"
+  },
+  "web_accessible_resources": [
+    {
+      "resources": [
+        "imgs/*"
+      ],
+      "matches": [
+        "https://*/*"
+      ]
+    }
+  ],
+  "default_locale": "en",
+  "commands": {
+    "toggle-capture": {
+      "suggested_key": {
+        "default": "Alt+Shift+S",
+        "mac": "Alt+Shift+S"
+      },
+      "description": "Toggle Start/Stop Capture"
+    }
+  }
+}
