@@ -1,0 +1,619 @@
+:root {
+  --yd-bg: rgba(26, 26, 46, 0.8);
+  --yd-fg: #fff;
+  --yd-primary: #23c089;
+  --yd-primary-hover: #1fad7c;
+  --yd-primary-active: #15b59d;
+  --yd-button-bg: rgba(35, 192, 137, 0.7);
+  --yd-button-bg-hover: rgba(35, 192, 137);
+}
+
+.yd--container {
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-right: 10px;
+  position: relative;
+  z-index: 2147483647;
+  gap: 8px;
+}
+
+.yd---main-container {
+  position: relative;
+  z-index: 2147483647;
+}
+
+.yd---toast-overlay {
+  position: fixed;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(0, 0, 0, 0.55);
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.15s ease;
+  z-index: 2147483647;
+}
+
+.yd---toast-overlay.yd---toast-overlay--show {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+.yd---toast {
+  width: min(560px, calc(100vw - 32px));
+  padding: 20px 20px;
+  border-radius: 14px;
+  background: rgba(26, 26, 46, 0.98);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.55);
+  color: #fff;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  transform: translateY(6px);
+  transition: transform 0.15s ease;
+}
+
+.yd---toast-overlay.yd---toast-overlay--show .yd---toast {
+  transform: translateY(0);
+}
+
+.yd---toast-title {
+  font-size: 22px;
+  font-weight: 800;
+  letter-spacing: 0.02em;
+  margin-bottom: 8px;
+}
+
+.yd---toast-message {
+  font-size: 14px;
+  line-height: 1.45;
+  margin-bottom: 12px;
+}
+
+.yd---toast-tutorial-images {
+  display: flex;
+  gap: 8px;
+  margin-top: 12px;
+  margin-bottom: 12px;
+  align-items: flex-end;
+}
+
+.yd---toast-tutorial-item {
+  position: relative;
+  flex: 0 1 auto;
+  overflow: hidden;
+  border-radius: 8px;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+}
+
+.yd---toast-tutorial-item img {
+  width: 100%;
+  height: auto;
+  display: block;
+  object-fit: contain;
+  background: rgba(0, 0, 0, 0.2);
+}
+
+.guide-marker {
+  position: absolute;
+  width: 40px;
+  height: 40px;
+  border: 3px solid #ff4d4f;
+  border-radius: 50%;
+  box-shadow: 0 0 0 4px rgba(255, 77, 79, 0.2),
+    inset 0 0 10px rgba(255, 77, 79, 0.2);
+  z-index: 10;
+  transform: translate(-50%, -50%);
+  pointer-events: none;
+  animation: marker-pulse 2s infinite;
+}
+
+@keyframes marker-pulse {
+  0% {
+    transform: translate(-50%, -50%) scale(1);
+    opacity: 1;
+  }
+  50% {
+    transform: translate(-50%, -50%) scale(1.1);
+    opacity: 0.7;
+  }
+  100% {
+    transform: translate(-50%, -50%) scale(1);
+    opacity: 1;
+  }
+}
+
+.yd---toast-close {
+  height: 36px;
+  padding: 0 14px;
+  border-radius: 10px;
+  border: none;
+  cursor: pointer;
+  background: rgba(35, 192, 137, 0.92);
+  color: #fff;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.yd---toast-close:hover {
+  background: rgba(35, 192, 137, 1);
+}
+
+.yd---hint-bubble {
+  max-width: min(320px, calc(100vw - 32px));
+  width: max-content;
+  padding: 10px 12px;
+  border-radius: 12px;
+  background: rgba(26, 26, 46, 0.96);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
+  color: rgba(255, 255, 255, 0.92);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  font-size: 13px;
+  line-height: 1.4;
+  position: fixed;
+  opacity: 0;
+  transform: translateY(6px);
+  transition: opacity 0.15s ease, transform 0.15s ease;
+  pointer-events: none;
+  z-index: 2147483647;
+}
+
+.yd---hint-bubble::after {
+  content: "";
+  position: absolute;
+  left: var(--yd-hint-arrow-left, 24px);
+  top: 100%;
+  width: 0;
+  height: 0;
+  border-left: 8px solid transparent;
+  border-right: 8px solid transparent;
+  border-top: 10px solid rgba(26, 26, 46, 0.96);
+}
+
+.yd---hint-bubble.yd---hint-bubble--below::after {
+  top: auto;
+  bottom: 100%;
+  border-top: 0;
+  border-bottom: 10px solid rgba(26, 26, 46, 0.96);
+}
+
+.yd---hint-bubble.yd---hint-bubble--show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.yd---button-group {
+  display: flex;
+  align-items: center;
+  position: relative;
+  background: linear-gradient(
+    to top,
+    rgba(0, 158, 253, 0.9) 0%,
+    rgba(42, 245, 152, 0.9) 100%
+  );
+  border-radius: 42px;
+  overflow: hidden;
+  transition: all 0.2s ease;
+}
+
+.yd---button-group:hover {
+  background: linear-gradient(
+    to top,
+    rgba(0, 158, 253, 1) 0%,
+    rgba(42, 245, 152, 1) 100%
+  );
+}
+
+.yd---button-group.yd---button--active {
+  background: var(--yd-button-bg-hover);
+}
+
+.yd---button {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  padding-left: 20px;
+  padding-right: 10px;
+  height: 38px;
+  border-radius: 0;
+  border: 1.5px solid transparent;
+  color: #fff;
+  background: transparent;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  font-size: 14px;
+  font-weight: 500;
+  letter-spacing: 0.04em;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  outline: none;
+  border: none;
+  user-select: none;
+}
+
+.yd---button-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 22px;
+  height: 18px;
+  flex-shrink: 0;
+}
+
+.yd---button-icon-play,
+.yd---button-icon-spinner,
+.yd---button-icon-equalizer {
+  display: none;
+}
+
+.yd---button-icon-play {
+  width: 0;
+  height: 0;
+  border-style: solid;
+  border-width: 6px 0 6px 11px;
+  border-color: transparent transparent transparent currentColor;
+  margin-left: 1px;
+  display: block;
+}
+
+.yd---button-icon-spinner {
+  width: 15px;
+  height: 15px;
+  box-sizing: border-box;
+  border: 2px solid rgba(255, 255, 255, 0.5);
+  border-top-color: rgba(255, 255, 255, 0.92);
+  border-radius: 50%;
+  animation: yd-button-spin 0.7s linear infinite;
+}
+
+.yd---button-icon-equalizer {
+  display: none;
+  align-items: flex-end;
+  gap: 2.5px;
+  height: 16px;
+}
+
+.yd---button-icon-equalizer-col {
+  width: 3px;
+  height: 16px;
+  background: currentColor;
+  border-radius: 1.5px 1.5px 0 0;
+  transform-origin: bottom;
+}
+
+.yd---button-group.yd---button--loading .yd---button-icon-play {
+  display: none;
+}
+
+.yd---button-group.yd---button--loading .yd---button-icon-spinner {
+  display: block;
+}
+
+.yd---button-group.yd---button--active .yd---button-icon-play,
+.yd---button-group.yd---button--active .yd---button-icon-spinner {
+  display: none;
+}
+
+.yd---button-group.yd---button--active .yd---button-icon-equalizer {
+  display: flex;
+}
+
+.yd---button-label {
+  display: none;
+  white-space: nowrap;
+}
+
+/* .yd---button-group:not(.yd---button--loading) .yd---button:hover {
+  background: #1bd7ba;
+} */
+
+.yd---button-group.yd---button--loading {
+  background: linear-gradient(90deg, #fcd117 0%, #886d00 50%, #fcd117 100%);
+  background-size: 200% 100%;
+  color: #fff;
+  animation: yd-loading-shimmer 1.5s infinite linear;
+}
+
+@keyframes yd-loading-shimmer {
+  0% {
+    background-position: 200% 0;
+  }
+  100% {
+    background-position: 0% 0;
+  }
+}
+
+@keyframes yd-button-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes yd-button-eq1 {
+  0%,
+  100% {
+    transform: scaleY(0.2);
+  }
+  40% {
+    transform: scaleY(1);
+  }
+  70% {
+    transform: scaleY(0.5);
+  }
+}
+
+@keyframes yd-button-eq2 {
+  0%,
+  100% {
+    transform: scaleY(0.7);
+  }
+  25% {
+    transform: scaleY(0.2);
+  }
+  60% {
+    transform: scaleY(1);
+  }
+}
+
+@keyframes yd-button-eq3 {
+  0%,
+  100% {
+    transform: scaleY(0.4);
+  }
+  30% {
+    transform: scaleY(1);
+  }
+  65% {
+    transform: scaleY(0.15);
+  }
+}
+
+@keyframes yd-button-eq4 {
+  0%,
+  100% {
+    transform: scaleY(0.6);
+  }
+  20% {
+    transform: scaleY(0.3);
+  }
+  55% {
+    transform: scaleY(0.9);
+  }
+}
+
+.yd---button-group.yd---button--active
+  .yd---button-icon-equalizer-col:nth-child(1) {
+  animation: yd-button-eq1 1.1s ease-in-out infinite;
+}
+.yd---button-group.yd---button--active
+  .yd---button-icon-equalizer-col:nth-child(2) {
+  animation: yd-button-eq2 0.95s ease-in-out infinite 0.12s;
+}
+.yd---button-group.yd---button--active
+  .yd---button-icon-equalizer-col:nth-child(3) {
+  animation: yd-button-eq3 1.2s ease-in-out infinite 0.06s;
+}
+.yd---button-group.yd---button--active
+  .yd---button-icon-equalizer-col:nth-child(4) {
+  animation: yd-button-eq4 1s ease-in-out infinite 0.2s;
+}
+
+.yd---button-pip {
+  width: 36px;
+  height: 36px;
+  padding: 0;
+  border-radius: 50%;
+  background: linear-gradient(
+    to top,
+    rgba(0, 158, 253, 0.9) 0%,
+    rgba(42, 245, 152, 0.9) 100%
+  );
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.2s ease;
+  border: none;
+  cursor: pointer;
+  color: #fff;
+}
+
+.yd---button-pip:hover {
+  background: var(--yd-button-bg-hover);
+}
+
+.yd---button-pip svg {
+  width: 20px;
+  height: 20px;
+  fill: currentColor;
+}
+
+/* Settings button */
+.yd---button-settings {
+  color: #fff;
+  width: 36px;
+  height: 36px;
+  padding: 0;
+  border-radius: 50%;
+  background: transparent;
+  margin-left: 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.2s ease;
+  border: none;
+  cursor: pointer;
+}
+
+.yd---button-settings:hover {
+  background: #15b59dc7;
+}
+
+.yd---button-settings:hover svg {
+  transform: rotate(30deg);
+  transition: transform 0.2s ease;
+}
+
+.yd---button-settings svg {
+  width: 18px;
+  height: 18px;
+  fill: currentColor;
+  transition: transform 0.2s ease;
+}
+
+/* Settings dropdown */
+.yd---settings-dropdown {
+  line-height: 32px;
+  position: absolute;
+  bottom: calc(100% + 10px);
+  right: 0;
+  width: 300px;
+  background: #1a1a2e;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 12px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.5);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  font-size: 14px;
+  color: #fff;
+  overflow: hidden;
+  animation: yd-dropdown-in 0.18s ease;
+  z-index: 2147483647;
+}
+
+@keyframes yd-dropdown-in {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.yd---sd-header {
+  padding: 12px 16px 10px;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.5);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.yd---sd-body {
+  padding: 16px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.yd---sd-group {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.yd---sd-group.yd---sd-hidden {
+  display: none;
+}
+
+.yd---sd-label {
+  font-size: 12px;
+  font-weight: 600;
+  color: rgba(255, 255, 255, 0.6);
+}
+
+.yd---sd-select {
+  width: 100%;
+  padding: 8px 10px;
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  border-radius: 7px;
+  color: #fff;
+  font-size: 14px;
+  cursor: pointer;
+  outline: none;
+  transition: border-color 0.15s;
+}
+
+.yd---sd-select:focus {
+  border-color: rgba(255, 255, 255, 0.35);
+}
+
+.yd---sd-select option {
+  background: #1a1a2e;
+}
+
+.yd---sd-range {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 100%;
+  height: 4px;
+  border-radius: 2px;
+  background: rgba(255, 255, 255, 0.15);
+  outline: none;
+  cursor: pointer;
+}
+
+.yd---sd-range::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background: #fff;
+  cursor: pointer;
+}
+
+.yd---sd-range::-moz-range-thumb {
+  width: 14px;
+  height: 14px;
+  border: none;
+  border-radius: 50%;
+  background: #fff;
+  cursor: pointer;
+}
+
+.yd---sd-range::-moz-range-track {
+  height: 4px;
+  border-radius: 2px;
+  background: rgba(255, 255, 255, 0.15);
+}
+
+/* ytmMobileOverlayCssV13 */
+#yt-tr-mobile-host {
+  z-index: 3 !important;
+  pointer-events: none !important;
+}
+#yt-tr-mobile-host .yd--container,
+#yt-tr-mobile-host .yd---main-container,
+#yt-tr-mobile-host .yd---button-group,
+#yt-tr-mobile-host .yd---button,
+#yt-tr-mobile-host .yd---button-settings,
+#yt-tr-mobile-host .yd---button-pip {
+  z-index: 3 !important;
+  pointer-events: auto !important;
+  touch-action: manipulation;
+}
+#yt-tr-mobile-host .yd--container {
+  margin-right: 0 !important;
+}
+#yt-tr-mobile-host .yd---settings-dropdown,
+.yd---settings-dropdown {
+  position: fixed !important;
+  top: 56px !important;
+  bottom: auto !important;
+  left: max(10px, calc(50vw - 150px)) !important;
+  right: auto !important;
+  width: min(300px, calc(100vw - 20px)) !important;
+  max-width: calc(100vw - 20px) !important;
+  max-height: calc(100vh - 76px) !important;
+  overflow-y: auto !important;
+  box-sizing: border-box !important;
+  z-index: 2147483647 !important;
+  pointer-events: auto !important;
+}
+#player-control-overlay[aria-hidden="true"] #yt-tr-mobile-host {
+  display: none !important;
+}

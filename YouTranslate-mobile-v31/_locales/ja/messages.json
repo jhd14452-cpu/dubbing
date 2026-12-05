@@ -1,0 +1,11 @@
+{
+  "appName": {
+    "message": "YouTranslate：YouTubeの翻訳と吹き替え"
+  },
+  "description": {
+    "message": "動画を瞬時に翻訳・吹き替え"
+  },
+  "actionDefaultTitle": {
+    "message": "YouTranslate：翻訳と吹き替え"
+  }
+}

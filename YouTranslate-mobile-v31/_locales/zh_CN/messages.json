@@ -1,0 +1,11 @@
+{
+  "appName": {
+    "message": "YouTranslate: YouTube 翻译与配音"
+  },
+  "description": {
+    "message": "即时翻译和配音视频"
+  },
+  "actionDefaultTitle": {
+    "message": "YouTranslate: 翻译与配音"
+  }
+}

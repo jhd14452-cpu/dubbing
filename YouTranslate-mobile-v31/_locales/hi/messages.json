@@ -1,0 +1,11 @@
+{
+  "appName": {
+    "message": "YouTranslate: YouTube के लिए अनुवाद और डबिंग"
+  },
+  "description": {
+    "message": "वीडियो का तुरंत अनुवाद और डब करें"
+  },
+  "actionDefaultTitle": {
+    "message": "YouTranslate: अनुवाद और डबिंग"
+  }
+}

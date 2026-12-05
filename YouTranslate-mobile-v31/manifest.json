@@ -1,0 +1,255 @@
+{
+  "manifest_version": 3,
+  "default_locale": "en",
+  "name": "__MSG_appName__",
+  "description": "__MSG_description__",
+  "version": "1.2.23.31",
+  "icons": {
+    "48": "logo.png"
+  },
+  "permissions": [
+    "storage",
+    "scripting"
+  ],
+  "host_permissions": [
+    "<all_urls>"
+  ],
+  "action": {
+    "default_title": "__MSG_actionDefaultTitle__",
+    "default_icon": {
+      "48": "logo.png"
+    },
+    "default_popup": "src/popup/index.html"
+  },
+  "background": {
+    "service_worker": "service-worker-loader.js",
+    "type": "module"
+  },
+  "content_scripts": [
+    {
+      "js": [
+        "audio_pref.js"
+      ],
+      "matches": [
+        "https://www.youtube.com/*",
+        "https://m.youtube.com/*"
+      ],
+      "run_at": "document_start"
+    },
+    {
+      "js": [
+        "main_bridge.js"
+      ],
+      "matches": [
+        "https://www.youtube.com/*",
+        "https://m.youtube.com/*"
+      ],
+      "run_at": "document_start"
+    },
+    {
+      "js": [
+        "assets/inject.js-loader-DPayITEW.js"
+      ],
+      "matches": [
+        "https://www.youtube.com/*",
+        "https://m.youtube.com/*"
+      ],
+      "css": [
+        "src/content/inject.css"
+      ],
+      "run_at": "document_idle"
+    },
+    {
+      "js": [
+        "assets/hook.js-Cf3qNSix.js"
+      ],
+      "matches": [
+        "https://www.youtube.com/*",
+        "https://m.youtube.com/*"
+      ],
+      "world": "MAIN",
+      "run_at": "document_start"
+    },
+    {
+      "js": [
+        "bridge.js"
+      ],
+      "matches": [
+        "https://m.youtube.com/*"
+      ],
+      "run_at": "document_start"
+    },
+    {
+      "js": [
+        "mobile_guard.js"
+      ],
+      "matches": [
+        "https://m.youtube.com/*"
+      ],
+      "run_at": "document_start"
+    },
+    {
+      "js": [
+        "mobile_subs.js"
+      ],
+      "matches": [
+        "https://m.youtube.com/*"
+      ],
+      "run_at": "document_start"
+    },
+    {
+      "js": [
+        "layout_fix.js"
+      ],
+      "matches": [
+        "https://m.youtube.com/*"
+      ],
+      "run_at": "document_start"
+    },
+    {
+      "js": [
+        "mobile_audio.js"
+      ],
+      "matches": [
+        "https://m.youtube.com/*"
+      ],
+      "run_at": "document_start",
+      "world": "MAIN"
+    },
+    {
+      "js": [
+        "audio_lock.js"
+      ],
+      "matches": [
+        "https://www.youtube.com/*"
+      ],
+      "world": "MAIN",
+      "run_at": "document_start"
+    },
+    {
+      "js": [
+        "universal_hook.js"
+      ],
+      "matches": [
+        "https://*/*",
+        "http://*/*"
+      ],
+      "exclude_matches": [
+        "https://www.youtube.com/*",
+        "https://m.youtube.com/*",
+        "*://*.translate.goog/*",
+        "*://*.translate.google.com/*",
+        "*://*.translate.googleusercontent.com/*",
+        "*://translate.goog/*",
+        "*://translate.google.com/*",
+        "*://translate.googleusercontent.com/*",
+        "*://chatgpt.com/*",
+        "*://*.chatgpt.com/*",
+        "*://notion.com/*",
+        "*://*.notion.com/*",
+        "*://discord.com/*",
+        "*://*.discord.com/*",
+        "*://*/*.avif",
+        "*://*/*.bmp",
+        "*://*/*.gif",
+        "*://*/*.ico",
+        "*://*/*.jpeg",
+        "*://*/*.jpg",
+        "*://*/*.png",
+        "*://*/*.svg",
+        "*://*/*.tif",
+        "*://*/*.tiff",
+        "*://*/*.webp",
+        "*://*/*.xml",
+        "*://*/*.yaml",
+        "*://*/*.yml"
+      ],
+      "exclude_globs": [
+        "*://*.translate.google.*/*",
+        "*://translate.google.*/*",
+        "*://*.translate.goog/*",
+        "*://translate.goog/*"
+      ],
+      "all_frames": true,
+      "world": "MAIN",
+      "run_at": "document_start"
+    },
+    {
+      "js": [
+        "universal_dub.js"
+      ],
+      "matches": [
+        "https://*/*",
+        "http://*/*"
+      ],
+      "exclude_matches": [
+        "https://www.youtube.com/*",
+        "https://m.youtube.com/*",
+        "*://*.translate.goog/*",
+        "*://*.translate.google.com/*",
+        "*://*.translate.googleusercontent.com/*",
+        "*://translate.goog/*",
+        "*://translate.google.com/*",
+        "*://translate.googleusercontent.com/*",
+        "*://chatgpt.com/*",
+        "*://*.chatgpt.com/*",
+        "*://notion.com/*",
+        "*://*.notion.com/*",
+        "*://discord.com/*",
+        "*://*.discord.com/*",
+        "*://*/*.avif",
+        "*://*/*.bmp",
+        "*://*/*.gif",
+        "*://*/*.ico",
+        "*://*/*.jpeg",
+        "*://*/*.jpg",
+        "*://*/*.png",
+        "*://*/*.svg",
+        "*://*/*.tif",
+        "*://*/*.tiff",
+        "*://*/*.webp",
+        "*://*/*.xml",
+        "*://*/*.yaml",
+        "*://*/*.yml"
+      ],
+      "exclude_globs": [
+        "*://*.translate.google.*/*",
+        "*://translate.google.*/*",
+        "*://*.translate.goog/*",
+        "*://translate.goog/*"
+      ],
+      "all_frames": true,
+      "run_at": "document_start"
+    }
+  ],
+  "web_accessible_resources": [
+    {
+      "matches": [
+        "https://www.youtube.com/*",
+        "https://m.youtube.com/*"
+      ],
+      "resources": [
+        "assets/*",
+        "assets/i18n-CfS50d_l.js",
+        "assets/popup-DESw__wH.js",
+        "assets/settings-BfK2upkf.js",
+        "assets/config-C4MWRt63.js",
+        "assets/inject.js-BTYWjcCB.js",
+        "assets/hook.js-Cf3qNSix.js",
+        "mobile_audio.js"
+      ],
+      "use_dynamic_url": false
+    },
+    {
+      "matches": [
+        "https://*/*",
+        "http://*/*"
+      ],
+      "resources": [
+        "universal_hook.js",
+        "logo.png",
+        "logo-off.png"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "appName": {
+    "message": "YouTranslate: YouTube için Çeviri ve Dublaj"
+  },
+  "description": {
+    "message": "Videoları anında çevirin ve dublaj yapın"
+  },
+  "actionDefaultTitle": {
+    "message": "YouTranslate: Çeviri ve Dublaj"
+  }
+}

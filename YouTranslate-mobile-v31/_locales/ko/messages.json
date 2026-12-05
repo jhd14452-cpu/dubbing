@@ -1,0 +1,11 @@
+{
+  "appName": {
+    "message": "YouTranslate: YouTube 번역 및 더빙"
+  },
+  "description": {
+    "message": "비디오를 즉시 번역하고 더빙하세요"
+  },
+  "actionDefaultTitle": {
+    "message": "YouTranslate: 번역 및 더빙"
+  }
+}

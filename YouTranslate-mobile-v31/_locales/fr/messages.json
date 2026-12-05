@@ -1,0 +1,11 @@
+{
+  "appName": {
+    "message": "YouTranslate: Traduction et Doublage pour YouTube"
+  },
+  "description": {
+    "message": "Traduire et doubler des vidéos instantanément"
+  },
+  "actionDefaultTitle": {
+    "message": "YouTranslate: Traduction et Doublage"
+  }
+}

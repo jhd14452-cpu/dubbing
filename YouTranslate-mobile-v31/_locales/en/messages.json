@@ -1,0 +1,11 @@
+{
+  "appName": {
+    "message": "YouTranslate: Translate & Dubbing for YouTube"
+  },
+  "description": {
+    "message": "Translate and dub videos instantly"
+  },
+  "actionDefaultTitle": {
+    "message": "YouTranslate: Translate & Dubbing"
+  }
+}

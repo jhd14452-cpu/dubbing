@@ -1,0 +1,11 @@
+{
+  "appName": {
+    "message": "YouTranslate: Vertalen & Nasynchroniseren voor YouTube"
+  },
+  "description": {
+    "message": "Video's direct vertalen en nasynchroniseren"
+  },
+  "actionDefaultTitle": {
+    "message": "YouTranslate: Vertalen & Nasynchroniseren"
+  }
+}

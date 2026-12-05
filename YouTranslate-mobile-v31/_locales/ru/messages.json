@@ -1,0 +1,11 @@
+{
+  "appName": {
+    "message": "YouTranslate: Перевод и дубляж для YouTube"
+  },
+  "description": {
+    "message": "Мгновенный перевод и дубляж видео"
+  },
+  "actionDefaultTitle": {
+    "message": "YouTranslate: Перевод и дубляж"
+  }
+}
