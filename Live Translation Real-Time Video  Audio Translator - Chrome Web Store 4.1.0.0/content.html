@@ -1,0 +1,430 @@
+<div id="tellus" class="display-none" menu-type="main">
+    <div class="container-border">
+        <div class="container">
+            <div class="ai-note-cont">
+                <div class="ai-note">AI models can make mistakes</div>
+            </div>
+            <button class="btn" id="startButton">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-audio-lines-icon lucide-audio-lines"><path d="M2 10v3"/><path d="M6 6v11"/><path d="M10 3v18"/><path d="M14 8v7"/><path d="M18 5v13"/><path d="M22 10v3"/></svg>
+                <div class="loader display-none"></div>
+                <div class="listening display-none">
+                    <div class="listening-inner">Listening...</div>
+                </div>
+                <span>Start Translating</span>
+            </button>
+            <button class="btn" id="endButton" hidden>
+                <svg xmlns="http://www.w3.org/2000/svg" version="1.0" width="14px" height="14px" viewBox="0 0 900.000000 900.000000" preserveAspectRatio="xMidYMid meet">
+                    <g transform="translate(0.000000,900.000000) scale(0.100000,-0.100000)" fill="#ffffff" stroke="none">
+                        <path d="M1335 8824 c-86 -18 -169 -41 -213 -60 -18 -8 -39 -14 -47 -14 -7 0 -26 -6 -42 -14 -15 -8 -62 -31 -103 -51 -65 -33 -206 -118 -220 -135 -3 -3 -35 -29 -72 -58 -139 -110 -290 -304 -377 -487 -19 -38 -38 -78 -42 -87 -26 -52 -71 -214 -93 -338 -14 -76 -16 -415 -16 -3105 0 -3227 -2 -3095 45 -3246 8 -26 15 -54 15 -63 0 -8 6 -30 14 -48 8 -18 22 -53 32 -78 67 -173 164 -326 296 -465 81 -85 244 -225 263 -225 3 0 21 -11 38 -24 30 -22 146 -83 212 -111 79 -34 167 -61 295 -92 71 -17 225 -18 3165 -18 2969 0 3093 1 3165 18 125 31 184 48 213 63 16 8 33 14 39 14 12 0 202 93 240 118 124 80 178 123 264 209 110 107 167 179 235 293 49 81 109 203 109 221 0 6 6 23 14 37 28 56 72 236 81 335 10 119 6 6065 -5 6155 -5 45 -12 87 -15 92 -4 6 -10 31 -15 58 -12 73 -45 160 -108 292 -75 155 -174 291 -303 416 -79 76 -185 162 -219 177 -8 4 -28 16 -45 27 -117 76 -327 159 -455 180 -30 5 -71 14 -90 20 -24 7 -1035 10 -3110 9 -2637 -1 -3085 -3 -3145 -15z" />
+                    </g>
+                </svg>
+                <div class="loader display-none"></div>
+                <div class="listening display-none">
+                    <div class="listening-inner">Listening...</div>
+                </div>
+                <span>Stop Translating</span>
+            </button>
+            <!-- <button id="speech-button" class="speech-button active" title="Turn Off Voice Mode" style="margin-left: 4px;">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-speech-icon lucide-speech"><path d="M8.8 20v-4.1l1.9.2a2.3 2.3 0 0 0 2.164-2.1V8.3A5.37 5.37 0 0 0 2 8.25c0 2.8.656 3.054 1 4.55a5.77 5.77 0 0 1 .029 2.758L2 20"></path><path d="M19.8 17.8a7.5 7.5 0 0 0 .003-10.603"></path><path d="M17 15a3.5 3.5 0 0 0-.025-4.975"></path></svg>
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-speech-off-icon lucide-speech-off"><path d="M8.8 20.0008V15.9008L10.7 16.1008C11.2531 16.0701 11.7766 15.8407 12.1742 15.4549C12.5717 15.0691 12.8167 14.5528 12.864 14.0008V13M2 20.0008L3.029 15.5588C3.24243 14.6506 3.23248 13.7043 3 12.8008C2.656 11.3048 2 11.0508 2 8.25081C2.00663 6.81015 2.58529 5.43114 3.60867 4.41713C3.69766 4.32895 3.78938 4.24416 3.88363 4.16285M7.30518 2.84523C7.35571 2.84405 7.40632 2.84357 7.457 2.84381C8.89766 2.85044 10.2767 3.4291 11.2907 4.45248C12.3047 5.47587 12.8706 6.86015 12.864 8.30081V8.5"/><path d="M19.8047 7.19531C21.2097 8.60209 21.9986 10.5092 21.9981 12.4974C21.9977 13.8397 21.6375 15.1448 20.971 16.2837C20.8942 16.4149 20.8133 16.544 20.7285 16.6706"/><path d="M17.7638 13.8547C17.9398 13.4269 18.0292 12.9684 18.0269 12.5057C18.0246 12.0431 17.9305 11.5855 17.7503 11.1594C17.57 10.7333 17.307 10.3472 16.9766 10.0234"/><path d="M2 2L22 22"/></svg>
+            </button> -->
+            <div id="speech-button-wrapper" class="speech-button-wrapper" style="margin-left: 4px;">
+                <button id="speech-button" class="speech-button active" title="Turn Off Voice Mode">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-speech-icon lucide-speech"><path d="M8.8 20v-4.1l1.9.2a2.3 2.3 0 0 0 2.164-2.1V8.3A5.37 5.37 0 0 0 2 8.25c0 2.8.656 3.054 1 4.55a5.77 5.77 0 0 1 .029 2.758L2 20"></path><path d="M19.8 17.8a7.5 7.5 0 0 0 .003-10.603"></path><path d="M17 15a3.5 3.5 0 0 0-.025-4.975"></path></svg>
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-speech-off-icon lucide-speech-off"><path d="M8.8 20.0008V15.9008L10.7 16.1008C11.2531 16.0701 11.7766 15.8407 12.1742 15.4549C12.5717 15.0691 12.8167 14.5528 12.864 14.0008V13M2 20.0008L3.029 15.5588C3.24243 14.6506 3.23248 13.7043 3 12.8008C2.656 11.3048 2 11.0508 2 8.25081C2.00663 6.81015 2.58529 5.43114 3.60867 4.41713C3.69766 4.32895 3.78938 4.24416 3.88363 4.16285M7.30518 2.84523C7.35571 2.84405 7.40632 2.84357 7.457 2.84381C8.89766 2.85044 10.2767 3.4291 11.2907 4.45248C12.3047 5.47587 12.8706 6.86015 12.864 8.30081V8.5"/><path d="M19.8047 7.19531C21.2097 8.60209 21.9986 10.5092 21.9981 12.4974C21.9977 13.8397 21.6375 15.1448 20.971 16.2837C20.8942 16.4149 20.8133 16.544 20.7285 16.6706"/><path d="M17.7638 13.8547C17.9398 13.4269 18.0292 12.9684 18.0269 12.5057C18.0246 12.0431 17.9305 11.5855 17.7503 11.1594C17.57 10.7333 17.307 10.3472 16.9766 10.0234"/><path d="M2 2L22 22"/></svg>
+                </button>
+                <div id="speed-control" class="speed-control-popup">
+                    <span id="speed-value">1.00x</span>
+                    <input type="range" id="speedSlider" min="0.5" max="2.0" step="0.05" value="1.0">
+                </div>
+                <div class="disabled-tooltip">Upgrade to use Voice Mode</div>
+            </div>
+            <div id="cc-button-container">
+                <button id="cc-button" class="cc-button" title="Show Subtitles">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-captions-icon lucide-captions"><rect width="18" height="14" x="3" y="5" rx="2" ry="2"/><path d="M7 15h4M15 15h2M7 11h2M13 11h4"/></svg>
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-captions-off-icon lucide-captions-off"><path d="M10.5 5H19a2 2 0 0 1 2 2v8.5"/><path d="M17 11h-.5"/><path d="M19 19H5a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2"/><path d="m2 2 20 20"/><path d="M7 11h4"/><path d="M7 15h2.5"/></svg>
+                </button>
+                <div class="subtitle-view-changer-menu">
+                    <div class="normal-subtitles subtitle-view-changer-btn">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-subtitles-icon lucide-subtitles"><path d="M3 14.2373H13.4211"/><path d="M4.89551 9.5H19.1061"/><path d="M17.2109 14.2373H21.0004"/></svg>
+                    </div>
+                    <div class="history-subtitles subtitle-view-changer-btn active">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-square-chart-gantt-icon lucide-square-chart-gantt"><rect width="18" height="18" x="3" y="3" rx="2"></rect><path d="M9 8h7"></path><path d="M8 12h6"></path><path d="M11 16h5"></path></svg>
+                    </div>
+                </div>
+            </div>
+            <div id="volume-control">
+                <svg id="volumeHigh" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-volume2-icon lucide-volume-2"><path d="M11 4.702a.705.705 0 0 0-1.203-.498L6.413 7.587A1.4 1.4 0 0 1 5.416 8H3a1 1 0 0 0-1 1v6a1 1 0 0 0 1 1h2.416a1.4 1.4 0 0 1 .997.413l3.383 3.384A.705.705 0 0 0 11 19.298z"/><path d="M16 9a5 5 0 0 1 0 6"/><path d="M19.364 18.364a9 9 0 0 0 0-12.728"/></svg>
+                <svg id="volumeLow" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-volume1-icon lucide-volume-1"><path d="M11 4.702a.705.705 0 0 0-1.203-.498L6.413 7.587A1.4 1.4 0 0 1 5.416 8H3a1 1 0 0 0-1 1v6a1 1 0 0 0 1 1h2.416a1.4 1.4 0 0 1 .997.413l3.383 3.384A.705.705 0 0 0 11 19.298z"/><path d="M16 9a5 5 0 0 1 0 6"/></svg>
+                <svg id="volumeOff" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-volume-x-icon lucide-volume-x"><path d="M11 4.702a.705.705 0 0 0-1.203-.498L6.413 7.587A1.4 1.4 0 0 1 5.416 8H3a1 1 0 0 0-1 1v6a1 1 0 0 0 1 1h2.416a1.4 1.4 0 0 1 .997.413l3.383 3.384A.705.705 0 0 0 11 19.298z"/><line x1="22" x2="16" y1="9" y2="15"/><line x1="16" x2="22" y1="9" y2="15"/></svg>
+                <input type="range" id="volumeSlider" min="0" max="1" step="0.01" value="0.5">
+                <!-- <div class="disabled-tooltip">Upgrade to use Voice Mode</div> -->
+            </div>
+            <div id="engine-control-wrapper" class="engine-control-wrapper">
+                <button id="engine-button" class="engine-button" title="Select Translation Engine">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-sparkles-icon lucide-sparkles"><path d="m12 3-1.912 5.813a2 2 0 0 1-1.275 1.275L3 12l5.813 1.912a2 2 0 0 1 1.275 1.275L12 21l1.912-5.813a2 2 0 0 1 1.275-1.275L21 12l-5.813-1.912a2 2 0 0 1-1.275-1.275L12 3Z"/><path d="M5 3v4"/><path d="M19 17v4"/><path d="M3 5h4"/><path d="M17 19h4"/></svg>
+                </button>
+                <div id="engine-popup" class="engine-popup">
+                    <!-- Engine 1: Legacy -->
+                    <div class="engine-card" data-engine="legacy">
+                        <div class="engine-card-header">
+                            <span class="engine-title">Standard</span>
+                            <span class="engine-badge badge-classic">Legacy</span>
+                            <!-- <span class="engine-title">Deep Context</span> -->
+                            <!-- <span class="engine-badge badge-classic">Classic</span> -->
+                        </div>
+                        <div class="engine-card-meta">
+                            <span class="engine-meta-item">Standard Voices</span>
+                            <span class="engine-meta-item">~6s subtitle latency</span>
+                            <span class="engine-meta-item">~15s voice latency</span>
+                            <span class="engine-meta-item">Standard Accuracy</span>
+                            <span class="engine-meta-item">70+ languages supported</span>
+                            <!-- <span class="engine-meta-item">Full Context</span> -->
+                        </div>
+                    </div>
+
+                    <!-- Engine 2: Soniox v4 (Default) -->
+                    <div class="engine-card active" data-engine="v4-soniox">
+                        <div class="engine-card-header">
+                            <span class="engine-title">Ultra Stream</span>
+                            <span class="engine-badge badge-fastest">Fast</span>
+                        </div>
+                        <div class="engine-card-meta">
+                            <span class="engine-meta-item">Studio Voices</span>
+                            <span class="engine-meta-item">~2.5s subtitle latency</span>
+                            <span class="engine-meta-item">~4-11s voice latency</span>
+                            <span class="engine-meta-item">High Accuracy</span>
+                            <span class="engine-meta-item">60 languages supported</span>
+                        </div>
+                    </div>
+
+                    <!-- Engine 3: Qwen v3 (Pro+ only) -->
+                    <div class="engine-card" data-engine="v3-qwen" data-required-plan="pro_plus_tier_mo">
+                        <div class="engine-card-header">
+                            <span class="engine-title">Voice Replica</span>
+                            <span class="engine-badge badge-pro">Pro+</span>
+                        </div>
+                        <div class="engine-card-meta">
+                            <span class="engine-meta-item">Voice Cloning</span>
+                            <span class="engine-meta-item">~2.5s subtitle latency</span>
+                            <span class="engine-meta-item">~3-10s voice latency</span>
+                            <span class="engine-meta-item">High Accuracy</span>
+                            <span class="engine-meta-item">29 languages supported</span>
+                        </div>
+                        <div class="engine-lock-tag">Requires Pro+</div>
+                    </div>
+                </div>
+            </div>
+            <div class="lang-btns">
+                <div id="from-language-selector" class="language-selector-wrapper">
+                    <div class="auto-warning display-none">
+                        Auto-Detect can be less accurate
+                    </div>
+                    <span class="language-label">From:</span>
+                    <select id="fromLanguageSelect" class="language-select"></select>
+                </div>
+                <div id="to-language-selector" class="language-selector-wrapper">
+                    <span class="language-label">To:</span>
+                    <select id="toLanguageSelect" class="language-select"></select>
+                </div>
+            </div>
+            <div class="horiz-spacer"></div>
+            <div id="settings">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-settings2-icon lucide-settings-2"><path d="M14 17H5"/><path d="M19 7h-9"/><circle cx="17" cy="17" r="3"/><circle cx="7" cy="7" r="3"/></svg>
+                <span>Settings</span>
+                <div id="settings-menu" class="display-none">
+                    <button id="info">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-info-icon lucide-info"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4"/><path d="M12 8h.01"/></svg>
+                        Info
+                    </button>
+                    <button id="cc-size">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-captions-icon lucide-captions cc-icon"><rect width="18" height="14" x="3" y="5" rx="2" ry="2"/><path d="M7 15h4M15 15h2M7 11h2M13 11h4"/></svg>
+                        Subtitle Size
+                        <div class="cc-menu">
+                            <div id="font-size-control" class="slider-control-wrapper">
+                                <div class="cc-size-min">A</div>
+                                <input type="range" id="fontSizeSlider" min="12" max="48" step="1" value="18">
+                                <div class="cc-size-max">A</div>
+                            </div>
+                        </div>
+                        <div id="cc-sample" class="captions-container prevent-select">
+                            <div class="caption-text-wrapper">
+                                <p class="caption-text">Sample subtitle size.</p>
+                            </div>
+                        </div>
+                    </button>
+                    <button id="cc-type">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-square-chart-gantt-icon lucide-square-chart-gantt"><rect width="18" height="18" x="3" y="3" rx="2"/><path d="M9 8h7"/><path d="M8 12h6"/><path d="M11 16h5"/></svg>
+                        Subtitle Type
+                        <div class="cc-type-menu">
+                            <div class="cc-type-item" data-cc-type="normal">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-subtitles-icon lucide-subtitles"><path d="M3 14.2373H13.4211"/><path d="M4.89551 9.5H19.1061"/><path d="M17.2109 14.2373H21.0004"/></svg>
+                                Video Subtitles
+                            </div>
+                            <div class="cc-type-item" data-cc-type="history">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-square-chart-gantt-icon lucide-square-chart-gantt"><rect width="18" height="18" x="3" y="3" rx="2"/><path d="M9 8h7"/><path d="M8 12h6"/><path d="M11 16h5"/></svg>
+                                Full History
+                            </div>
+                        </div>
+                    </button>
+                    <button id="voice">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-speech-icon lucide-speech"><path d="M8.8 20v-4.1l1.9.2a2.3 2.3 0 0 0 2.164-2.1V8.3A5.37 5.37 0 0 0 2 8.25c0 2.8.656 3.054 1 4.55a5.77 5.77 0 0 1 .029 2.758L2 20"/><path d="M19.8 17.8a7.5 7.5 0 0 0 .003-10.603"/><path d="M17 15a3.5 3.5 0 0 0-.025-4.975"/></svg>
+                        Voice
+                        <div class="voice-menu">
+                            <div class="voice-item" data-voice="nova">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-venus-icon lucide-venus"><path d="M12 15v7"/><path d="M9 19h6"/><circle cx="12" cy="9" r="6"/></svg>
+                                Female
+                            </div>
+                            <div class="voice-item" data-voice="echo">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-mars-icon lucide-mars"><path d="M16 3h5v5"/><path d="m21 3-6.75 6.75"/><circle cx="10" cy="14" r="6"/></svg>
+                                Male
+                            </div>
+                        </div>
+                    </button>
+                    <button id="theme">
+                        <svg id="lightChoice" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-sun-icon lucide-sun"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
+                        <svg id="darkChoice" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-moon-icon lucide-moon"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+                        <svg id="deviceChoice" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-sun-moon-icon lucide-sun-moon"><path d="M12 2v2"/><path d="M13 8.129A4 4 0 0 1 15.873 11"/><path d="m19 5-1.256 1.256"/><path d="M20 12h2"/><path d="M9 8a5 5 0 1 0 7 7 7 7 0 1 1-7-7"/></svg>
+                        Theme
+                        <div class="theme-menu">
+                            <div class="theme-item" data-theme="light">
+                                <svg id="light" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-sun-icon lucide-sun"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
+                                Light
+                            </div>
+                            <div class="theme-item" data-theme="dark">
+                                <svg id="dark" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-moon-icon lucide-moon"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+                                Dark
+                            </div>
+                            <div class="theme-item" data-theme="device">
+                                <svg id="device" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-sun-moon-icon lucide-sun-moon"><path d="M12 2v2"/><path d="M13 8.129A4 4 0 0 1 15.873 11"/><path d="m19 5-1.256 1.256"/><path d="M20 12h2"/><path d="M9 8a5 5 0 1 0 7 7 7 7 0 1 1-7-7"/></svg>
+                                Device
+                            </div>
+                        </div>
+                    </button>
+                    <button id="resize">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-scaling-icon lucide-scaling"><path d="M12 3H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7"/><path d="M14 15H9v-5"/><path d="M16 3h5v5"/><path d="M21 3 9 15"/></svg>
+                        Change View
+                    </button>
+                    <button id="hide-ui">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-eye-off-icon lucide-eye-off"><path d="M10.733 5.076a10.744 10.744 0 0 1 11.205 6.575 1 1 0 0 1 0 .696 10.747 10.747 0 0 1-1.444 2.49"/><path d="M14.084 14.158a3 3 0 0 1-4.242-4.242"/><path d="M17.479 17.499a10.75 10.75 0 0 1-15.417-5.151 1 1 0 0 1 0-.696 10.75 10.75 0 0 1 4.446-5.143"/><path d="m2 2 20 20"/></svg>
+                        Hide UI
+                    </button>
+                </div>
+            </div>
+
+            <div id="mover">
+                <svg id="move-icon" xmlns="http://www.w3.org/2000/svg" version="1.0" width="18px" height="18px" viewBox="0 0 300.000000 299.000000" preserveAspectRatio="xMidYMid meet">
+                    <g transform="translate(0.000000,299.000000) scale(0.050000,-0.050000)" fill="#ffffff" stroke="none">
+                        <path d="M2764 5912 c-401 -131 -535 -635 -253 -949 358 -399 1017 -147 1018 388 0 396 -391 683 -765 561z"/>
+                        <path d="M2822 3878 c-692 -136 -963 -1002 -473 -1516 646 -677 1766 -36 1521 870 -122 450 -587 737 -1048 646z"/>
+                        <path d="M476 3553 c-515 -145 -584 -843 -107 -1087 498 -254 1038 287 785 787 -124 243 -417 374 -678 300z"/>
+                        <path d="M5210 3553 c-446 -148 -575 -651 -250 -976 372 -372 991 -113 988 413 -2 385 -387 679 -738 563z"/>
+                        <path d="M2795 1173 c-605 -226 -441 -1133 205 -1133 599 0 805 789 285 1094 -111 65 -365 85 -490 39z"/>
+                    </g>
+                </svg>
+            </div>
+            <div class="nav-head">
+                <a href="https://tellusai.app/dashboard" target="_blank">
+                    <svg class="tellus-icon" width="147" height="42.8058690745" viewBox="0 0 4430 1290" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M4390.8 480.055C4406.09 480.055 4418.48 492.447 4418.48 507.734C4418.48 523.02 4406.09 535.412 4390.8 535.412H4193.79C4165.68 535.413 4146.3 546.284 4133.49 561.609C4120.16 577.564 4112.76 599.886 4112.76 623.33C4112.77 646.775 4120.17 669.1 4133.5 685.058C4146.32 700.385 4165.69 711.254 4193.79 711.255H4293.11C4337.46 711.255 4372.44 729.287 4395.86 757.311C4418.75 784.704 4429.47 820.18 4429.47 854.533C4429.47 888.887 4418.75 924.362 4395.86 951.756C4372.44 979.78 4337.46 997.812 4293.11 997.812H4102.61C4087.33 997.811 4074.93 985.419 4074.93 970.133C4074.93 954.847 4087.33 942.455 4102.61 942.454H4293.11C4321.21 942.454 4340.58 931.587 4353.38 916.261C4366.72 900.304 4374.11 877.98 4374.11 854.533C4374.11 831.087 4366.72 808.762 4353.38 792.806C4340.58 777.48 4321.21 766.612 4293.11 766.612H4193.79C4149.43 766.612 4114.46 748.581 4091.03 720.559C4068.13 693.167 4057.41 657.692 4057.41 623.337C4057.4 588.982 4068.12 553.502 4091.02 526.108C4114.44 498.084 4149.43 480.055 4193.79 480.055H4390.8Z" fill="#ffffff"/>
+                        <path d="M3573.83 508.967V795.925C3573.83 847 3591.99 883.09 3617.36 906.571C3643.15 930.444 3678.14 942.861 3713.85 942.861C3749.57 942.861 3784.55 930.447 3810.35 906.574C3835.72 883.094 3853.88 847.001 3853.88 795.925V508.967C3853.88 493.68 3866.27 481.288 3881.56 481.288C3896.84 481.288 3909.23 493.68 3909.23 508.967V795.925C3909.23 861.26 3885.47 912.477 3847.95 947.202C3810.86 981.533 3761.99 998.219 3713.85 998.219C3665.72 998.219 3616.85 981.53 3579.76 947.199C3542.24 912.474 3518.47 861.259 3518.47 795.925V508.967C3518.47 493.68 3530.87 481.288 3546.15 481.288C3561.44 481.288 3573.83 493.68 3573.83 508.967Z" fill="#ffffff"/>
+                        <path d="M2676.72 507.734C2676.72 492.447 2689.11 480.055 2704.4 480.055C2719.68 480.055 2732.08 492.447 2732.08 507.734V942.454H2974.67C2989.96 942.454 3002.35 954.847 3002.35 970.133C3002.35 985.42 2989.96 997.812 2974.67 997.812H2704.4C2689.11 997.812 2676.72 985.42 2676.72 970.133V507.734Z" fill="#ffffff"/>
+                        <path d="M3100.04 507.734C3100.04 492.447 3112.43 480.055 3127.72 480.055C3143 480.055 3155.4 492.447 3155.4 507.734V942.454H3397.99C3413.28 942.454 3425.67 954.847 3425.67 970.133C3425.67 985.42 3413.28 997.812 3397.99 997.812H3127.72C3112.43 997.812 3100.04 985.42 3100.04 970.133V507.734Z" fill="#ffffff"/>
+                        <path d="M2432.49 740.562C2432.49 772.034 2406.97 797.547 2375.5 797.547C2344.03 797.547 2318.52 772.034 2318.52 740.562C2318.52 709.089 2344.03 683.576 2375.5 683.576C2406.97 683.576 2432.49 709.089 2432.49 740.562Z" fill="#ffffff"/>
+                        <path d="M2487.85 480.055C2503.13 480.055 2515.52 492.447 2515.52 507.734C2515.52 523.02 2503.13 535.412 2487.85 535.412H2245.25V942.454H2487.85C2503.13 942.454 2515.52 954.847 2515.52 970.133C2515.52 985.42 2503.13 997.812 2487.85 997.812H2217.57C2202.28 997.812 2189.89 985.42 2189.89 970.133V507.734C2189.89 492.447 2202.28 480.055 2217.57 480.055H2487.85Z" fill="#ffffff"/>
+                        <path d="M1813.79 970.133V535.412H1621.66C1606.38 535.412 1593.98 523.02 1593.98 507.734C1593.98 492.447 1606.38 480.055 1621.66 480.055H2061.27L2062.69 480.09C2077.32 480.831 2088.95 492.925 2088.95 507.734C2088.95 522.542 2077.32 534.636 2062.69 535.377L2061.27 535.412H1869.14V970.133C1869.14 985.42 1856.75 997.812 1841.47 997.812C1826.18 997.812 1813.79 985.42 1813.79 970.133Z" fill="#ffffff"/>
+                        <path d="M589.207 335.098C956.579 335.098 1254.39 632.688 1254.39 999.784C1254.39 1103.54 1230.6 1201.74 1188.17 1289.24C1201.37 1236.28 1208.38 1180.87 1208.38 1123.82C1208.38 747.329 903.181 442.125 526.693 442.125C314.541 442.125 125.026 539.04 0 691.011C111.285 479.411 333.379 335.098 589.207 335.098Z" fill="#ffffff"/>
+                        <path class="sun-glare" d="M1273.36 522.042C899.223 522.042 899.223 522.042 899.223 3C899.223 522.042 899.223 522.042 521.148 522.042C899.223 522.042 899.223 522.042 899.223 1029.29C899.223 522.042 899.223 522.042 1273.36 522.042Z" fill="#ffffff" stroke="white" stroke-width="14" stroke-linejoin="round"/>
+                    </svg>
+                </a>
+                <div id="close">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-x-icon lucide-x"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<div id="captions-container" class="captions-container prevent-select visibility-hidden">
+    <div id="caption-text-wrapper" class="caption-text-wrapper">
+        <p id="caption-text" class="caption-text"></p>
+    </div>
+    <div class="subtitle-view-changer-menu">
+        <button class="normal-subtitles subtitle-view-changer-btn">
+            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-subtitles-icon lucide-subtitles"><path d="M3 14.2373H13.4211"/><path d="M4.89551 9.5H19.1061"/><path d="M17.2109 14.2373H21.0004"/></svg>
+        </button>
+        <button class="history-subtitles subtitle-view-changer-btn active">
+            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-square-chart-gantt-icon lucide-square-chart-gantt"><rect width="18" height="18" x="3" y="3" rx="2"/><path d="M9 8h7"/><path d="M8 12h6"/><path d="M11 16h5"/></svg>
+        </button>
+    </div>
+</div>
+<div id="subtitles-history-container" class="subtitles-history-container visibility-hidden">
+    <div class="log-container log-translation-container no-scrollbar">
+        <div id="log-translation" class="log"></div>
+    </div>
+    <div class="drag drag-t"></div>
+    <div class="drag drag-l"></div>
+    <div class="drag drag-r"></div>
+    <div class="drag drag-b"></div>
+    <div class="scale scale-tl"></div>
+    <div class="scale scale-tr"></div>
+    <div class="scale scale-bl"></div>
+    <div class="scale scale-br"></div>
+    <div class="subtitle-view-changer-menu">
+        <button class="normal-subtitles subtitle-view-changer-btn">
+            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-subtitles-icon lucide-subtitles"><path d="M3 14.2373H13.4211"/><path d="M4.89551 9.5H19.1061"/><path d="M17.2109 14.2373H21.0004"/></svg>
+        </button>
+        <button class="history-subtitles subtitle-view-changer-btn active">
+            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-square-chart-gantt-icon lucide-square-chart-gantt"><rect width="18" height="18" x="3" y="3" rx="2"/><path d="M9 8h7"/><path d="M8 12h6"/><path d="M11 16h5"/></svg>
+        </button>
+    </div>
+</div>
+<div class="outer-popup display-none" id="infoContainer" style="display: none;">
+    <div class="outer-popup-content">
+        <div class="outer-popup-nav">
+            <span class="empty-el"></span>
+            <span class="outer-popup-desc"></span>
+            <button class="outer-popup-close" id="infoClose">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-x-icon lucide-x"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+            </button>
+        </div>
+        <div class="info-container">
+            <svg class="tellus-icon" width="280" height="81.5349887133" viewBox="0 0 4430 1290" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M4390.8 480.055C4406.09 480.055 4418.48 492.447 4418.48 507.734C4418.48 523.02 4406.09 535.412 4390.8 535.412H4193.79C4165.68 535.413 4146.3 546.284 4133.49 561.609C4120.16 577.564 4112.76 599.886 4112.76 623.33C4112.77 646.775 4120.17 669.1 4133.5 685.058C4146.32 700.385 4165.69 711.254 4193.79 711.255H4293.11C4337.46 711.255 4372.44 729.287 4395.86 757.311C4418.75 784.704 4429.47 820.18 4429.47 854.533C4429.47 888.887 4418.75 924.362 4395.86 951.756C4372.44 979.78 4337.46 997.812 4293.11 997.812H4102.61C4087.33 997.811 4074.93 985.419 4074.93 970.133C4074.93 954.847 4087.33 942.455 4102.61 942.454H4293.11C4321.21 942.454 4340.58 931.587 4353.38 916.261C4366.72 900.304 4374.11 877.98 4374.11 854.533C4374.11 831.087 4366.72 808.762 4353.38 792.806C4340.58 777.48 4321.21 766.612 4293.11 766.612H4193.79C4149.43 766.612 4114.46 748.581 4091.03 720.559C4068.13 693.167 4057.41 657.692 4057.41 623.337C4057.4 588.982 4068.12 553.502 4091.02 526.108C4114.44 498.084 4149.43 480.055 4193.79 480.055H4390.8Z" fill="#ffffff"/>
+                <path d="M3573.83 508.967V795.925C3573.83 847 3591.99 883.09 3617.36 906.571C3643.15 930.444 3678.14 942.861 3713.85 942.861C3749.57 942.861 3784.55 930.447 3810.35 906.574C3835.72 883.094 3853.88 847.001 3853.88 795.925V508.967C3853.88 493.68 3866.27 481.288 3881.56 481.288C3896.84 481.288 3909.23 493.68 3909.23 508.967V795.925C3909.23 861.26 3885.47 912.477 3847.95 947.202C3810.86 981.533 3761.99 998.219 3713.85 998.219C3665.72 998.219 3616.85 981.53 3579.76 947.199C3542.24 912.474 3518.47 861.259 3518.47 795.925V508.967C3518.47 493.68 3530.87 481.288 3546.15 481.288C3561.44 481.288 3573.83 493.68 3573.83 508.967Z" fill="#ffffff"/>
+                <path d="M2676.72 507.734C2676.72 492.447 2689.11 480.055 2704.4 480.055C2719.68 480.055 2732.08 492.447 2732.08 507.734V942.454H2974.67C2989.96 942.454 3002.35 954.847 3002.35 970.133C3002.35 985.42 2989.96 997.812 2974.67 997.812H2704.4C2689.11 997.812 2676.72 985.42 2676.72 970.133V507.734Z" fill="#ffffff"/>
+                <path d="M3100.04 507.734C3100.04 492.447 3112.43 480.055 3127.72 480.055C3143 480.055 3155.4 492.447 3155.4 507.734V942.454H3397.99C3413.28 942.454 3425.67 954.847 3425.67 970.133C3425.67 985.42 3413.28 997.812 3397.99 997.812H3127.72C3112.43 997.812 3100.04 985.42 3100.04 970.133V507.734Z" fill="#ffffff"/>
+                <path d="M2432.49 740.562C2432.49 772.034 2406.97 797.547 2375.5 797.547C2344.03 797.547 2318.52 772.034 2318.52 740.562C2318.52 709.089 2344.03 683.576 2375.5 683.576C2406.97 683.576 2432.49 709.089 2432.49 740.562Z" fill="#ffffff"/>
+                <path d="M2487.85 480.055C2503.13 480.055 2515.52 492.447 2515.52 507.734C2515.52 523.02 2503.13 535.412 2487.85 535.412H2245.25V942.454H2487.85C2503.13 942.454 2515.52 954.847 2515.52 970.133C2515.52 985.42 2503.13 997.812 2487.85 997.812H2217.57C2202.28 997.812 2189.89 985.42 2189.89 970.133V507.734C2189.89 492.447 2202.28 480.055 2217.57 480.055H2487.85Z" fill="#ffffff"/>
+                <path d="M1813.79 970.133V535.412H1621.66C1606.38 535.412 1593.98 523.02 1593.98 507.734C1593.98 492.447 1606.38 480.055 1621.66 480.055H2061.27L2062.69 480.09C2077.32 480.831 2088.95 492.925 2088.95 507.734C2088.95 522.542 2077.32 534.636 2062.69 535.377L2061.27 535.412H1869.14V970.133C1869.14 985.42 1856.75 997.812 1841.47 997.812C1826.18 997.812 1813.79 985.42 1813.79 970.133Z" fill="#ffffff"/>
+                <path d="M589.207 335.098C956.579 335.098 1254.39 632.688 1254.39 999.784C1254.39 1103.54 1230.6 1201.74 1188.17 1289.24C1201.37 1236.28 1208.38 1180.87 1208.38 1123.82C1208.38 747.329 903.181 442.125 526.693 442.125C314.541 442.125 125.026 539.04 0 691.011C111.285 479.411 333.379 335.098 589.207 335.098Z" fill="#ffffff"/>
+                <path class="sun-glare" d="M1273.36 522.042C899.223 522.042 899.223 522.042 899.223 3C899.223 522.042 899.223 522.042 521.148 522.042C899.223 522.042 899.223 522.042 899.223 1029.29C899.223 522.042 899.223 522.042 1273.36 522.042Z" fill="#ffffff" stroke="white" stroke-width="8" stroke-linejoin="round"/>
+            </svg>
+            <span class="info-txt">Bringing cultures closer.</span>
+        </div>
+        <footer class="acknowledgements">
+            <a href="https://tellusai.app/acknowledgements" target="_blank">Acknowledgements</a>
+        </footer>
+    </div>
+</div>
+<div class="outer-popup display-none" id="usageLimitReached" style="display: none;">
+    <div class="outer-popup-content">
+        <div class="outer-popup-nav">
+            <span class="empty-el"></span>
+            <span class="outer-popup-desc">Usage Quota Reached</span>
+            <button class="outer-popup-close usageLimitReachedClose">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-x-icon lucide-x"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+            </button>
+        </div>
+        <div class="outer-popup-body">
+            <p>You have used up your usage quota for the month. Please upgrade your plan at <a href="https://tellusai.app/dashboard" target="_blank">tellusai.app</a> to get more.</p>
+            <br>
+            <p>If you have used up all your Pro+ plan usage quota, consider creating a second account since we do not offer either higher tiers or pay-as-you-go at this time.</p>
+            <a id="usageLimitReachedUpdatePlan" class="btn-full" href="https://tellusai.app/dashboard" target="_blank">
+                Upgrade
+                <svg width="24px" height="24px" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" data-slot="icon">
+                    <path fill-rule="evenodd" d="M8.25 3.75H19.5a.75.75 0 0 1 .75.75v11.25a.75.75 0 0 1-1.5 0V6.31L5.03 20.03a.75.75 0 0 1-1.06-1.06L17.69 5.25H8.25a.75.75 0 0 1 0-1.5Z" clip-rule="evenodd"></path>
+                </svg>
+            </a>
+            <button class="btn-border usageLimitReachedClose">Close</button>
+        </div>
+    </div>
+</div>
+<div class="outer-popup display-none" id="voiceReplicaConsent" style="display: none;">
+    <div class="outer-popup-content">
+        <div class="outer-popup-nav">
+            <span class="empty-el"></span>
+            <span class="outer-popup-desc">Voice Replica Agreement</span>
+            <button class="outer-popup-close voiceReplicaConsentClose">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-x-icon lucide-x"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+            </button>
+        </div>
+        <div class="outer-popup-body">
+            <p>Voice Replica uses real-time AI to synthesize translated speech mirroring the original speaker's vocal tone and cadence.</p>
+            <br>
+            <p>By using this engine, you agree to our <a href="https://tellusai.app/terms-of-service#prohibited" target="_blank" style="text-decoration: underline; color: inherit;">Terms of Service</a> and confirm that you have the right to process this audio and will not use synthetic speech to deceive, defraud, or impersonate any individual without authorization.</p>
+            <button id="voiceReplicaAgreeBtn" class="btn-full" style="cursor: pointer; justify-content: center; width: 100%; margin-top: 24px;">
+                I Agree & Enable
+            </button>
+            <button class="btn-border voiceReplicaConsentClose" style="cursor: pointer; justify-content: center; width: 100%; margin: 12px 0 0 0;">
+                Cancel
+            </button>
+        </div>
+    </div>
+</div>
+<div class="outer-popup display-none" id="errorMessage" style="display: none;">
+    <div class="outer-popup-content">
+        <div class="outer-popup-nav">
+            <span class="empty-el"></span>
+            <span class="outer-popup-desc">Error</span>
+            <button class="outer-popup-close errorMessageClose">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-x-icon lucide-x"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+            </button>
+        </div>
+        <div class="outer-popup-body" style="text-align: center;">
+            <p>Unknown error occurred, please try again later...</p>
+            <br>
+            <p>(If you attempted translating to a specific language that fails, it might not be supported by your selected AI engine — try switching engine to, e.g., Standard or Ultra Stream.)</p>
+        </div>
+    </div>
+</div>
+<div id="tellus-top-banners" class="tellus-top-banners">
+    <div id="tellus-rating-banner" class="tellus-update-banner display-none" style="flex-wrap: wrap; gap: 10px;">
+        <div class="update-banner-left" style="flex: 1 1 260px;">
+            <div class="update-banner-icon">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="#facc15" stroke="#facc15" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            </div>
+            <div class="update-banner-text">
+                Enjoying Tellus AI? A quick Chrome Web Store rating helps others discover us!
+            </div>
+        </div>
+        <div style="display: flex; align-items: center; gap: 8px; flex-wrap: wrap;">
+            <button id="tellus-rating-rate-btn" class="migration-dashboard-btn" style="cursor: pointer; border: none;">
+                <span>Rate Us</span>
+                <svg xmlns="http://www.w3.org/2000/svg" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
+            </button>
+            <button id="tellus-rating-already-btn" style="background: rgba(255,255,255,0.1); color: #e2e8f0; border: 1px solid rgba(255,255,255,0.2); border-radius: 8px; padding: 6px 10px; font-size: 12px; cursor: pointer;">
+                Already rated
+            </button>
+            <!-- <a id="tellus-rating-feedback-btn" href="mailto:hey@tellusai.app?subject=Tellus%20AI%20Feedback" target="_blank" style="color: #94a3b8; font-size: 12px; text-decoration: underline; padding: 4px 6px;">
+                Report issue
+            </a> -->
+            <button id="tellus-rating-banner-close" class="update-banner-close" title="Remind me in 7 days">
+                <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-x"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+            </button>
+        </div>
+    </div>
+    <div id="tellus-update-banner" class="tellus-update-banner display-none" style="display: none;">
+        <div class="update-banner-left">
+            <div class="update-banner-icon">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-sparkles"><path d="m12 3-1.912 5.813a2 2 0 0 1-1.275 1.275L3 12l5.813 1.912a2 2 0 0 1 1.275 1.275L12 21l1.912-5.813a2 2 0 0 1 1.275-1.275L21 12l-5.813-1.912a2 2 0 0 1-1.275-1.275L12 3Z"/><path d="M5 3v4"/><path d="M19 17v4"/><path d="M3 5h4"/><path d="M17 19h4"/></svg>
+            </div>
+            <div class="update-banner-text">
+                Tellus AI 4.0 is live! We've updated our <a href="https://tellusai.app/terms-of-service" target="_blank">Terms of Service</a> & <a href="https://tellusai.app/privacy-policy" target="_blank">Privacy Policy</a> to support new Ultra Stream and Voice Replica engines.
+            </div>
+        </div>
+        <button id="tellus-update-banner-close" class="update-banner-close" title="Dismiss notice">
+            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-x"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+        </button>
+    </div>
+
+    <!-- NEW: Migration Alert Banner -->
+    <div id="tellus-migration-banner" class="tellus-migration-banner display-none">
+        <div class="migration-banner-left">
+            <div class="migration-banner-icon">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#c084fc" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-sparkles"><path d="m12 3-1.912 5.813a2 2 0 0 1-1.275 1.275L3 12l5.813 1.912a2 2 0 0 1 1.275 1.275L12 21l1.912-5.813a2 2 0 0 1 1.275-1.275L21 12l-5.813-1.912a2 2 0 0 1-1.275-1.275L12 3Z"/><path d="M5 3v4"/><path d="M19 17v4"/><path d="M3 5h4"/><path d="M17 19h4"/></svg>
+            </div>
+            <div class="migration-banner-text">
+                We're upgrading our billing system at Tellus AI. Confirm your plan on the dashboard to get <strong style="color: #ffffff; font-weight: 800; text-decoration: underline;">20% OFF</strong> your next month.
+            </div>
+        </div>
+        <div class="migration-banner-right">
+            <a id="tellus-migration-dashboard-btn" class="migration-dashboard-btn" href="https://tellusai.app/dashboard" target="_blank">
+                <span>Dashboard</span>
+                <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
+            </a>
+            <button id="tellus-migration-banner-close" class="migration-banner-close" title="Dismiss for 4 hours">
+                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+            </button>
+        </div>
+    </div>
+</div>
